@@ -274,7 +274,9 @@ def guest_index_items() -> list[tuple[str, str]]:
 def topic_index_items() -> list[tuple[str, str]]:
     """(slug, name) of every topic, in the curated tag-cloud order."""
     doc = open("topics/index.html", encoding="utf-8").read()
-    return [(s, unesc(n)) for s, n in re.findall(
+    # a tag can start with its topic icon (<img class="topic-icon">); the name
+    # is the text after it
+    return [(s, unesc(re.sub(r"<[^>]*>", "", n)).strip()) for s, n in re.findall(
         r'<a class="topic-tag" href="\.\./topics/([^"]+)\.html">(.*?)<span', doc)]
 
 
