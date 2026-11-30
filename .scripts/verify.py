@@ -20,7 +20,7 @@ Covers the "Verify before finishing" list in AGENTS.md:
   - feed.xml parses and has one item per episode page, each linking to it
   - no URL uses www.happypathprogramming.com (it only redirects)
   - llms.txt links every episode, guest and topic page, and llms-full.txt has
-    a section for every episode
+    a section for every episode, and no llms.txt link text holds HTML
   - every saved transcript belongs to an episode page that shows it, and
     feed.xml points at it
 
@@ -150,6 +150,9 @@ def check_llms() -> None:
     for url in sorted(linked):
         if not os.path.exists(url[len(SITE) + 1:]):
             problems.append(f"llms.txt: links to a missing file {url}")
+    for text in re.findall(r"^- \[(.*?)\]\(", index, re.M):
+        if re.search(r"<[a-zA-Z/][^>]*>", text):  # markup scraped with a name
+            problems.append(f"llms.txt: HTML in link text: {text[:80]}")
     sections = set(re.findall(r"^- Page: (\S+)$", full, re.M))
     for url in sorted(u for u in want - sections if "/episodes/" in u):
         problems.append(f"llms-full.txt: no section for {url}")
