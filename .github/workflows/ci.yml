@@ -23,3 +23,5 @@ jobs:
           python-version: "3.11"
       - run: python -m compileall -q .scripts .claude/hooks
       - run: python .scripts/verify.py
+      # the generated files must be what the tools produce from the pages
+      - run: python .scripts/make_llms.py && git diff --exit-code -- llms.txt llms-full.txt
