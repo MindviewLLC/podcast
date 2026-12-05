@@ -1,0 +1,4200 @@
+1
+00:00:01,080 --> 00:00:03,400
+Welcome to Happy Path 
+Programming. 
+
+2
+00:00:03,760 --> 00:00:05,560
+I'm Bruce Eckel. 
+I'm James Ward. 
+
+3
+00:00:07,800 --> 00:00:09,680
+All right. 
+Welcome to Happy Path 
+
+4
+00:00:09,680 --> 00:00:12,400
+Programming. 
+Oh man, we are on a roll with 
+
+5
+00:00:12,400 --> 00:00:14,480
+podcasts. 
+It's nice to not be travelling 
+
+6
+00:00:14,480 --> 00:00:17,080
+so much and. 
+Get the chance to see here some 
+
+7
+00:00:17,280 --> 00:00:22,040
+some long gaps, yes. 
+But now we we've, we're here we 
+
+8
+00:00:22,040 --> 00:00:24,880
+are. 
+And I have updated the Winter 
+
+9
+00:00:24,880 --> 00:00:29,320
+Tech Forum website. 
+Well I used AI to update the 
+
+10
+00:00:29,440 --> 00:00:33,000
+Winter tech forum website and 
+also it. 
+
+11
+00:00:33,040 --> 00:00:35,320
+You can actually register now if
+you want. 
+
+12
+00:00:35,760 --> 00:00:39,280
+Fantastic first week of March. 
+First week of March, March 1st 
+
+13
+00:00:39,280 --> 00:00:41,040
+through 5th. 
+Up here in Crested Butte. 
+
+14
+00:00:41,040 --> 00:00:43,920
+In Crested Butte should be open.
+Spaces. 
+
+15
+00:00:44,080 --> 00:00:49,680
+Open spaces a lot of lot of snow
+supposedly this year. 
+
+16
+00:00:49,680 --> 00:00:58,280
+We'll see what happens, but and 
+also posted on the on the Slack,
+
+17
+00:01:01,360 --> 00:01:06,200
+someone, I, I think it was well,
+anyway, somebody posted on the 
+
+18
+00:01:06,200 --> 00:01:13,520
+Slack that if you do want to 
+ski, this Sunday is the last day
+
+19
+00:01:13,520 --> 00:01:16,000
+you can get. 
+Like a three punch. 
+
+20
+00:01:16,000 --> 00:01:17,000
+Car. 
+Yeah, yeah. 
+
+21
+00:01:17,000 --> 00:01:19,040
+For. 
+Discount, you know, yeah, yeah, 
+
+22
+00:01:19,040 --> 00:01:20,800
+so pretty good prices. 
+So that's. 
+
+23
+00:01:20,840 --> 00:01:23,440
+Good to know 'cause these ski 
+tickets have gotten pretty. 
+
+24
+00:01:24,000 --> 00:01:26,560
+Yes, well, it's only for rich 
+people, so. 
+
+25
+00:01:28,680 --> 00:01:32,800
+Yeah, well, so Bill and I got 
+together this week and we were 
+
+26
+00:01:32,800 --> 00:01:36,240
+talking about what projects we 
+want to work on and we're going 
+
+27
+00:01:36,240 --> 00:01:39,360
+to add an MCP server for the WTF
+app. 
+
+28
+00:01:39,360 --> 00:01:42,080
+So you can just then go into 
+cloud dot AI or you know, 
+
+29
+00:01:42,080 --> 00:01:46,000
+whatever your agent is and do 
+all your scheduling and you know
+
+30
+00:01:46,000 --> 00:01:48,680
+all the things that that we do 
+to enter. 
+
+31
+00:01:48,680 --> 00:01:52,320
+For the conference schedule, for
+the, for the conference app, for
+
+32
+00:01:52,360 --> 00:01:55,040
+the not for the website, Yes. 
+OK, got it. 
+
+33
+00:01:55,040 --> 00:01:56,920
+Yeah. 
+Yeah, so I think that'll be a 
+
+34
+00:01:56,920 --> 00:02:00,800
+cool update is I'm I'm going to 
+just be hitting the MCP server 
+
+35
+00:02:00,800 --> 00:02:04,840
+and having my agent let me know 
+when when you know, sessions are
+
+36
+00:02:04,840 --> 00:02:07,920
+coming up that'll be interested.
+In that sounds fascinating. 
+
+37
+00:02:07,920 --> 00:02:09,720
+Yeah. 
+So maybe next time we'll get 
+
+38
+00:02:09,720 --> 00:02:10,479
+together. 
+Awesome. 
+
+39
+00:02:10,520 --> 00:02:11,880
+Get that Bill. 
+I think we should be able to 
+
+40
+00:02:11,880 --> 00:02:12,280
+whip that. 
+Up. 
+
+41
+00:02:12,320 --> 00:02:14,200
+Yeah, OK. 
+Yeah. 
+
+42
+00:02:14,280 --> 00:02:15,320
+OK. 
+Well, let's dive in. 
+
+43
+00:02:16,080 --> 00:02:18,440
+OK, So today we have with us 
+Angie Jones. 
+
+44
+00:02:18,440 --> 00:02:21,520
+Thanks for joining us, Angie. 
+So maybe just introduce yourself
+
+45
+00:02:21,520 --> 00:02:24,120
+and then we'll dive in. 
+Yeah, sure thing. 
+
+46
+00:02:24,120 --> 00:02:27,680
+Hi, I'm Angie Jones. 
+I'm the vice president of the 
+
+47
+00:02:27,680 --> 00:02:34,640
+Agentic AI Foundation. 
+I've been nerding out with devs 
+
+48
+00:02:34,640 --> 00:02:39,640
+for a couple of decades now, 
+Java champion, all that good 
+
+49
+00:02:39,640 --> 00:02:44,280
+stuff. 
+And so nowadays really deep in 
+
+50
+00:02:44,280 --> 00:02:46,840
+the agentic AI space. 
+So awesome. 
+
+51
+00:02:46,840 --> 00:02:49,040
+And you are joining us from New 
+Orleans. 
+
+52
+00:02:49,080 --> 00:02:51,560
+I am. 
+I live in New Orleans. 
+
+53
+00:02:53,560 --> 00:02:55,760
+Awesome. 
+I've only been there once and I 
+
+54
+00:02:55,760 --> 00:02:58,400
+really need to get back so that 
+would be fun. 
+
+55
+00:02:58,400 --> 00:03:00,320
+Be fun to to do something down 
+there. 
+
+56
+00:03:00,320 --> 00:03:01,240
+I don't know what I. 
+Would do well. 
+
+57
+00:03:01,360 --> 00:03:05,000
+Well, Q Con will be in New 
+Orleans next year, so. 
+
+58
+00:03:05,040 --> 00:03:08,600
+That's a good excuse, that is. 
+I love that idea. 
+
+59
+00:03:08,600 --> 00:03:09,800
+That would be great. 
+Yeah. 
+
+60
+00:03:09,800 --> 00:03:12,600
+The only time I went down there 
+was for the Java user group, 
+
+61
+00:03:12,720 --> 00:03:15,880
+went and presented. 
+This is like nearly decades ago 
+
+62
+00:03:15,880 --> 00:03:17,920
+when presented with the Java 
+user group down there. 
+
+63
+00:03:17,920 --> 00:03:23,720
+I went down there when for the. 
+I think it was the very first 
+
+64
+00:03:23,720 --> 00:03:29,440
+C++ meeting. 
+The committee of people 
+
+65
+00:03:29,440 --> 00:03:31,440
+designed. 
+Yeah, that's when I first met 
+
+66
+00:03:31,440 --> 00:03:36,240
+Bjarne Strewstrup. 
+So that was like, I guess in the
+
+67
+00:03:36,240 --> 00:03:39,160
+80s. 
+Yeah, I know. 
+
+68
+00:03:39,440 --> 00:03:40,520
+Is that the last time you were 
+there? 
+
+69
+00:03:40,800 --> 00:03:44,440
+No, I was there again for some 
+reason, but I'm not sure. 
+
+70
+00:03:45,360 --> 00:03:48,120
+Not sure why. 
+So, Angie, thanks for joining 
+
+71
+00:03:48,120 --> 00:03:50,480
+us. 
+We, we, you and I have 
+
+72
+00:03:50,480 --> 00:03:53,200
+interacted through the Agentic 
+AI Foundation. 
+
+73
+00:03:53,200 --> 00:03:54,680
+I'm on the technical committee 
+there. 
+
+74
+00:03:55,040 --> 00:03:58,480
+And, and man, what a year it has
+been. 
+
+75
+00:03:58,560 --> 00:04:02,040
+It 'cause we are celebrating the
+one year anniversary of the new 
+
+76
+00:04:02,040 --> 00:04:04,280
+foundation, which is super 
+exciting. 
+
+77
+00:04:04,280 --> 00:04:07,920
+And I mean, hard to imagine just
+how many things have happened in
+
+78
+00:04:07,920 --> 00:04:09,880
+the last year around the 
+foundation. 
+
+79
+00:04:10,160 --> 00:04:11,840
+And we started with three 
+projects. 
+
+80
+00:04:12,320 --> 00:04:15,080
+MCP skills dotted. 
+No, not skills. 
+
+81
+00:04:16,079 --> 00:04:19,600
+MCP. 
+Goose and Agents MD Wait the. 
+
+82
+00:04:19,680 --> 00:04:23,760
+First agents MD Yep, yeah, good.
+And now we're up to what it 
+
+83
+00:04:23,760 --> 00:04:28,640
+does. 10 projects, 10 projects, 
+10 projects and, and hundreds of
+
+84
+00:04:28,640 --> 00:04:32,400
+members. 
+And so things have just exploded
+
+85
+00:04:32,400 --> 00:04:33,920
+and. 
+Aren't there some things that 
+
+86
+00:04:33,920 --> 00:04:36,480
+you probably did that nobody's 
+using anymore? 
+
+87
+00:04:37,440 --> 00:04:40,200
+That's a good question. 
+So we actually in the foundation
+
+88
+00:04:40,200 --> 00:04:44,080
+have like an emeritus status 
+where if technology is, you 
+
+89
+00:04:44,080 --> 00:04:47,520
+know, phase out of out of use, 
+then we can move them. 
+
+90
+00:04:47,520 --> 00:04:49,200
+But we haven't moved anything 
+yet. 
+
+91
+00:04:49,640 --> 00:04:51,200
+And I don't think anything 
+that's currently in the 
+
+92
+00:04:51,200 --> 00:04:53,560
+foundation like deserves that 
+distinction yet. 
+
+93
+00:04:53,640 --> 00:04:55,880
+No, no, no. 
+The projects are thriving. 
+
+94
+00:04:58,280 --> 00:04:59,400
+Awesome. 
+Yeah. 
+
+95
+00:04:59,400 --> 00:05:03,440
+So maybe give us just a little 
+bit of background about the AIF 
+
+96
+00:05:03,440 --> 00:05:07,600
+and, and you know what it does 
+and and you know what you're 
+
+97
+00:05:07,680 --> 00:05:12,720
+working on and, and that sort. 
+Of thing, yeah, so fun story, I 
+
+98
+00:05:12,720 --> 00:05:19,920
+was working at Block previous to
+this role and LED AI enablement 
+
+99
+00:05:19,920 --> 00:05:24,800
+there, including working on the 
+team that built Goose, one of 
+
+100
+00:05:24,800 --> 00:05:28,840
+the OGAI agents. 
+In fact it was the very first 
+
+101
+00:05:28,840 --> 00:05:33,800
+MCP client. 
+It actually launch as the 
+
+102
+00:05:33,800 --> 00:05:36,280
+reference implementation with 
+MCP. 
+
+103
+00:05:36,640 --> 00:05:41,800
+So I've been there from the 
+early days of all of this 
+
+104
+00:05:41,800 --> 00:05:46,240
+technology, like we were writing
+Goose before tool calling was 
+
+105
+00:05:46,240 --> 00:05:50,440
+available in the models, 
+definitely before MCP came out 
+
+106
+00:05:50,440 --> 00:05:54,480
+and ran into a lot of the 
+challenges that, you know, MCP 
+
+107
+00:05:54,480 --> 00:05:58,280
+solves. 
+Like, OK, I need this agent to 
+
+108
+00:05:58,280 --> 00:06:00,600
+be able to connect to this 
+application. 
+
+109
+00:06:00,600 --> 00:06:02,280
+Great. 
+I write the integration layer 
+
+110
+00:06:02,280 --> 00:06:05,280
+for that, but hey, I needed to 
+also connect to that one. 
+
+111
+00:06:05,280 --> 00:06:09,000
+So every time we wanted it to 
+work with a new application, we 
+
+112
+00:06:09,000 --> 00:06:12,800
+would have to, you know, hand 
+roll an integration layer for 
+
+113
+00:06:12,800 --> 00:06:16,640
+that and quickly saw we need 
+some kind of standard for this. 
+
+114
+00:06:17,680 --> 00:06:21,240
+And we reached out to Anthropic 
+to share our thoughts and they 
+
+115
+00:06:21,240 --> 00:06:25,040
+were like already on it. 
+And they shared the early draft 
+
+116
+00:06:25,040 --> 00:06:28,720
+of MCP with us and we became a 
+launch partner for that. 
+
+117
+00:06:29,120 --> 00:06:34,440
+And so same thing with agents, 
+MD kind of thing where, you 
+
+118
+00:06:34,440 --> 00:06:38,200
+know, we're working with this 
+very early AI agent. 
+
+119
+00:06:38,200 --> 00:06:40,920
+People were using a couple of 
+different agents. 
+
+120
+00:06:40,920 --> 00:06:44,600
+They want, you know, a set of 
+custom instructions for their 
+
+121
+00:06:44,600 --> 00:06:47,680
+project, but they wanted to work
+across different ones. 
+
+122
+00:06:48,080 --> 00:06:53,920
+All that good stuff. 
+And we saw a need ourselves at 
+
+123
+00:06:53,920 --> 00:06:59,040
+Block that, you know, we want 
+Goose to be this open source AI 
+
+124
+00:06:59,040 --> 00:07:04,640
+agent that the community 
+essentially owns, can contribute
+
+125
+00:07:04,640 --> 00:07:07,760
+to it, can help define the 
+direction. 
+
+126
+00:07:08,040 --> 00:07:12,120
+And we don't necessarily want to
+hoard that. 
+
+127
+00:07:12,120 --> 00:07:14,840
+We don't want that to, you know,
+only live with us. 
+
+128
+00:07:15,160 --> 00:07:18,640
+And so if only there were some 
+sort of foundation again, 
+
+129
+00:07:18,640 --> 00:07:20,280
+reached out to our friends at 
+Anthropic. 
+
+130
+00:07:20,600 --> 00:07:22,760
+Aren't y'all feeling the same 
+way about MCP? 
+
+131
+00:07:22,760 --> 00:07:26,240
+And you're like, yeah, we are, 
+you know, talk to Open AI. 
+
+132
+00:07:26,240 --> 00:07:30,680
+Same thing with agents MD. 
+And so Block Anthropic and Open 
+
+133
+00:07:30,680 --> 00:07:36,880
+AI together founded the Agentic 
+AI Foundation under the Linux 
+
+134
+00:07:36,880 --> 00:07:39,800
+Foundation. 
+And so that was about a year 
+
+135
+00:07:39,800 --> 00:07:46,360
+ago, five days from a year when 
+that happened and there were 
+
+136
+00:07:46,560 --> 00:07:52,760
+maybe 49 other companies or 
+something that also joined in 
+
+137
+00:07:52,760 --> 00:07:54,560
+that initial. 
+Launch like right out of the 
+
+138
+00:07:54,560 --> 00:07:56,520
+gate. 
+Yeah, right out of the gate. 
+
+139
+00:07:56,520 --> 00:07:58,360
+So everybody saw a need for 
+this. 
+
+140
+00:07:58,360 --> 00:08:03,040
+Like when you think about the 
+things that are being built now 
+
+141
+00:08:03,320 --> 00:08:09,160
+and this new actor, you know, 
+Agents, LMS that needs to play a
+
+142
+00:08:09,160 --> 00:08:14,520
+part in our society, there is 
+definitely a need for new 
+
+143
+00:08:14,520 --> 00:08:18,840
+standards, you know, new 
+projects, and hopefully those 
+
+144
+00:08:18,840 --> 00:08:21,920
+are open. 
+And so this became the neutral 
+
+145
+00:08:21,920 --> 00:08:24,320
+home for that. 
+That's great. 
+
+146
+00:08:24,640 --> 00:08:27,280
+So it's like, you know, some 
+people, not me, but some people 
+
+147
+00:08:27,280 --> 00:08:30,920
+can say like I was there when 
+the Internet was created and you
+
+148
+00:08:30,920 --> 00:08:34,360
+can say I was there when the 
+when the AIF was created. 
+
+149
+00:08:34,360 --> 00:08:38,000
+And you're part of that at that 
+point from the from the block 
+
+150
+00:08:38,000 --> 00:08:40,200
+side of things. 
+From the block side of things. 
+
+151
+00:08:40,200 --> 00:08:42,840
+So after we stood this up, we 
+need somebody to run it. 
+
+152
+00:08:42,840 --> 00:08:47,840
+And so myself, as well as our 
+head of open source at Block 
+
+153
+00:08:48,080 --> 00:08:53,280
+Manik Sirtani, came over to run 
+the foundation, and then we 
+
+154
+00:08:53,280 --> 00:08:57,600
+found an executive director, 
+Madam Gilbert, who also came 
+
+155
+00:08:57,600 --> 00:09:00,480
+over. 
+So US 3, pretty much like 
+
+156
+00:09:00,480 --> 00:09:03,920
+steering the ship there. 
+We have a small team that we're 
+
+157
+00:09:03,920 --> 00:09:09,000
+working with, but the community 
+is amazing, so we're able to do 
+
+158
+00:09:09,000 --> 00:09:13,720
+a lot of different things. 
+So did you did you actually 
+
+159
+00:09:13,720 --> 00:09:15,680
+leave your job at block to do 
+this? 
+
+160
+00:09:15,680 --> 00:09:17,360
+OK, so this is your full time 
+job. 
+
+161
+00:09:17,360 --> 00:09:19,760
+Now this is my full time job. 
+People don't know that. 
+
+162
+00:09:20,120 --> 00:09:25,080
+People still ping me and ask 
+something about block or or 
+
+163
+00:09:25,080 --> 00:09:27,440
+things like that. 
+I'm like, no, you saw me. 
+
+164
+00:09:27,440 --> 00:09:30,000
+I work at AIF now. 
+You're like, oh, that's your 
+
+165
+00:09:30,000 --> 00:09:34,040
+job. 
+You're just a volunteer. 
+
+166
+00:09:35,680 --> 00:09:39,680
+This is my full time job. 
+It keeps me very busy because 
+
+167
+00:09:39,680 --> 00:09:43,960
+this has a global scope, right? 
+So now we're up to over 300 
+
+168
+00:09:43,960 --> 00:09:47,000
+companies that are members from 
+all over the world. 
+
+169
+00:09:47,240 --> 00:09:50,880
+So I, I need to travel, I need 
+to go talk to these companies, 
+
+170
+00:09:50,880 --> 00:09:54,680
+to the engineers on the ground. 
+I've been to China twice this 
+
+171
+00:09:54,720 --> 00:09:59,560
+year, Japan twice, Africa, 
+Europe, Korea, like all over the
+
+172
+00:09:59,560 --> 00:10:05,040
+globe, Canada, you know, to, to 
+meet the, the communities on the
+
+173
+00:10:05,040 --> 00:10:08,080
+ground and understand like their
+challenges with their building 
+
+174
+00:10:08,240 --> 00:10:10,280
+with cool stuff, they're 
+innovating. 
+
+175
+00:10:10,280 --> 00:10:14,440
+And so yeah, this requires full 
+time work. 
+
+176
+00:10:15,080 --> 00:10:19,440
+Yeah, yeah, maybe just like the 
+rundown of the catalog of things
+
+177
+00:10:19,680 --> 00:10:22,680
+under the actual foundation, 
+like the things that you 
+
+178
+00:10:22,680 --> 00:10:26,480
+steward, because there's a lot. 
+There is a lot, OK. 
+
+179
+00:10:26,800 --> 00:10:29,880
+So we talked about MCP, Goose 
+and Agents MD. 
+
+180
+00:10:29,880 --> 00:10:33,560
+Since then Skills has also come 
+over, which is a really big 
+
+181
+00:10:33,560 --> 00:10:38,880
+project, lots of views there. 
+Open Sandbox from China, this 
+
+182
+00:10:38,880 --> 00:10:42,480
+one was donated by Alibaba, is a
+part of the foundation. 
+
+183
+00:10:42,560 --> 00:10:47,920
+Open AM from Hugging Face which 
+is a project where you can kind 
+
+184
+00:10:47,920 --> 00:10:52,480
+of test your agents in like this
+Sandbox environment is a part of
+
+185
+00:10:52,480 --> 00:10:58,240
+the project Agent router in 
+agent gateway. 
+
+186
+00:10:58,560 --> 00:11:03,160
+Both 2 gateways, kind of 
+different stacks under them, but
+
+187
+00:11:03,480 --> 00:11:07,800
+both of those are a part of the 
+foundation as well. 
+
+188
+00:11:08,840 --> 00:11:11,200
+What am I missing? 
+Agent skills and agent plug 
+
+189
+00:11:11,200 --> 00:11:12,800
+insurance? 
+Did we get agent plug insurance 
+
+190
+00:11:12,800 --> 00:11:15,000
+in? 
+Plug insurance is not in. 
+
+191
+00:11:15,000 --> 00:11:19,360
+They have submitted, so not in 
+just yet, but fingers crossed. 
+
+192
+00:11:19,400 --> 00:11:22,360
+Active submission, yeah, but 
+skills isn't right. 
+
+193
+00:11:23,320 --> 00:11:27,240
+Skills is in, skills is in. 
+So yeah, lots of good stuff. 
+
+194
+00:11:27,840 --> 00:11:30,200
+So that's all the projects. 
+And then what about on the like 
+
+195
+00:11:30,200 --> 00:11:32,000
+engagement side? 
+Like I'm thinking like. 
+
+196
+00:11:32,080 --> 00:11:33,880
+Oh, I forgot open response. 
+Working groups. 
+
+197
+00:11:33,920 --> 00:11:36,000
+That's. 
+Oh, and open responses and. 
+
+198
+00:11:36,480 --> 00:11:39,880
+How could I forget that one? 
+So agent to agent donated from 
+
+199
+00:11:39,880 --> 00:11:40,960
+Google. 
+That's right. 
+
+200
+00:11:41,200 --> 00:11:45,000
+That's a big one as well. 
+Saw lots of use of that over in 
+
+201
+00:11:45,000 --> 00:11:50,680
+Asia and then also open 
+responses from Open AI is a part
+
+202
+00:11:50,680 --> 00:11:55,760
+of Foundation. 
+So the idea of all of these is 
+
+203
+00:11:56,040 --> 00:12:00,560
+that you provide a kind of 
+standardization so that 
+
+204
+00:12:00,880 --> 00:12:03,840
+everybody can conform to the 
+standard and talk to each other.
+
+205
+00:12:03,840 --> 00:12:07,200
+Is that it? 
+So the projects themselves, some
+
+206
+00:12:07,200 --> 00:12:10,200
+of them are standard, some of 
+them are just like open source 
+
+207
+00:12:10,200 --> 00:12:14,280
+projects. 
+But the, the idea is like, yes, 
+
+208
+00:12:14,280 --> 00:12:18,560
+if it's a standard, that this is
+some sort of interoperability 
+
+209
+00:12:18,560 --> 00:12:21,520
+layer that everybody can build 
+on top of, right? 
+
+210
+00:12:21,520 --> 00:12:25,360
+And we can all agree to as well 
+as contribute to. 
+
+211
+00:12:25,360 --> 00:12:29,240
+So when I look at these projects
+in the communities behind them, 
+
+212
+00:12:29,240 --> 00:12:31,960
+they span several different 
+companies, right? 
+
+213
+00:12:32,200 --> 00:12:36,080
+If MCP is a classic example, 
+because every, everybody knew 
+
+214
+00:12:36,080 --> 00:12:38,000
+this was something that needed 
+to happen. 
+
+215
+00:12:38,800 --> 00:12:42,560
+People were bought in on it, but
+they were also a bit hesitant to
+
+216
+00:12:42,560 --> 00:12:47,320
+build on top of this because 
+like, OK, this lives in like 1 
+
+217
+00:12:47,320 --> 00:12:50,720
+lab and they control the road 
+map. 
+
+218
+00:12:50,720 --> 00:12:54,080
+They can, you know, sunset it or
+whatever. 
+
+219
+00:12:54,760 --> 00:13:01,440
+So people really kind of push to
+move that to something neutral 
+
+220
+00:13:01,440 --> 00:13:05,160
+like a Linux Foundation type org
+and so. 
+
+221
+00:13:05,560 --> 00:13:08,000
+So there's like the governance 
+side of the governance. 
+
+222
+00:13:08,000 --> 00:13:11,240
+Side so with that, you know that
+this project is safe, you can 
+
+223
+00:13:11,240 --> 00:13:13,520
+build on top of it. 
+No one can shut you out from 
+
+224
+00:13:13,520 --> 00:13:15,840
+contributing to it that sort of 
+thing. 
+
+225
+00:13:15,840 --> 00:13:21,320
+And and we saw the usage, the 
+downloads, the contributors like
+
+226
+00:13:21,400 --> 00:13:24,160
+everything just kind of explode 
+once that happened. 
+
+227
+00:13:24,520 --> 00:13:28,800
+Yeah, random stat around MCPI 
+saw that Anthropic just said 
+
+228
+00:13:28,800 --> 00:13:33,520
+that they just hit 5 billion MCP
+requests on their platform in a 
+
+229
+00:13:33,520 --> 00:13:35,080
+week. 
+That was the first week. 
+
+230
+00:13:35,320 --> 00:13:37,960
+That's just claw. 
+That's just claw code, you know,
+
+231
+00:13:39,200 --> 00:13:44,080
+Yeah, it it has definitely 
+exploded, which is wonderful, 
+
+232
+00:13:44,080 --> 00:13:46,800
+which is wonderful. 
+The other thing about this 
+
+233
+00:13:47,000 --> 00:13:50,320
+projects aside, so the 
+foundation I talked about, the 
+
+234
+00:13:50,320 --> 00:13:55,440
+companies that are members, this
+is now a neutral home, a table 
+
+235
+00:13:55,560 --> 00:13:58,400
+for these companies to come and 
+work together on stuff. 
+
+236
+00:13:58,400 --> 00:14:01,600
+So things that might not even be
+a standard or protocol yet. 
+
+237
+00:14:01,800 --> 00:14:06,160
+We have working groups. 
+So things like agentic commerce.
+
+238
+00:14:06,160 --> 00:14:10,720
+I'm fascinated by this one by 
+the way, you give your agent, 
+
+239
+00:14:10,720 --> 00:14:12,520
+you know, like something to go 
+buy for you. 
+
+240
+00:14:13,280 --> 00:14:17,560
+It hits so many roadblocks on 
+that journey from getting your 
+
+241
+00:14:17,560 --> 00:14:23,200
+request to actually being able 
+to check out on your behalf and 
+
+242
+00:14:23,200 --> 00:14:26,280
+to solve that. 
+That's not a one company problem
+
+243
+00:14:26,280 --> 00:14:29,240
+to solve, nor would you want one
+company. 
+
+244
+00:14:29,240 --> 00:14:31,720
+You don't want Visa to solve 
+this for everybody, You know 
+
+245
+00:14:31,720 --> 00:14:34,760
+what I mean? 
+So you have like dozens of these
+
+246
+00:14:34,760 --> 00:14:39,160
+companies who have an invested 
+interest in commerce come 
+
+247
+00:14:39,160 --> 00:14:42,200
+together at the Gentek AI 
+Foundation. 
+
+248
+00:14:42,200 --> 00:14:47,520
+They have a working group. 
+This working group is led by 
+
+249
+00:14:47,640 --> 00:14:54,920
+Open AI in Stripe maybe. 
+And though they anybody can join
+
+250
+00:14:54,920 --> 00:14:57,440
+this working group, right? 
+So the members of there of 
+
+251
+00:14:57,440 --> 00:15:01,640
+course, but it's open. 
+Anyone can can go to the site, 
+
+252
+00:15:01,840 --> 00:15:04,160
+look at the calendar. 
+When are they meeting again to 
+
+253
+00:15:04,160 --> 00:15:06,200
+talk? 
+You jump on the call, you can 
+
+254
+00:15:06,200 --> 00:15:08,760
+listen in. 
+You can, you know, share your, 
+
+255
+00:15:09,040 --> 00:15:13,640
+your pain points or stories or, 
+or, or whatever your suggestions
+
+256
+00:15:13,680 --> 00:15:16,560
+or anything like that. 
+And we have eight of these 
+
+257
+00:15:16,560 --> 00:15:20,520
+working groups, so things around
+security and identity and trust 
+
+258
+00:15:20,520 --> 00:15:26,040
+and reliability, governance and 
+regulation and stuff like that. 
+
+259
+00:15:26,040 --> 00:15:29,240
+And so all of these important 
+areas that we still need to 
+
+260
+00:15:29,240 --> 00:15:32,440
+figure out as an industry. 
+Those conversations happen at 
+
+261
+00:15:32,440 --> 00:15:36,200
+the Gender Gay Eye Foundation. 
+In the working groups, they, 
+
+262
+00:15:36,280 --> 00:15:39,160
+they share everything that 
+they're doing and, and talking 
+
+263
+00:15:39,160 --> 00:15:42,040
+about, you know, on GitHub. 
+And so if you just want to go 
+
+264
+00:15:42,040 --> 00:15:46,440
+review the meeting notes or go 
+see the monthly reports or like 
+
+265
+00:15:46,440 --> 00:15:51,200
+the the security one I know has 
+been working on a like a 
+
+266
+00:15:51,720 --> 00:15:55,480
+guidance document for how to do 
+security in the agentic era. 
+
+267
+00:15:55,480 --> 00:15:58,680
+And so, so that made at some 
+point turn into like a white 
+
+268
+00:15:58,680 --> 00:16:01,520
+paper or something like that. 
+But but yeah, I think lots of 
+
+269
+00:16:01,520 --> 00:16:05,480
+lots of great conversations and 
+then also some artifacts coming 
+
+270
+00:16:05,480 --> 00:16:07,800
+out of those working groups. 
+Yep, Yep. 
+
+271
+00:16:08,680 --> 00:16:12,240
+There's there's on those, 
+there's a few proposals for new 
+
+272
+00:16:12,240 --> 00:16:14,640
+working groups as well. 
+So there's a whole like 
+
+273
+00:16:14,640 --> 00:16:17,640
+governance system around how to 
+spin up new working groups and 
+
+274
+00:16:17,800 --> 00:16:20,040
+just like, you know, new 
+projects in the foundation. 
+
+275
+00:16:20,040 --> 00:16:22,720
+So there's a couple open 
+proposals that we're we're 
+
+276
+00:16:22,720 --> 00:16:26,680
+discussing. 
+Have you considered? 
+
+277
+00:16:27,480 --> 00:16:31,400
+I mean, I run into a lot of 
+people who are just panicked 
+
+278
+00:16:32,360 --> 00:16:36,560
+about AI, not, not because of 
+the data centers or anything, 
+
+279
+00:16:36,560 --> 00:16:42,520
+it's just they saw the 
+Terminator and, you know, all 
+
+280
+00:16:42,520 --> 00:16:44,600
+this, whatever. 
+And then of course, there are 
+
+281
+00:16:44,600 --> 00:16:48,280
+people on the Internet who are 
+just constantly taking advantage
+
+282
+00:16:48,280 --> 00:16:52,960
+of that and cranking it up. 
+Is there any thought about? 
+
+283
+00:16:53,840 --> 00:16:59,080
+Can we explain this clearer so 
+that quite so many people are 
+
+284
+00:16:59,080 --> 00:17:03,000
+freaked out about it? 
+Yeah, there's, there's, there's 
+
+285
+00:17:03,080 --> 00:17:08,040
+even one of the groups working 
+on things like terminology, 
+
+286
+00:17:08,040 --> 00:17:11,920
+definitions kind of help, you 
+know, everybody even understand 
+
+287
+00:17:11,920 --> 00:17:17,040
+what people are talking about. 
+We get a lot of messaging from 
+
+288
+00:17:17,720 --> 00:17:21,440
+the labs themselves, you know, 
+they, they put out the doomsday 
+
+289
+00:17:21,440 --> 00:17:25,119
+reports as well. 
+And it's a bunch of terminology 
+
+290
+00:17:25,119 --> 00:17:27,359
+that you're just kind of 
+scratching your head if you're a
+
+291
+00:17:27,359 --> 00:17:29,720
+layman and like, what are they 
+even talking about? 
+
+292
+00:17:29,760 --> 00:17:33,640
+Right. 
+So there is some work to kind of
+
+293
+00:17:33,640 --> 00:17:38,320
+help, you know, just educate the
+public on what is what is this 
+
+294
+00:17:38,320 --> 00:17:40,360
+stuff even mean? 
+You know, yeah, I was just 
+
+295
+00:17:40,360 --> 00:17:42,280
+thinking about the term agent 
+itself. 
+
+296
+00:17:42,520 --> 00:17:44,960
+It's like, I, I know what an 
+agent is technically. 
+
+297
+00:17:45,080 --> 00:17:47,360
+So, so I'm not worried about 
+that. 
+
+298
+00:17:47,600 --> 00:17:51,960
+But somebody who doesn't 
+understand the terminology, they
+
+299
+00:17:51,960 --> 00:17:55,920
+may imagine that an AI agent is 
+like, what is it Mr. Smith from,
+
+300
+00:17:55,920 --> 00:17:57,480
+from the Matrix or something 
+like that. 
+
+301
+00:17:57,480 --> 00:17:59,480
+Like it like they were called 
+agents, you know. 
+
+302
+00:17:59,480 --> 00:18:02,040
+And so they're maybe thinking of
+agents as these like, like 
+
+303
+00:18:02,040 --> 00:18:06,520
+scary, you know, not human 
+things that you have to worry. 
+
+304
+00:18:06,520 --> 00:18:13,480
+About well and I think and I 
+think before before AI, I think 
+
+305
+00:18:13,480 --> 00:18:16,800
+there was a concept of an agent 
+that could actually move from 
+
+306
+00:18:16,800 --> 00:18:20,960
+computer to computer that was 
+that was a goal is to have it be
+
+307
+00:18:20,960 --> 00:18:25,840
+able to move around so that's a 
+that's kind of a spooky concept,
+
+308
+00:18:25,880 --> 00:18:31,440
+right Plus agent is what we call
+a a spy yeah, so. 
+
+309
+00:18:32,200 --> 00:18:34,080
+Yeah, yeah. 
+So I could see that terminology 
+
+310
+00:18:35,000 --> 00:18:37,640
+getting taken as being something
+to be scared about. 
+
+311
+00:18:38,280 --> 00:18:39,640
+Sinister. 
+Yeah, Yeah. 
+
+312
+00:18:40,240 --> 00:18:43,360
+So, OK, so we've got the working
+groups and then tell us about 
+
+313
+00:18:43,360 --> 00:18:46,480
+some of the community engagement
+programs and and things that you
+
+314
+00:18:46,480 --> 00:18:50,400
+do there too. 
+So the community is amazing, 
+
+315
+00:18:50,400 --> 00:18:52,800
+honestly, the bloodline of it 
+all. 
+
+316
+00:18:53,040 --> 00:18:57,640
+Like I said, we're a small team 
+running at this nonprofit 
+
+317
+00:18:57,640 --> 00:19:00,600
+organization. 
+And so the community does a lot 
+
+318
+00:19:00,600 --> 00:19:04,160
+of the heavy lifting. 
+So we have an ambassador 
+
+319
+00:19:04,160 --> 00:19:06,680
+program. 
+We have 143 ambassadors. 
+
+320
+00:19:06,680 --> 00:19:12,360
+And it's funny because when I 
+launched this program June time 
+
+321
+00:19:12,360 --> 00:19:17,680
+frame, I thought maybe I would 
+get a couple of applications. 
+
+322
+00:19:17,680 --> 00:19:21,560
+I thought I would have to go 
+big, some of my, my friends and 
+
+323
+00:19:21,560 --> 00:19:23,920
+stuff like, hey, can you be an 
+ambassador? 
+
+324
+00:19:24,320 --> 00:19:28,080
+And our goal was like, OK, if we
+can get 10 ambassadors this 
+
+325
+00:19:28,120 --> 00:19:31,160
+year, that would be great. 
+And we got like 1000 
+
+326
+00:19:31,160 --> 00:19:35,240
+applications for people who 
+wanted to to be ambassador from 
+
+327
+00:19:36,360 --> 00:19:39,160
+all over the globe, like maybe 
+80 something countries. 
+
+328
+00:19:39,560 --> 00:19:44,640
+And I was just so shocked and 
+overwhelmed that people were 
+
+329
+00:19:44,640 --> 00:19:47,040
+willing to volunteer to, to help
+us out. 
+
+330
+00:19:47,040 --> 00:19:50,320
+And so we ended up with 143 of 
+them. 
+
+331
+00:19:51,200 --> 00:19:55,240
+And these folks, they basically 
+kind of amplified these open 
+
+332
+00:19:55,240 --> 00:19:58,320
+source projects. 
+They like help people understand
+
+333
+00:19:58,320 --> 00:20:02,360
+what they are, how to use them. 
+So they give conference talks, 
+
+334
+00:20:02,360 --> 00:20:05,880
+workshops, they talk at meetups,
+you know, they write blog posts 
+
+335
+00:20:05,880 --> 00:20:08,280
+and make videos and all of this 
+good stuff. 
+
+336
+00:20:08,280 --> 00:20:13,200
+And they are on fire. 
+Every single month we get 
+
+337
+00:20:13,200 --> 00:20:16,280
+hundreds of contributions from 
+these folks. 
+
+338
+00:20:17,440 --> 00:20:21,120
+In the form of of of this 
+content that is just kind of 
+
+339
+00:20:21,120 --> 00:20:24,440
+spreading all over the globe. 
+And then we have. 
+
+340
+00:20:25,080 --> 00:20:26,840
+Real quick on the on the 
+ambassador. 
+
+341
+00:20:26,840 --> 00:20:29,960
+So our our mutual friend Josh 
+Long, he's one of these. 
+
+342
+00:20:30,080 --> 00:20:31,360
+Ambassadors. 
+An ambassador. 
+
+343
+00:20:32,120 --> 00:20:34,440
+So we get top notch people here,
+you know, top. 
+
+344
+00:20:34,760 --> 00:20:40,200
+Notch people who who really know
+what they're talking about and 
+
+345
+00:20:40,200 --> 00:20:44,600
+can move the needle. 
+Oh, I might as well plug this. 
+
+346
+00:20:44,600 --> 00:20:47,840
+We're going to have an another 
+intake. 
+
+347
+00:20:47,840 --> 00:20:52,800
+So we do intake twice a year in 
+June and in January. 
+
+348
+00:20:52,800 --> 00:20:56,360
+So it's December now January 
+will be the next intake. 
+
+349
+00:20:56,360 --> 00:20:59,720
+We have rolling application. 
+So at any point that you happen 
+
+350
+00:20:59,720 --> 00:21:06,120
+to watch this episode, you can 
+go to the website AAIF dot IO 
+
+351
+00:21:06,120 --> 00:21:10,440
+slash ambassadors and just go 
+ahead and submit and and we'll 
+
+352
+00:21:10,440 --> 00:21:12,840
+consider it for whenever it is 
+the next intake. 
+
+353
+00:21:12,840 --> 00:21:16,040
+But we're going to take in 
+hopefully maybe 100 more 
+
+354
+00:21:16,200 --> 00:21:19,160
+ambassadors in January. 
+That's awesome. 
+
+355
+00:21:19,360 --> 00:21:21,880
+Yeah. 
+And so you'll you'll review all 
+
+356
+00:21:21,880 --> 00:21:24,600
+the open applications in 
+January. 
+
+357
+00:21:24,680 --> 00:21:27,800
+Yeah, that's right. 
+And, and you know, we're ideally
+
+358
+00:21:27,800 --> 00:21:32,000
+looking for people who either 
+already have some experience 
+
+359
+00:21:32,000 --> 00:21:36,920
+with one of the 10 projects 
+under the foundation or is like,
+
+360
+00:21:36,920 --> 00:21:39,560
+hey, I'm willing to learn and 
+like, you know, help other 
+
+361
+00:21:39,560 --> 00:21:41,480
+people learn as well. 
+That's the goal. 
+
+362
+00:21:41,480 --> 00:21:43,840
+You want to help other 
+developers learn about this 
+
+363
+00:21:43,840 --> 00:21:48,400
+stuff and how to use it. 
+And then we also have chapters. 
+
+364
+00:21:48,400 --> 00:21:51,000
+So we have AIF chapters right 
+now. 
+
+365
+00:21:51,000 --> 00:21:57,600
+There's 86 chapters around the 
+world and folks just stand these
+
+366
+00:21:57,600 --> 00:22:03,600
+things up if you if you're like,
+yo, I want my city. 
+
+367
+00:22:03,680 --> 00:22:08,040
+Timbuktu. 
+Yeah, yeah, over here and in 
+
+368
+00:22:08,040 --> 00:22:11,080
+this country that no one has 
+heard of, they need to know 
+
+369
+00:22:11,080 --> 00:22:13,800
+about a gentiki. 
+I would like to stand up a 
+
+370
+00:22:13,800 --> 00:22:15,960
+chapter. 
+We help you do that. 
+
+371
+00:22:15,960 --> 00:22:20,280
+And you know, you run your local
+meetings or whatever, you know, 
+
+372
+00:22:20,280 --> 00:22:23,680
+if you want to do, it's up to 
+you every two weeks or once a 
+
+373
+00:22:23,680 --> 00:22:26,000
+month or whatever. 
+But bring your community 
+
+374
+00:22:26,000 --> 00:22:30,280
+together so that people still 
+see people you know and and 
+
+375
+00:22:30,280 --> 00:22:32,560
+learn from one another. 
+That's cool. 
+
+376
+00:22:32,560 --> 00:22:36,440
+So this is like the user groups 
+of, of the AIF and, and so they 
+
+377
+00:22:36,760 --> 00:22:40,280
+get together and talk about, you
+know, MCP or whatever, you know,
+
+378
+00:22:40,280 --> 00:22:41,160
+there's some different. 
+Yeah. 
+
+379
+00:22:41,280 --> 00:22:45,000
+Whatever floats their boat, you 
+know, And some of this stuff is,
+
+380
+00:22:46,200 --> 00:22:48,200
+you know, local to that 
+community. 
+
+381
+00:22:48,200 --> 00:22:50,840
+Like why? 
+We just got back from Nairobi 
+
+382
+00:22:51,080 --> 00:22:57,320
+and I was blown away by the 
+content at that conference 
+
+383
+00:22:57,640 --> 00:23:00,440
+because it was different than 
+anything that I've seen before. 
+
+384
+00:23:00,440 --> 00:23:04,840
+So we've run 10 conferences this
+year and I've been the program 
+
+385
+00:23:04,840 --> 00:23:08,560
+chair of all of them. 
+So I see all of the CFP's that 
+
+386
+00:23:08,560 --> 00:23:11,760
+come in and everything, which is
+fascinating. 
+
+387
+00:23:12,120 --> 00:23:16,560
+But in Nairobi, this, the, the 
+submissions were different than 
+
+388
+00:23:16,560 --> 00:23:19,440
+anything I've seen. 
+Like they are solving local 
+
+389
+00:23:19,440 --> 00:23:23,360
+challenges like connectivity, 
+Like how do I use this stuff 
+
+390
+00:23:23,360 --> 00:23:27,320
+when like the connectivity goes 
+in and out all the time, you 
+
+391
+00:23:27,320 --> 00:23:34,000
+know, or lots of use cases for 
+like MCP in medicine, in 
+
+392
+00:23:34,520 --> 00:23:39,600
+financial scenarios. 
+And so it was really, I, I was 
+
+393
+00:23:39,600 --> 00:23:42,120
+like, Oh, this is the grown up 
+conference. 
+
+394
+00:23:42,120 --> 00:23:45,800
+Like it's not just tinkering, 
+you know, for fun, Like they're 
+
+395
+00:23:45,800 --> 00:23:47,920
+solving some real problems, you 
+know? 
+
+396
+00:23:48,520 --> 00:23:53,120
+Yeah, that's so cool. 
+And is there also a AIF chapter 
+
+397
+00:23:53,120 --> 00:23:54,960
+in Nairobi where they get 
+together? 
+
+398
+00:23:55,120 --> 00:23:56,160
+That's awesome. 
+Yeah, sure is. 
+
+399
+00:23:56,160 --> 00:24:00,240
+And ambassadors, I'm sure. 
+And yeah, that is just amazing. 
+
+400
+00:24:00,760 --> 00:24:02,600
+So you you've been all over the 
+globe. 
+
+401
+00:24:02,880 --> 00:24:06,760
+So the the 10 conferences you 
+mentioned, I got to be part of 
+
+402
+00:24:06,760 --> 00:24:11,080
+the one in San Jose what month 
+and a half ago or so, the agent 
+
+403
+00:24:11,080 --> 00:24:14,520
+to Ki agent, con agent. 
+Con MCP. 
+
+404
+00:24:14,760 --> 00:24:17,680
+Con that's right yeah. 
+It was such a great event, like 
+
+405
+00:24:17,680 --> 00:24:22,120
+such great energy and, and the, 
+the, the sessions were all 
+
+406
+00:24:22,120 --> 00:24:25,160
+overflowing. 
+The keynotes were amazing. 
+
+407
+00:24:25,160 --> 00:24:28,480
+There's all the interactions. 
+So, so well done on that one. 
+
+408
+00:24:28,480 --> 00:24:30,960
+I hope to go more next year, 
+but. 
+
+409
+00:24:31,320 --> 00:24:33,920
+The next one is open now, so you
+got to that's. 
+
+410
+00:24:34,040 --> 00:24:37,680
+Right, CFP is open for I I 
+submitted my CFP is so good. 
+
+411
+00:24:38,080 --> 00:24:40,320
+Yeah, hopefully I'll be there. 
+That one will be in San 
+
+412
+00:24:40,320 --> 00:24:44,120
+Francisco April 28th and 29th. 
+Bruce, you coming too? 
+
+413
+00:24:46,400 --> 00:24:47,440
+You should come. 
+It's a really. 
+
+414
+00:24:47,800 --> 00:24:53,080
+Good, I may have something then.
+Yeah, I'm not sure when the 
+
+415
+00:24:53,080 --> 00:24:58,520
+Python conference is. 
+What so, So there's the Agent 
+
+416
+00:24:58,520 --> 00:25:01,160
+con, MCP con series of 
+conferences. 
+
+417
+00:25:01,320 --> 00:25:04,040
+Is that all 10 or is there other
+brands as well? 
+
+418
+00:25:04,040 --> 00:25:07,720
+No, so we only do. 
+That's the agent con, MCP con. 
+
+419
+00:25:07,720 --> 00:25:10,800
+That's the biggest ones, right. 
+So if you're like, Oh yeah, I 
+
+420
+00:25:10,800 --> 00:25:15,600
+want to go to the one where 
+everybody comes together, that's
+
+421
+00:25:15,680 --> 00:25:19,240
+the ones you would go to. 
+So we do that one in North 
+
+422
+00:25:19,240 --> 00:25:24,360
+America and in Europe. 
+So next year it'll be April 28th
+
+423
+00:25:24,360 --> 00:25:27,920
+and 29th in San Francisco, and 
+then September 15 and 16 in 
+
+424
+00:25:27,920 --> 00:25:31,560
+London. 
+And then the other series, this 
+
+425
+00:25:31,560 --> 00:25:33,800
+is the smaller ones. 
+I love those. 
+
+426
+00:25:33,800 --> 00:25:36,840
+I love a good small event too. 
+You know, where is the, you 
+
+427
+00:25:36,840 --> 00:25:41,760
+know, 500 or less people? 
+Those are agents summits. 
+
+428
+00:25:42,080 --> 00:25:48,240
+And so those will have in. 
+Let's see, we're going to do 
+
+429
+00:25:48,240 --> 00:25:53,200
+China. 
+We're going to do the China 1 is
+
+430
+00:25:53,200 --> 00:25:55,680
+actually interesting. 
+So with this one, we're actually
+
+431
+00:25:55,680 --> 00:26:04,440
+going to team up with Pie, Torch
+and CNCF and I think OSS Summit 
+
+432
+00:26:04,440 --> 00:26:06,840
+too. 
+And so we'll all come together 
+
+433
+00:26:06,840 --> 00:26:10,600
+and do like, you know, a bigger 
+one, but the Agent Summit will 
+
+434
+00:26:10,600 --> 00:26:13,160
+be like a part of that, that 
+bigger conference. 
+
+435
+00:26:13,160 --> 00:26:14,800
+Is that Shanghai? 
+Beijing. 
+
+436
+00:26:15,120 --> 00:26:19,280
+Yeah, we're going to do it in 
+Shanghai and then we're going to
+
+437
+00:26:19,280 --> 00:26:25,040
+do, let's see New York. 
+So we'll, we'll, we'll hit New 
+
+438
+00:26:25,040 --> 00:26:29,400
+York, we'll hit Tokyo and we're 
+going to go back to Nairobi. 
+
+439
+00:26:29,600 --> 00:26:32,120
+And then for the first time 
+we're going to go to Sydney, 
+
+440
+00:26:32,520 --> 00:26:35,120
+Australia. 
+So we have not been there yet. 
+
+441
+00:26:35,400 --> 00:26:38,600
+And the Sydney community, they 
+have some local chapters. 
+
+442
+00:26:38,600 --> 00:26:43,840
+It's like they are they have 
+like 500 people on their wait 
+
+443
+00:26:43,840 --> 00:26:46,840
+list when they do the evening 
+meet ups. 
+
+444
+00:26:46,840 --> 00:26:49,080
+So they're like, look, y'all 
+might want to come here. 
+
+445
+00:26:49,080 --> 00:26:51,360
+So we said, OK, bet we'll be 
+there next year. 
+
+446
+00:26:51,800 --> 00:26:54,200
+Nice, That's awesome. 
+Great. 
+
+447
+00:26:54,200 --> 00:26:55,960
+Well, it's great events for 
+sure. 
+
+448
+00:26:55,960 --> 00:27:00,960
+And if you, you know, want to 
+upskill on on agent things and 
+
+449
+00:27:00,960 --> 00:27:04,080
+all the things in the AIF world 
+and, and, and then even like 
+
+450
+00:27:04,080 --> 00:27:07,160
+tentacles out into other other 
+directions, it's such a great 
+
+451
+00:27:07,160 --> 00:27:10,360
+way to learn. 
+So you've got events, you've got
+
+452
+00:27:10,360 --> 00:27:16,120
+the ambassador program, the you 
+have a YouTube channel where you
+
+453
+00:27:16,360 --> 00:27:20,200
+publish a lot of video content, 
+including like every talk from 
+
+454
+00:27:20,200 --> 00:27:23,200
+the agent con in San Jose and 
+and maybe some of the other 
+
+455
+00:27:23,200 --> 00:27:25,400
+conferences too. 
+But with so much great content 
+
+456
+00:27:25,400 --> 00:27:31,920
+on the YouTube channel and then 
+a blog which has just like feels
+
+457
+00:27:31,920 --> 00:27:34,400
+like a new great blog post every
+day, I can't keep up. 
+
+458
+00:27:34,400 --> 00:27:37,840
+With We're blogging every day. 
+I can barely keep up, but yeah, 
+
+459
+00:27:37,840 --> 00:27:40,880
+we're blogging every day. 
+There's so much happening, you 
+
+460
+00:27:40,880 --> 00:27:42,840
+know, there's just so much 
+happening. 
+
+461
+00:27:42,840 --> 00:27:48,400
+And so, you know, we find that 
+the community kind of looks to 
+
+462
+00:27:48,400 --> 00:27:52,760
+the AIF as this place where they
+can come get the neutral news 
+
+463
+00:27:52,760 --> 00:27:55,920
+without somebody trying to sell 
+them something or pitch 
+
+464
+00:27:55,920 --> 00:27:57,680
+something. 
+You know, it's a noisy space 
+
+465
+00:27:57,680 --> 00:28:00,720
+right now and everybody has an 
+angle that they're trying to 
+
+466
+00:28:00,720 --> 00:28:02,800
+pitch. 
+And so sometimes you just want 
+
+467
+00:28:02,800 --> 00:28:06,240
+to hear what's happening without
+the sales pitch at the end, you 
+
+468
+00:28:06,240 --> 00:28:07,080
+know? 
+Always. 
+
+469
+00:28:07,360 --> 00:28:11,880
+I want to hear that. 
+Yeah, do not like sales pitches.
+
+470
+00:28:12,040 --> 00:28:14,800
+Yeah. 
+That's awesome. 
+
+471
+00:28:14,880 --> 00:28:19,080
+And then podcast Demetrius, 
+right? 
+
+472
+00:28:19,080 --> 00:28:22,200
+Like has a podcast, is that 
+officially part of your realm or
+
+473
+00:28:22,200 --> 00:28:23,120
+is that just? 
+Demetrius. 
+
+474
+00:28:23,560 --> 00:28:27,640
+So Demetrius for those who don't
+know, quirky guy. 
+
+475
+00:28:27,640 --> 00:28:34,040
+I love Demetrius Brinkman. 
+He actually led the ML OPS 
+
+476
+00:28:34,040 --> 00:28:36,440
+community for anybody who's 
+familiar with that. 
+
+477
+00:28:36,440 --> 00:28:41,000
+And so this is a really big, 
+like, global community of end 
+
+478
+00:28:41,000 --> 00:28:47,400
+users, practitioners. 
+And so ML OPS actually came over
+
+479
+00:28:47,400 --> 00:28:50,160
+as a part of the Agentic AI 
+Foundation. 
+
+480
+00:28:50,160 --> 00:28:54,320
+And so Demetrios is with us now.
+Yeah, he does podcasts. 
+
+481
+00:28:54,960 --> 00:28:56,280
+He's at our. 
+Podcast. 
+
+482
+00:28:57,800 --> 00:29:00,840
+Let's see, it's called. 
+He has a few of. 
+
+483
+00:29:00,920 --> 00:29:05,400
+Them, yeah. 
+He has a few of them on YouTube.
+
+484
+00:29:06,960 --> 00:29:10,000
+Let's see. 
+It's called It's Something Cool.
+
+485
+00:29:10,840 --> 00:29:13,800
+Yeah. 
+So we have the context, and then
+
+486
+00:29:13,800 --> 00:29:17,960
+we have. 
+I'm blinking on the name. 
+
+487
+00:29:17,960 --> 00:29:22,080
+He's going to kill me. 
+It's. 
+
+488
+00:29:22,200 --> 00:29:26,560
+Always hard to be put on the on 
+the spot, but I've got it right 
+
+489
+00:29:26,560 --> 00:29:28,800
+here. 
+Agentic Conversations. 
+
+490
+00:29:29,280 --> 00:29:33,200
+And another one, he has a, it's 
+like called debug mode or 
+
+491
+00:29:33,200 --> 00:29:37,480
+something like that where they 
+like really geek out and kind of
+
+492
+00:29:37,480 --> 00:29:40,880
+like debug the news and what's 
+happening or whatever. 
+
+493
+00:29:40,880 --> 00:29:42,160
+Yeah. 
+That's fun. 
+
+494
+00:29:42,200 --> 00:29:47,280
+So I mean more content than any 
+single human can possibly 
+
+495
+00:29:47,560 --> 00:29:51,360
+consume, but there's there's so 
+much great stuff out there. 
+
+496
+00:29:52,400 --> 00:29:56,240
+Anything under the anything else
+under the AIF umbrella that we 
+
+497
+00:29:56,240 --> 00:30:01,960
+missed like we. 
+I think the stuff that I was 
+
+498
+00:30:01,960 --> 00:30:06,000
+going to say, the boring stuff, 
+but the actual governing stuff, 
+
+499
+00:30:06,000 --> 00:30:08,480
+right. 
+So you're part of the technical 
+
+500
+00:30:08,480 --> 00:30:10,040
+steering committee, I think, 
+James? 
+
+501
+00:30:10,040 --> 00:30:12,160
+Yeah, yeah. 
+So we have the technical 
+
+502
+00:30:12,160 --> 00:30:15,160
+steering committee, we have the 
+governing board. 
+
+503
+00:30:15,160 --> 00:30:19,400
+And so these are the folks that 
+kind of, you know, keep us on 
+
+504
+00:30:19,400 --> 00:30:21,160
+track. 
+But the. 
+
+505
+00:30:22,080 --> 00:30:24,080
+There's a whole operational side
+underneath the. 
+
+506
+00:30:24,080 --> 00:30:28,360
+Operational side so for example,
+how do people ask how do I get 
+
+507
+00:30:28,360 --> 00:30:32,840
+up on a project into the agentic
+AI Foundation for example, right
+
+508
+00:30:33,800 --> 00:30:37,680
+That there is a process for that
+so anyone can recommend their 
+
+509
+00:30:37,680 --> 00:30:41,280
+open source project to become a 
+part of the foundation, but it's
+
+510
+00:30:41,280 --> 00:30:43,640
+not like Oh yeah, come on in 
+everybody. 
+
+511
+00:30:44,080 --> 00:30:48,040
+This is this follow up process, 
+so it goes through the technical
+
+512
+00:30:48,040 --> 00:30:51,640
+steering committee that, you 
+know, kind of make sure that you
+
+513
+00:30:51,640 --> 00:30:54,840
+know, this is something that 
+people actually use and that 
+
+514
+00:30:54,840 --> 00:31:01,320
+they actually want. 
+Funny story, we started the 
+
+515
+00:31:01,320 --> 00:31:06,280
+foundation in the criteria to 
+get a project in was like pretty
+
+516
+00:31:06,280 --> 00:31:09,520
+high like you had to have like 
+all of this adoption and like 
+
+517
+00:31:09,880 --> 00:31:14,560
+multiple companies contributing 
+to it, which that works well for
+
+518
+00:31:14,560 --> 00:31:19,360
+any other foundation. 
+But in a gentic AI, what does it
+
+519
+00:31:19,360 --> 00:31:23,120
+mean to be a mature project? 
+You know, like. 
+
+520
+00:31:23,520 --> 00:31:27,760
+People, MCP is like the oldest 
+and it's only two years old. 2K 
+
+521
+00:31:27,760 --> 00:31:32,560
+things like launched last month 
+and has 50K stars already and 
+
+522
+00:31:32,560 --> 00:31:36,440
+all these contributors. 
+So it's not time anymore, you 
+
+523
+00:31:36,440 --> 00:31:38,800
+know? 
+And so we had to kind of rethink
+
+524
+00:31:38,800 --> 00:31:41,000
+that. 
+And then there's other projects 
+
+525
+00:31:41,000 --> 00:31:46,600
+that maybe they don't have as 
+much adoption yet or multiple 
+
+526
+00:31:46,600 --> 00:31:50,400
+companies contributed to it just
+yet, but they're on to something
+
+527
+00:31:50,400 --> 00:31:54,520
+really good and they're actually
+targeting a real problem that 
+
+528
+00:31:54,520 --> 00:31:57,240
+needs to be solved. 
+And so we made a new sandbox 
+
+529
+00:31:57,440 --> 00:32:01,680
+phase for those types of 
+projects as well so that they 
+
+530
+00:32:01,680 --> 00:32:05,440
+have a place to come and grow 
+and they get a bit of support 
+
+531
+00:32:05,440 --> 00:32:07,680
+from the foundation in the 
+community as well. 
+
+532
+00:32:07,680 --> 00:32:12,600
+And so really interesting stuff.
+And then the technical steering 
+
+533
+00:32:12,600 --> 00:32:14,400
+committee, yeah. 
+So they review those, the 
+
+534
+00:32:14,400 --> 00:32:18,280
+governing board then, you know, 
+approves them and and stuff like
+
+535
+00:32:18,280 --> 00:32:21,760
+that. 
+And of course they approve our 
+
+536
+00:32:21,760 --> 00:32:23,720
+budgets and all of that. 
+Just kind of make sure 
+
+537
+00:32:23,720 --> 00:32:25,440
+everything is on the up and up. 
+But yeah. 
+
+538
+00:32:26,040 --> 00:32:32,080
+So James and I have been looking
+a bit at programming languages 
+
+539
+00:32:32,080 --> 00:32:39,480
+that are designed for AI. 
+Is there any category for that? 
+
+540
+00:32:40,720 --> 00:32:45,160
+There is not yet. 
+Yeah, it'd be interesting to to 
+
+541
+00:32:46,200 --> 00:32:48,560
+discuss that with the technical 
+committee and see what what 
+
+542
+00:32:48,560 --> 00:32:53,120
+other people think. 
+The, I think our focus initially
+
+543
+00:32:53,120 --> 00:32:57,560
+was on there's like a foundation
+of, of things that we need that 
+
+544
+00:32:57,560 --> 00:33:00,120
+are shared. 
+Like MCP is a perfect example of
+
+545
+00:33:00,120 --> 00:33:02,000
+that, agent skills, perfect 
+example of that. 
+
+546
+00:33:02,280 --> 00:33:05,080
+And so a lot of our focus was on
+just getting like the, the 
+
+547
+00:33:05,080 --> 00:33:09,800
+foundation standardized. 
+But then then we've started to 
+
+548
+00:33:09,800 --> 00:33:12,720
+expand beyond those foundations 
+to things like agent gateways, 
+
+549
+00:33:12,720 --> 00:33:14,240
+like not everybody needs an 
+agent gateway. 
+
+550
+00:33:14,520 --> 00:33:18,960
+So it's a little more niche than
+something like MCP, but but I 
+
+551
+00:33:19,040 --> 00:33:24,160
+maybe some of the, the agent 
+languages that I'm working on my
+
+552
+00:33:24,400 --> 00:33:27,720
+agent language, of course. 
+And so I would I would love to 
+
+553
+00:33:27,720 --> 00:33:31,760
+contribute my language to the AF
+but have to I guess abstain 
+
+554
+00:33:31,760 --> 00:33:34,800
+friend. 
+There's just a lot of 
+
+555
+00:33:34,800 --> 00:33:39,440
+interesting, interesting things 
+going on. 
+
+556
+00:33:39,440 --> 00:33:43,600
+Well, and ideas, you know, it's 
+just like, oh, if your language 
+
+557
+00:33:43,600 --> 00:33:50,120
+is for an AI, what can we not 
+throw in there that we've thrown
+
+558
+00:33:50,120 --> 00:33:52,880
+into every other language, 
+etcetera, etcetera. 
+
+559
+00:33:52,920 --> 00:33:55,920
+You know what? 
+How do you how do you tune a 
+
+560
+00:33:55,920 --> 00:34:02,280
+language for an AI and include 
+humans but not human first? 
+
+561
+00:34:02,320 --> 00:34:06,160
+Yeah, and I there's so many 
+experiments happening in other 
+
+562
+00:34:06,200 --> 00:34:09,199
+states. 
+Because you can generate, you 
+
+563
+00:34:09,199 --> 00:34:12,280
+know you you can. 
+You can easily create a new 
+
+564
+00:34:12,280 --> 00:34:16,239
+language using the AI. 
+Yeah, that's one of the 
+
+565
+00:34:16,239 --> 00:34:21,360
+interesting things on the AIF is
+that, that we're not opposed to 
+
+566
+00:34:21,360 --> 00:34:24,280
+having competing things in the 
+foundation. 
+
+567
+00:34:24,560 --> 00:34:28,000
+And so, so I think like agent 
+programming languages, we're, 
+
+568
+00:34:28,000 --> 00:34:30,639
+we're never going to be able to 
+pick the one winner, you know, 
+
+569
+00:34:30,639 --> 00:34:32,600
+because there's not, they're 
+probably not going to be no. 
+
+570
+00:34:33,000 --> 00:34:37,679
+I think it would just be 
+interesting to have a a clearing
+
+571
+00:34:37,679 --> 00:34:42,320
+house for here's here are the 
+issues that people have come 
+
+572
+00:34:42,320 --> 00:34:43,960
+across. 
+Here are the experiments that 
+
+573
+00:34:43,960 --> 00:34:46,440
+they've done. 
+You know a place that you can go
+
+574
+00:34:46,440 --> 00:34:49,040
+and and kind of find all that 
+information. 
+
+575
+00:34:49,560 --> 00:34:52,120
+Maybe a good place to start 
+would be the working group. 
+
+576
+00:34:52,120 --> 00:34:56,239
+So we could have a working group
+around agentic language, agent 
+
+577
+00:34:56,239 --> 00:35:01,120
+first languages and and start to
+see if there's common themes and
+
+578
+00:35:01,120 --> 00:35:03,680
+and things that can be shared 
+across that space. 
+
+579
+00:35:03,960 --> 00:35:04,640
+Right. 
+Yeah. 
+
+580
+00:35:05,160 --> 00:35:08,200
+So Angie, tell me about the 
+connection to the Linux 
+
+581
+00:35:08,200 --> 00:35:13,160
+Foundation. 
+You know, Linux Foundation seems
+
+582
+00:35:13,160 --> 00:35:16,640
+just by naming that it's about 
+Linux, but but give us the 
+
+583
+00:35:16,640 --> 00:35:21,120
+broader picture on that. 
+So yeah, Linux Foundation, tried
+
+584
+00:35:21,120 --> 00:35:25,120
+and true established foundation,
+been here a couple of decades. 
+
+585
+00:35:26,920 --> 00:35:30,160
+Of course, I think they started 
+out as, you know, the project 
+
+586
+00:35:30,160 --> 00:35:35,960
+for, for, for Linux, but has 
+since expanded like quite a bit.
+
+587
+00:35:36,480 --> 00:35:40,520
+So they have multiple 
+foundations that are under the 
+
+588
+00:35:40,520 --> 00:35:44,440
+Linux foundation, like CNCF, the
+cloud native computing 
+
+589
+00:35:44,440 --> 00:35:48,760
+foundation, where Kubernetes, 
+that's Kubernetes Home, you 
+
+590
+00:35:48,760 --> 00:35:52,800
+know, so that's like the largest
+foundation under Linux 
+
+591
+00:35:52,800 --> 00:35:55,440
+foundation. 
+And then there's several others,
+
+592
+00:35:55,440 --> 00:36:00,640
+Pie, Torch, you know, Open 
+search, there are several other 
+
+593
+00:36:01,520 --> 00:36:04,400
+foundations. 
+And so a Genteke AI Foundation 
+
+594
+00:36:04,400 --> 00:36:06,600
+is just one of those 
+foundations. 
+
+595
+00:36:06,960 --> 00:36:10,600
+Because you could have gone with
+what Apache or? 
+
+596
+00:36:11,360 --> 00:36:13,560
+It's another foundation. 
+Yeah, I mean, there's a few 
+
+597
+00:36:13,560 --> 00:36:18,240
+there, aren't there several that
+that you could have gone with, 
+
+598
+00:36:18,880 --> 00:36:21,520
+right, right. 
+Yeah, I think it's been been 
+
+599
+00:36:21,520 --> 00:36:23,040
+great under the Linux 
+Foundation. 
+
+600
+00:36:23,040 --> 00:36:26,560
+I mean, obviously Jim is just 
+such a such a great dude. 
+
+601
+00:36:26,560 --> 00:36:28,680
+So, so it's great to have have 
+him. 
+
+602
+00:36:29,080 --> 00:36:32,360
+I'm kind of at the helm of of 
+the top right like like he's, 
+
+603
+00:36:32,400 --> 00:36:35,280
+you know, CEO of Linux 
+Foundation or however you put 
+
+604
+00:36:35,280 --> 00:36:36,520
+that. 
+Yeah, yeah. 
+
+605
+00:36:36,520 --> 00:36:41,920
+And he's very, he's very 
+involved in a lot of what we do.
+
+606
+00:36:42,560 --> 00:36:46,280
+He actually was the acting 
+executive director before we all
+
+607
+00:36:46,280 --> 00:36:49,880
+came over. 
+And so he personally recruited 
+
+608
+00:36:49,880 --> 00:36:53,000
+all of us like, come help me run
+this so that I can get out of 
+
+609
+00:36:53,000 --> 00:36:55,680
+the weeds. 
+But yeah, he's still, we have 
+
+610
+00:36:55,680 --> 00:36:58,080
+his support still, you know, for
+anything we need. 
+
+611
+00:36:58,640 --> 00:37:03,600
+Yeah, yeah, yeah. 
+So give us a picture of what the
+
+612
+00:37:03,600 --> 00:37:06,160
+next year looks like for the 
+foundation. 
+
+613
+00:37:06,160 --> 00:37:08,960
+What's what's on your horizon 
+is, you know, we're getting to 
+
+614
+00:37:08,960 --> 00:37:11,280
+the end of year one of the 
+foundation. 
+
+615
+00:37:11,280 --> 00:37:14,040
+What's what's going to be new 
+and exciting and different in 
+
+616
+00:37:14,040 --> 00:37:18,720
+Year 2? 
+Yeah, I think still growing, 
+
+617
+00:37:18,800 --> 00:37:21,440
+right? 
+I think there's still a lot of 
+
+618
+00:37:21,440 --> 00:37:28,520
+problems to solve, so we want to
+make sure that we remain this 
+
+619
+00:37:28,520 --> 00:37:34,560
+open space, you know, and 
+honestly find ways to become 
+
+620
+00:37:34,560 --> 00:37:37,520
+even more open. 
+So, you know, there's a couple 
+
+621
+00:37:37,520 --> 00:37:42,440
+of examples I share today where 
+we kind of course corrected 
+
+622
+00:37:42,440 --> 00:37:46,080
+like, you know, with, with what 
+type of projects can come in or 
+
+623
+00:37:46,320 --> 00:37:50,000
+even those working groups used 
+to be a members only feature 
+
+624
+00:37:50,000 --> 00:37:53,920
+that's now just kind of open to 
+to any and everyone. 
+
+625
+00:37:53,920 --> 00:37:58,480
+And so, you know, just finding 
+more opportunities to bring more
+
+626
+00:37:58,480 --> 00:38:05,440
+of the community in and, and be 
+that that trusted neutral home 
+
+627
+00:38:05,440 --> 00:38:11,080
+and place where you know, folks 
+can come to find collaborators, 
+
+628
+00:38:11,560 --> 00:38:16,280
+you know, answers to their their
+business problems, projects that
+
+629
+00:38:16,280 --> 00:38:19,240
+they might want to use or, or 
+contribute back to. 
+
+630
+00:38:19,280 --> 00:38:21,880
+Nice. 
+Yeah. 
+
+631
+00:38:21,880 --> 00:38:27,520
+So just like, like continuing 
+to, to grow the, the ways for 
+
+632
+00:38:27,520 --> 00:38:33,000
+people to engage and, and up 
+level their learnings and work 
+
+633
+00:38:33,000 --> 00:38:35,480
+with, collaborate with projects 
+and that sort of thing. 
+
+634
+00:38:35,760 --> 00:38:38,080
+Yeah. 
+What's your what's your view of 
+
+635
+00:38:38,240 --> 00:38:42,400
+how do you grow a community? 
+How do you grow a community? 
+
+636
+00:38:44,920 --> 00:38:49,360
+I think you have to nurture it, 
+much like you grow anything, 
+
+637
+00:38:49,360 --> 00:38:52,160
+right? 
+And so it's one thing to say 
+
+638
+00:38:52,160 --> 00:38:54,960
+like, Oh yeah, we're going to 
+stand up this community. 
+
+639
+00:38:55,280 --> 00:38:59,840
+And I've worked at, you know, 
+commercial places and have done 
+
+640
+00:38:59,840 --> 00:39:01,920
+community building and all of 
+that. 
+
+641
+00:39:02,240 --> 00:39:07,320
+And the bottom line is back to 
+Bruce's point, no one wants you 
+
+642
+00:39:07,320 --> 00:39:10,040
+to sell them something, right? 
+And so if you're only building a
+
+643
+00:39:10,040 --> 00:39:12,960
+community so that you can sell 
+them stuff, people kind of 
+
+644
+00:39:12,960 --> 00:39:17,360
+sussed that out a bit. 
+And so, you know, one way is 
+
+645
+00:39:17,360 --> 00:39:25,440
+just to basically be real, be 
+open, like, you know, give folks
+
+646
+00:39:25,840 --> 00:39:29,720
+a platform and a place where 
+they can come and shape it. 
+
+647
+00:39:30,280 --> 00:39:33,680
+And So what they need and what 
+they want versus, you know, you 
+
+648
+00:39:33,680 --> 00:39:35,760
+kind of running your agenda, you
+know? 
+
+649
+00:39:36,960 --> 00:39:39,800
+It's a good point. 
+Is like, like nobody, probably 
+
+650
+00:39:39,800 --> 00:39:42,440
+nobody wants to be part of a 
+community that is just serving 
+
+651
+00:39:42,440 --> 00:39:45,080
+the, the, you know, people that 
+run the community. 
+
+652
+00:39:45,160 --> 00:39:48,120
+You know, it's like, it's like 
+you run the community in service
+
+653
+00:39:48,120 --> 00:39:49,920
+of what the people in the 
+community need. 
+
+654
+00:39:50,360 --> 00:39:55,120
+Yeah, I ironically, what you're 
+describing is the true meaning 
+
+655
+00:39:55,120 --> 00:40:00,680
+of marketing, which is finding 
+out what people need, not trying
+
+656
+00:40:00,680 --> 00:40:03,000
+to push what you have on them. 
+Yeah. 
+
+657
+00:40:06,040 --> 00:40:08,200
+Yeah. 
+It's been forgotten? 
+
+658
+00:40:08,200 --> 00:40:11,560
+Mostly, yeah. 
+And I like that you framed it 
+
+659
+00:40:11,560 --> 00:40:15,920
+under nurturing because I think 
+sometimes people in marketing 
+
+660
+00:40:16,120 --> 00:40:18,440
+think like, oh, let's create a 
+community. 
+
+661
+00:40:18,680 --> 00:40:20,680
+And then they don't do the 
+nurture. 
+
+662
+00:40:20,680 --> 00:40:23,480
+And then they wonder why it's 
+not growing and wonder why 
+
+663
+00:40:23,680 --> 00:40:25,400
+nobody wants to be part of their
+community. 
+
+664
+00:40:25,400 --> 00:40:28,520
+So it it takes a lot of work to 
+nurture a community. 
+
+665
+00:40:28,600 --> 00:40:32,640
+It really does. 
+And you know, we with 86 
+
+666
+00:40:32,640 --> 00:40:38,320
+chapters, we get a lot of 
+requests every day from, you 
+
+667
+00:40:38,320 --> 00:40:42,320
+know, these communities who are 
+like, we need this or we need 
+
+668
+00:40:42,320 --> 00:40:45,040
+that and what? 
+Kind of requests do you get? 
+
+669
+00:40:46,200 --> 00:40:50,160
+We need a space, you know, to be
+able to bring people together 
+
+670
+00:40:51,600 --> 00:40:53,640
+and things, you know, like basic
+stuff. 
+
+671
+00:40:53,640 --> 00:40:58,000
+We need pizza for folks, you 
+know, you know what I mean? 
+
+672
+00:40:58,000 --> 00:41:01,920
+Or hey, can can one of you all 
+come in and speak? 
+
+673
+00:41:01,920 --> 00:41:04,560
+I think it would mean a lot. 
+I told you I've been to China 
+
+674
+00:41:04,560 --> 00:41:07,400
+twice this year. 
+I've never been to China before 
+
+675
+00:41:07,400 --> 00:41:09,280
+this year. 
+Now I've gone twice and that's 
+
+676
+00:41:09,280 --> 00:41:13,280
+because that that community is 
+reaching out and it's really 
+
+677
+00:41:13,480 --> 00:41:17,600
+unique there because they're 
+kind of closed off from the 
+
+678
+00:41:17,600 --> 00:41:19,480
+world. 
+So we can't see into there. 
+
+679
+00:41:19,480 --> 00:41:23,680
+They can't really see out to us.
+And so they're like, Hey, we 
+
+680
+00:41:23,680 --> 00:41:26,280
+need your presence. 
+Like I've been twice. 
+
+681
+00:41:26,280 --> 00:41:29,960
+My executive director has been 
+maybe three times separately, 
+
+682
+00:41:29,960 --> 00:41:31,600
+right? 
+And so we have to kind of go 
+
+683
+00:41:31,600 --> 00:41:35,400
+there and touch base and let 
+them see us and, you know, 
+
+684
+00:41:35,600 --> 00:41:39,840
+actually talk with them and, 
+and, and, you know, form those 
+
+685
+00:41:39,840 --> 00:41:44,800
+relationships. 
+Do you think in the age of AI 
+
+686
+00:41:44,800 --> 00:41:50,560
+that this in person community 
+connection has even more value 
+
+687
+00:41:50,560 --> 00:41:54,280
+than it did before Because 
+people like need it more? 
+
+688
+00:41:54,280 --> 00:41:56,320
+I don't know. 
+What's your take on? 
+
+689
+00:41:56,520 --> 00:41:59,520
+Has it changed? 
+I think people are really hungry
+
+690
+00:41:59,520 --> 00:42:01,920
+for it. 
+It's what I'm seeing at the 
+
+691
+00:42:01,920 --> 00:42:03,600
+event. 
+So you mentioned like, oh, the, 
+
+692
+00:42:03,960 --> 00:42:07,920
+the rooms are crowded. 
+Like, you know, we, we had a 
+
+693
+00:42:07,920 --> 00:42:10,840
+conference in Amsterdam. 
+I love that conference. 
+
+694
+00:42:10,840 --> 00:42:16,880
+This one was like maybe about 
+15102 thousand people every 
+
+695
+00:42:16,880 --> 00:42:20,520
+session until the very last one.
+And this is a Thursday, Friday, 
+
+696
+00:42:20,720 --> 00:42:23,880
+so you picture like Friday in 
+the day, it's going to start 
+
+697
+00:42:23,880 --> 00:42:26,760
+dying down. 
+You know, the rooms might be 
+
+698
+00:42:26,760 --> 00:42:31,800
+half full, even last sessions in
+the day Friday standing room 
+
+699
+00:42:31,800 --> 00:42:36,400
+only because people were so 
+hungry for the knowledge. 
+
+700
+00:42:36,440 --> 00:42:39,200
+And you say, well, you can get 
+the knowledge from your agent. 
+
+701
+00:42:39,200 --> 00:42:41,680
+You can get it. 
+You can watch it on YouTube. 
+
+702
+00:42:41,720 --> 00:42:45,560
+Everybody is writing blog posts 
+or at least their agents are. 
+
+703
+00:42:45,880 --> 00:42:49,720
+But a lot of this stuff, I think
+you all can see this probably as
+
+704
+00:42:49,720 --> 00:42:51,760
+well. 
+A lot of the content that's 
+
+705
+00:42:51,760 --> 00:42:55,680
+being produced is like agent 
+generator AI generating. 
+
+706
+00:42:55,680 --> 00:43:00,160
+It's like, I don't want that. 
+I want, I want to hear from you,
+
+707
+00:43:00,160 --> 00:43:02,200
+James. 
+I want to hear your thoughts and
+
+708
+00:43:02,200 --> 00:43:04,400
+your perspectives, Bruce. 
+I want to hear what you're 
+
+709
+00:43:04,400 --> 00:43:06,280
+talking about. 
+And so I think people are 
+
+710
+00:43:06,280 --> 00:43:10,040
+becoming even more hungry for 
+that, you know, and, and just 
+
+711
+00:43:10,040 --> 00:43:13,520
+being able to like, even find 
+collaborators. 
+
+712
+00:43:13,520 --> 00:43:16,640
+So like somebody just posted 
+yesterday, like, man, I, I had 
+
+713
+00:43:16,640 --> 00:43:19,280
+an idea of a product. 
+I didn't know where to go with 
+
+714
+00:43:19,280 --> 00:43:21,720
+it. 
+I came to agent con and man, I 
+
+715
+00:43:21,720 --> 00:43:25,520
+met with these people from open 
+AI have met with these people, 
+
+716
+00:43:25,720 --> 00:43:28,960
+you know, from this company. 
+And then finally I was able to 
+
+717
+00:43:28,960 --> 00:43:32,040
+like kind of get my thoughts in 
+shape and actually ship 
+
+718
+00:43:32,040 --> 00:43:35,200
+something, you know? 
+Yeah, yeah. 
+
+719
+00:43:35,200 --> 00:43:41,320
+That and the human connection 
+is, is, at least for me, has 
+
+720
+00:43:41,320 --> 00:43:44,040
+become more important in the age
+of AI. 
+
+721
+00:43:44,040 --> 00:43:47,800
+It's like I, I now spend a lot 
+of the day interacting with my 
+
+722
+00:43:47,800 --> 00:43:51,520
+agent. 
+And it sure is nice when I get 
+
+723
+00:43:51,520 --> 00:43:55,360
+to act, interact with a actual 
+human, and especially nice when 
+
+724
+00:43:55,360 --> 00:43:58,320
+I get to do that in person. 
+It's just like the value of that
+
+725
+00:43:58,320 --> 00:44:02,280
+has increased because I'm I'm 
+talking to a fake human. 
+
+726
+00:44:02,280 --> 00:44:06,360
+Most I I think so. 
+And you know what? 
+
+727
+00:44:07,200 --> 00:44:09,720
+And that human is not going to 
+always agree with you like 
+
+728
+00:44:09,720 --> 00:44:12,200
+you're AI, you know, and just 
+kind of tell you whatever you 
+
+729
+00:44:12,200 --> 00:44:14,680
+want to hear. 
+You actually have a debate in a 
+
+730
+00:44:14,680 --> 00:44:18,240
+real conversation, you know. 
+Yeah, that's true. 
+
+731
+00:44:18,720 --> 00:44:20,920
+There's. 
+So the unique thing about humans
+
+732
+00:44:20,920 --> 00:44:24,480
+is that we we're not just, 
+you're absolutely right all the 
+
+733
+00:44:24,480 --> 00:44:28,120
+time. 
+I mean, unless you surround 
+
+734
+00:44:28,120 --> 00:44:31,840
+yourself with people who just 
+think you're, everything you say
+
+735
+00:44:31,840 --> 00:44:34,200
+is wonderful. 
+That's true, but then surround 
+
+736
+00:44:34,200 --> 00:44:37,280
+yourself with AI instead. 
+Yeah, sycophantic AI. 
+
+737
+00:44:38,000 --> 00:44:41,840
+Yeah, maybe What we need to do 
+is create the non sycophantic 
+
+738
+00:44:42,040 --> 00:44:47,400
+AI, the disagreeable AI. 
+Yeah, you come up with an idea. 
+
+739
+00:44:47,400 --> 00:44:50,360
+No, that's dumb. 
+I should do this instead. 
+
+740
+00:44:50,760 --> 00:44:53,080
+Oh wow, it's like being on Stack
+Overflow again. 
+
+741
+00:44:54,920 --> 00:44:57,440
+You'd think that since AI was 
+trained on Stack Overflow, I'd 
+
+742
+00:44:57,440 --> 00:44:59,720
+have a little more of. 
+That you're doing it wrong. 
+
+743
+00:45:00,800 --> 00:45:04,200
+You shouldn't even use that 
+language or that technique. 
+
+744
+00:45:06,800 --> 00:45:11,960
+Yeah, well, I don't it's been so
+fun to to be part of the AIF and
+
+745
+00:45:11,960 --> 00:45:14,920
+and to be part of what really 
+feels like, you know, the 
+
+746
+00:45:14,920 --> 00:45:19,640
+foundations of the future in in 
+so many new ways. 
+
+747
+00:45:19,640 --> 00:45:23,160
+I mean, we're there's been so 
+much created in just the last 
+
+748
+00:45:23,160 --> 00:45:26,880
+year and so many of these 
+projects are going to, you know,
+
+749
+00:45:26,880 --> 00:45:30,040
+we're going to look back on them
+like, oh, that was like the HTTP
+
+750
+00:45:30,040 --> 00:45:34,080
+of this era. 
+And that was, you know, the CSS 
+
+751
+00:45:34,080 --> 00:45:38,280
+hopefully not of that's a bad 
+one. 
+
+752
+00:45:38,280 --> 00:45:40,960
+But you know, there's just so 
+many pieces that that are 
+
+753
+00:45:41,040 --> 00:45:43,160
+foundational. 
+Yeah. 
+
+754
+00:45:43,200 --> 00:45:48,400
+That that are that we need many 
+different perspectives and many 
+
+755
+00:45:48,400 --> 00:45:51,480
+different companies to be 
+contributing to and working 
+
+756
+00:45:51,480 --> 00:45:55,120
+together in a neutral place. 
+And so, yeah. 
+
+757
+00:45:56,000 --> 00:45:59,400
+It's good that you guys jumped 
+in and got that started. 
+
+758
+00:46:01,480 --> 00:46:04,520
+There's a bunch of bunch of 
+other things, and maybe you'll 
+
+759
+00:46:04,520 --> 00:46:09,200
+be a model for for other things 
+because obviously it's going to,
+
+760
+00:46:09,280 --> 00:46:13,400
+I mean, it's already spreading 
+out into solving math problems 
+
+761
+00:46:13,400 --> 00:46:17,400
+and solving engineering problems
+and on and on and on. 
+
+762
+00:46:17,920 --> 00:46:22,560
+And I think we're going to need 
+some structure support 
+
+763
+00:46:22,920 --> 00:46:26,520
+education. 
+Yeah, the change in education 
+
+764
+00:46:26,600 --> 00:46:28,640
+that. 
+What's your thoughts on 
+
+765
+00:46:28,640 --> 00:46:33,880
+certification programs? 
+Well, we actually just lost one 
+
+766
+00:46:33,880 --> 00:46:41,160
+for MCP, I think. 
+I think, you know, I think 
+
+767
+00:46:41,160 --> 00:46:44,880
+there's still a need for it, 
+especially now because I can get
+
+768
+00:46:45,120 --> 00:46:47,920
+anybody can get the answer 
+pretty quickly for things. 
+
+769
+00:46:48,280 --> 00:46:53,120
+And so like confidence in does 
+this person actually notice for 
+
+770
+00:46:53,120 --> 00:46:59,360
+real has gotten lower. 
+And I'll tell you that as even 
+
+771
+00:46:59,360 --> 00:47:04,400
+someone who like needs to hire 
+engineers, you know, it's like 
+
+772
+00:47:05,320 --> 00:47:08,000
+they BS and me who knows 
+anymore, right? 
+
+773
+00:47:08,000 --> 00:47:10,680
+You can like kind of get your 
+agent to prep you for an 
+
+774
+00:47:10,680 --> 00:47:13,400
+interview or whatever. 
+And people sound like they know 
+
+775
+00:47:13,400 --> 00:47:17,160
+what they're talking about. 
+So, you know, with the the 
+
+776
+00:47:17,160 --> 00:47:22,200
+proctored certification exams, 
+at least you know, you know, OK,
+
+777
+00:47:22,200 --> 00:47:26,400
+this person like actually earned
+this certification and they 
+
+778
+00:47:26,400 --> 00:47:28,720
+demonstrated their knowledge of 
+something. 
+
+779
+00:47:28,720 --> 00:47:31,000
+So you. 
+Know so tricky though because 
+
+780
+00:47:31,000 --> 00:47:36,000
+there was the Java the Java 
+certification process that 
+
+781
+00:47:36,360 --> 00:47:40,280
+somebody could pass and they 
+still didn't really understand 
+
+782
+00:47:40,960 --> 00:47:43,160
+how to program. 
+Really. 
+
+783
+00:47:43,200 --> 00:47:45,240
+What's there? 
+Oh yeah, yeah. 
+
+784
+00:47:45,760 --> 00:47:47,920
+I mean, hopefully it's gotten 
+better since I got. 
+
+785
+00:47:47,960 --> 00:47:54,040
+Certified back on on Java 2 and 
+so back then like you had to 
+
+786
+00:47:54,040 --> 00:47:56,720
+know your stuff like did it get 
+a little easier? 
+
+787
+00:47:57,240 --> 00:47:59,600
+I think there was a drift, I 
+think is what happened. 
+
+788
+00:47:59,600 --> 00:48:03,760
+I think initially it actually 
+was good at validating people 
+
+789
+00:48:03,760 --> 00:48:10,000
+knew things and then and then it
+it, you know, it got more soft 
+
+790
+00:48:10,320 --> 00:48:15,080
+and so and so, and then there 
+was things like like J2EE 
+
+791
+00:48:15,080 --> 00:48:16,560
+certification or something, 
+right? 
+
+792
+00:48:16,560 --> 00:48:19,200
+Right. 
+Well, and I think the other 
+
+793
+00:48:19,200 --> 00:48:22,600
+thing was that there were 
+certification companies. 
+
+794
+00:48:22,640 --> 00:48:25,800
+I mean it became. 
+AII think that's where things 
+
+795
+00:48:25,800 --> 00:48:27,600
+went wrong. 
+Yeah, 'cause like, like if this 
+
+796
+00:48:27,600 --> 00:48:31,520
+is a profit Center for a 
+company, then maybe it's not 
+
+797
+00:48:31,520 --> 00:48:34,800
+serving articles. 
+Yeah, yeah, yeah. 
+
+798
+00:48:34,800 --> 00:48:36,680
+It's tricky certification. 
+Yeah. 
+
+799
+00:48:36,760 --> 00:48:39,640
+But I, I think there is like 
+you're saying like, like more 
+
+800
+00:48:39,640 --> 00:48:43,720
+value now assuming that the 
+certificate, the person who's 
+
+801
+00:48:43,720 --> 00:48:47,000
+created the certification has 
+done it well to actually 
+
+802
+00:48:47,000 --> 00:48:50,720
+validate, you know, someone's 
+knowledge in a, in a real way. 
+
+803
+00:48:50,720 --> 00:48:54,160
+So, but how do you then know 
+that it comes down to trust? 
+
+804
+00:48:54,160 --> 00:48:57,200
+Do you trust the? 
+The AIF in this case has done a 
+
+805
+00:48:57,200 --> 00:48:59,800
+good job of creating their 
+certification program and. 
+
+806
+00:48:59,920 --> 00:49:04,720
+And, and that was, so I helped 
+lead that initiative with the 
+
+807
+00:49:04,720 --> 00:49:07,880
+Linux Foundation that has a lot 
+of experience in this sort of 
+
+808
+00:49:07,880 --> 00:49:11,560
+thing. 
+And one of the ways that I went 
+
+809
+00:49:11,560 --> 00:49:18,160
+about this was to ensure that we
+had subject matter experts from 
+
+810
+00:49:18,280 --> 00:49:22,440
+various companies. 
+Riley had like 12 different 
+
+811
+00:49:22,440 --> 00:49:26,360
+companies represented, so your 
+anthropics and you know, your 
+
+812
+00:49:26,360 --> 00:49:30,080
+Githubs and Microsofts and like 
+all of these various company 
+
+813
+00:49:30,080 --> 00:49:33,640
+hugging face and we're a part of
+this, right? 
+
+814
+00:49:33,640 --> 00:49:38,480
+And so you get a neutral exam 
+where again, it's not like one 
+
+815
+00:49:38,480 --> 00:49:41,800
+company's perspective that 
+they're pushing on you or 
+
+816
+00:49:41,840 --> 00:49:43,000
+whatever. 
+And so. 
+
+817
+00:49:44,160 --> 00:49:46,760
+I think that's actually key 
+though, is like, like the, the 
+
+818
+00:49:46,760 --> 00:49:51,160
+certification in some way exists
+so that employers can can make 
+
+819
+00:49:51,160 --> 00:49:54,400
+better hiring decisions. 
+And so getting the employers 
+
+820
+00:49:54,400 --> 00:50:00,120
+actually involved in in, in that
+certification like creation so 
+
+821
+00:50:00,120 --> 00:50:03,560
+that so that then it actually 
+serves their needs, you know, 
+
+822
+00:50:03,560 --> 00:50:05,440
+and yeah, that makes sense. 
+I. 
+
+823
+00:50:05,440 --> 00:50:06,200
+Like that, Yeah. 
+And I. 
+
+824
+00:50:06,480 --> 00:50:08,360
+Don't know if other 
+certification. 
+
+825
+00:50:08,680 --> 00:50:11,200
+Well, I think one of the 
+problems was that, you know, 
+
+826
+00:50:11,200 --> 00:50:15,320
+Java was A1, it was just sun. 
+Yeah. 
+
+827
+00:50:15,520 --> 00:50:19,200
+So, but yeah, yeah. 
+So the foundations seem like 
+
+828
+00:50:19,200 --> 00:50:22,120
+they have a better opportunity 
+because they're they're serving 
+
+829
+00:50:22,120 --> 00:50:24,560
+the companies that are part of 
+the foundation. 
+
+830
+00:50:24,560 --> 00:50:26,800
+More likely to trust the 
+foundation. 
+
+831
+00:50:26,800 --> 00:50:29,760
+Yeah, it's not a for profit 
+company. 
+
+832
+00:50:29,880 --> 00:50:32,520
+Yeah, yeah. 
+Nice. 
+
+833
+00:50:32,800 --> 00:50:36,840
+Well, exciting times. 
+Anything else that we missed, 
+
+834
+00:50:36,840 --> 00:50:42,240
+Angie? 
+No, I think, I think we covered 
+
+835
+00:50:43,120 --> 00:50:44,560
+a lot. 
+Yeah. 
+
+836
+00:50:45,160 --> 00:50:48,680
+Yeah. 
+Well, happy one year to the AIF.
+
+837
+00:50:48,680 --> 00:50:51,000
+Thank you so much. 
+Yeah, it's, I'm looking forward 
+
+838
+00:50:51,000 --> 00:50:53,680
+to the next year. 
+So thanks for joining us and 
+
+839
+00:50:53,880 --> 00:50:55,840
+look forward to seeing you next 
+week to celebrate. 
+
+840
+00:50:56,200 --> 00:50:58,560
+OK, wonderful. 
+Thanks for having me.
+
