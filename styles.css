@@ -42,16 +42,20 @@ img { max-width: 100%; }
   background: var(--green-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
 }
 
-/* Announcement banner (written by .scripts/banner.py) */
-.banner { background: var(--ink); color: #e5e7eb; font-size: .9rem; }
+/* Announcement banner (written by .scripts/banner.py), a bubble below the header */
+.banner { padding: 14px 0; }
+.banner .wrap { display: flex; justify-content: center; }
 .banner-link {
-  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
-  gap: 4px 12px; padding: 9px 0; color: inherit; text-align: center;
+  display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
+  gap: 2px 12px; padding: 10px 22px; border-radius: 999px; text-align: center;
+  background: var(--ink); color: #e5e7eb; font-size: .9rem;
+  box-shadow: var(--shadow); transition: transform .15s ease, box-shadow .15s ease;
 }
-.banner-link:hover { text-decoration: none; }
+.banner-link:hover { text-decoration: none; transform: translateY(-1px); box-shadow: var(--shadow-lg); }
 .banner-title { color: var(--accent); font-weight: 800; }
 .banner-cta { color: #34d399; font-weight: 600; white-space: nowrap; }
 .banner-link:hover .banner-cta { text-decoration: underline; }
+@media (max-width: 640px) { .banner-link { border-radius: var(--radius); padding: 10px 16px; } }
 
 /* Header */
 .site-header {

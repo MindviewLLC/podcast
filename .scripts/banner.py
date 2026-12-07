@@ -7,7 +7,7 @@ To change the banner, edit BANNER below and re-run (or run update.py). To
 remove it, set BANNER = None. Once the day after `until` arrives, the banner is
 removed on the next run, so an event's banner doesn't outlive the event.
 
-The banner sits right after `<body>`, between `<!-- banner -->` and
+The banner sits right after the site header (`</header>`), between `<!-- banner -->` and
 `<!-- /banner -->`, which is how a re-run finds and replaces its own output.
 verify.py fails on a page whose banner differs from what this would write.
 """
@@ -32,6 +32,7 @@ BANNER: dict | None = {
 }
 
 START, END = "<!-- banner -->", "<!-- /banner -->"
+ANCHOR = "</header>\n"   # the banner goes right after the site header
 RE_OWN = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
 
 
@@ -67,7 +68,7 @@ def current(doc: str) -> str:
 
 def apply(doc: str, block: str) -> str:
     doc = RE_OWN.sub("", doc)
-    return doc.replace("<body>\n", "<body>\n" + block, 1)
+    return doc.replace(ANCHOR, ANCHOR + block, 1)
 
 
 def main() -> None:
@@ -76,8 +77,8 @@ def main() -> None:
     changed = 0
     for path in hpp.pages():
         doc = open(path, encoding="utf-8").read()
-        if "<body>\n" not in doc:
-            sys.exit(f"{path}: no <body> line to put the banner after")
+        if ANCHOR not in doc:
+            sys.exit(f"{path}: no </header> line to put the banner after")
         new = apply(doc, block)
         if new != doc:
             with open(path, "w", encoding="utf-8") as f:
