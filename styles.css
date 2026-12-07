@@ -42,6 +42,17 @@ img { max-width: 100%; }
   background: var(--green-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
 }
 
+/* Announcement banner (written by .scripts/banner.py) */
+.banner { background: var(--ink); color: #e5e7eb; font-size: .9rem; }
+.banner-link {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
+  gap: 4px 12px; padding: 9px 0; color: inherit; text-align: center;
+}
+.banner-link:hover { text-decoration: none; }
+.banner-title { color: var(--accent); font-weight: 800; }
+.banner-cta { color: #34d399; font-weight: 600; white-space: nowrap; }
+.banner-link:hover .banner-cta { text-decoration: underline; }
+
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 20;

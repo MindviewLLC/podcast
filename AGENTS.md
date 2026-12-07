@@ -30,7 +30,8 @@ OpenGraph/Twitter/JSON-LD and share row, regenerates `sitemap.xml` and `feed.xml
 result, and requests every outbound link to see that it still resolves.
 **You are responsible for the HTML pages; the tools own everything
 in "Social sharing" below, the `pill--apple`/`pill--youtube`/`pill--discord` episode pills, the
-episode pages' "Transcript" panel and `transcripts/`, plus `sitemap.xml`, `feed.xml`,
+episode pages' "Transcript" panel and `transcripts/`, the announcement banner at the top of every page
+(`<!-- banner -->`; edit `BANNER` in `.scripts/banner.py` to change or remove it), plus `sitemap.xml`, `feed.xml`,
 `llms.txt` and `llms-full.txt`.** Don't hand-write those — write
 the pages, then run the pass. If the tools need to change, change them there
 (they are committed, and shared modules `brand.py`/`hpp.py` keep them in

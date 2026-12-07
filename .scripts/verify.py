@@ -21,6 +21,7 @@ Covers the "Verify before finishing" list in AGENTS.md:
   - no URL uses www.happypathprogramming.com (it only redirects)
   - llms.txt links every episode, guest and topic page, and llms-full.txt has
     a section for every episode, and no llms.txt link text holds HTML
+  - every page carries the banner banner.py would write (or none, if it's off)
   - every saved transcript belongs to an episode page that shows it, and
     feed.xml points at it
 
@@ -36,6 +37,7 @@ import sys
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
+import banner
 import hpp
 from hpp import SITE
 
@@ -203,6 +205,7 @@ def main() -> None:
     paths = hpp.pages()
     ld_blocks = share_rows = 0
     descriptions = meta_descriptions()
+    want_banner = banner.render()
 
     for path in paths:
         doc = open(path, encoding="utf-8").read()
@@ -213,6 +216,9 @@ def main() -> None:
         checker.close()
         if checker.stack:
             problems.append(f"{path}: unclosed {checker.stack}")
+
+        if banner.current(doc) != want_banner:
+            problems.append(f"{path}: banner is out of date (python3 .scripts/banner.py)")
 
         blocks = re.findall(
             r'<script type="application/ld\+json">(.*?)</script>', doc, re.S)

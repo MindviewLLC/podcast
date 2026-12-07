@@ -18,6 +18,7 @@ import os
 
 STEPS = [
     ("feed.py", "fetch the feed once, guard against a stale copy, find episodes without pages"),
+    ("banner.py", "write the announcement banner at the top of every page"),
     ("episode_links.py", "add each episode's Apple Podcasts, YouTube video and Discord links"),
     ("transcripts.py", "save Spotify's transcripts and show them on the episode pages"),
     ("make_cards.py", "draw share cards for new episodes and guests"),

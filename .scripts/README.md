@@ -44,6 +44,7 @@ individual tools, in the order `update.py` runs them:
 | Tool | What it does | Safe to re-run? |
 | --- | --- | --- |
 | `feed.py` | Fetches the feed once (with `--refresh`), retrying past a stale CDN copy, and fails if the feed has an episode without a page or YouTube is ahead of the feed (`--feed-behind-ok` turns the last into a warning). Every later step reads the copy it saved. | Yes, read-only apart from the feed cache. |
+| `banner.py` | Writes the announcement banner (edit `BANNER` at the top of the script; `None` removes it) right after `<body>` on every page. Drops it by itself once its `until` date has passed. | Yes, idempotent — it replaces its own `<!-- banner -->` block. |
 | `episode_links.py` | Adds "Play on Apple Podcasts" (iTunes lookup API), "Watch on YouTube" (the real video, never the podcast re-publish) and "Discuss on Discord" (the show's invite from the feed description) to each episode page's hero pills. Leaves the pages alone if Apple or YouTube can't be fetched. | Yes, idempotent — it replaces its own `pill--apple`/`pill--youtube`/`pill--discord` pills. |
 | `transcripts.py` | Saves each episode's Spotify transcript (the feed's `<podcast:transcript>` SRT) as `transcripts/<slug>.srt` and writes the "Transcript" panel (timestamped paragraphs that seek the player) at the end of the episode page's main column. Keeps the saved copy if Spotify's can't be fetched. | Yes, idempotent — it replaces its own `<!-- transcript -->` block and rewrites an `.srt` only when Spotify's copy changed. |
 | `make_cards.py` | Draws `images/og/episodes/<slug>.jpg` and `images/og/guests/<slug>.jpg` — the per-page 1200×630 OpenGraph cards. | Yes. Draws only files that are **missing**. |
@@ -126,6 +127,7 @@ hpp.py               site constants, the RSS feed (cached in .scripts/.cache/),
 make_og_default.py   the branded fallback card
 make_cards.py        per-episode and per-guest cards
 social.py            OpenGraph/Twitter/JSON-LD/share rows
+banner.py            the announcement banner at the top of every page
 episode_links.py     per-episode Apple Podcasts, YouTube and Discord pills
 transcripts.py       per-episode Spotify transcripts and the page's Transcript panel
 make_sitemap.py      sitemap.xml
