@@ -24,6 +24,11 @@ Covers the "Verify before finishing" list in AGENTS.md:
   - every page carries the banner banner.py would write (or none, if it's off)
   - every saved transcript belongs to an episode page that shows it, and
     feed.xml points at it
+  - every count written on a page (home stats and "All N episodes" / "Browse N
+    guests", the list pages' description and kicker, each topic page's
+    description and lede, the topics index's tag counts) matches the pages on disk
+  - the guests index lists every guest page once, in its JSON-LD ItemList's
+    order, under the right letter and sorted by first name within each letter
 
     python3 .scripts/verify.py
 """
@@ -192,6 +197,89 @@ CARD_SUMMARY = re.compile(
     r'<p class="ep-card-summary">(.*?)</p>', re.S)
 
 
+def expect_count(path: str, doc: str, what: str, pattern: str, want: int) -> None:
+    """The number `pattern` captures on the page must be `want`."""
+    m = re.search(pattern, doc, re.S)
+    if not m:
+        problems.append(f"{path}: can't find {what} (update check_counts in verify.py "
+                        f"if the wording changed)")
+    elif int(m.group(1)) != want:
+        problems.append(f"{path}: {what} says {m.group(1)}, but there are {want}")
+
+
+def check_counts() -> None:
+    """Hand-written counts drift when a run adds an episode or guest and misses one."""
+    episodes = len(hpp.episode_slugs())
+    guests = len([f for f in os.listdir("guests")
+                  if f.endswith(".html") and f != "index.html"])
+    topics = {f[:-5] for f in os.listdir("topics")
+              if f.endswith(".html") and f != "index.html"}
+    desc = r'<meta name="description" content="'
+
+    doc = open("index.html", encoding="utf-8").read()
+    expect_count("index.html", doc, "the Episodes stat",
+                 r'<span class="stat-num">(\d+)</span><span class="stat-label">Episodes<', episodes)
+    expect_count("index.html", doc, "the Guests stat",
+                 r'<span class="stat-num">(\d+)</span><span class="stat-label">Guests<', guests)
+    expect_count("index.html", doc, '"All N episodes"', r'>All (\d+) episodes', episodes)
+    expect_count("index.html", doc, '"Browse N guests"', r'>Browse (\d+) guests', guests)
+
+    for section, n in (("episodes", episodes), ("guests", guests)):
+        path = f"{section}/index.html"
+        doc = open(path, encoding="utf-8").read()
+        expect_count(path, doc, "the meta description", desc + rf'[^"]*?(\d+) {section}', n)
+        expect_count(path, doc, "the kicker", rf'<span class="kicker">(\d+) {section}</span>', n)
+
+    path = "topics/index.html"
+    doc = open(path, encoding="utf-8").read()
+    expect_count(path, doc, "the kicker", r'<span class="kicker">(\d+) topics</span>', len(topics))
+    tags = dict(re.findall(r'<a class="topic-tag" href="\.\./topics/([^"]+)\.html">'
+                           r'.*?<span class="topic-count">(\d+)</span>', doc))
+    for slug in sorted(topics):
+        tpath = f"topics/{slug}.html"
+        tdoc = open(tpath, encoding="utf-8").read()
+        n = len(hpp.appearances(tdoc))
+        if slug not in tags:
+            problems.append(f"{path}: no tag for {tpath}")
+        elif int(tags[slug]) != n:
+            problems.append(f"{path}: {slug} tag count says {tags[slug]}, "
+                            f"but {tpath} lists {n}")
+        expect_count(tpath, tdoc, "the meta description", desc + r'(\d+) ', n)
+        expect_count(tpath, tdoc, "the lede", r'<p class="muted">(\d+) episodes? about', n)
+
+
+def check_guest_order() -> None:
+    """The guests index: A-Z by first name, grouped by first letter, every guest once."""
+    path = "guests/index.html"
+    doc = open(path, encoding="utf-8").read()
+    listed = hpp.guest_index_items()
+    slugs = [s for s, _ in listed]
+    on_disk = sorted(f[:-5] for f in os.listdir("guests")
+                     if f.endswith(".html") and f != "index.html")
+    if sorted(slugs) != on_disk or len(set(slugs)) != len(slugs):
+        missing = sorted(set(on_disk) - set(slugs))
+        extra = sorted(s for s in set(slugs) if slugs.count(s) > 1 or s not in on_disk)
+        problems.append(f"{path}: doesn't list each guest page once "
+                        f"(missing {missing}, extra or repeated {extra})")
+    names = [n for _, n in listed]
+    if names != sorted(names, key=str.casefold):
+        bad = next(b for a, b in zip(names, names[1:]) if a.casefold() > b.casefold())
+        problems.append(f"{path}: guests aren't sorted by first name ({bad} is out of place)")
+    for letter, group in re.findall(
+            r'<h2 class="letter">(.*?)</h2>(.*?)(?=<h2 class="letter">|</section>)', doc, re.S):
+        for name in re.findall(r'<span class="guest-name">(.*?)</span>', group):
+            if not hpp.unesc(name).upper().startswith(letter):
+                problems.append(f"{path}: {hpp.unesc(name)} is under {letter}")
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
+        for node in json.loads(block).get("@graph", []):
+            lst = node.get("mainEntity") or {}
+            if lst.get("@type") == "ItemList":
+                ld = [item.get("name") for item in lst.get("itemListElement", [])]
+                if ld != names:
+                    problems.append(f"{path}: JSON-LD ItemList order differs from the page "
+                                    f"(python3 .scripts/social.py)")
+
+
 def meta_descriptions() -> dict[str, str]:
     """episode slug -> its page's <meta name="description">, unescaped."""
     return {slug: hpp.unesc(hpp.field(
@@ -296,6 +384,8 @@ def main() -> None:
 
     check_small_thumbnails()
     check_topic_icons()
+    check_counts()
+    check_guest_order()
     check_feed()
     check_llms()
     check_transcripts()

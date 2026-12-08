@@ -215,8 +215,10 @@ def strip_generated(doc: str) -> str:
 
 
 # ------------------------------------------------------------------- pages
-def process(path: str, feed: dict[int, dict]) -> None:
-    doc = strip_generated(open(path, encoding="utf-8").read())
+def process(path: str, feed: dict[int, dict]) -> bool:
+    """Rewrite one page's social output; return whether the file changed."""
+    original = open(path, encoding="utf-8").read()
+    doc = strip_generated(original)
     kind, section, slug = hpp.classify(path)
 
     # The title and URL come from the page's own <title> and path, never from
@@ -396,16 +398,18 @@ def process(path: str, feed: dict[int, dict]) -> None:
             share_section(page_url, share_title, share_thing, share_heading)
             + "\n</main>", 1)
     doc = doc.replace("</body>", SHARE_SCRIPT + "\n</body>", 1)
+    if doc == original:
+        return False
     open(path, "w", encoding="utf-8").write(doc)
+    return True
 
 
 def main() -> None:
     hpp.require_root()
     feed = hpp.episodes_from_feed(refresh="--refresh" in sys.argv)
     paths = hpp.pages()
-    for path in paths:
-        process(path, feed)
-    print(f"feed episodes: {len(feed)}; pages rewritten: {len(paths)}")
+    changed = sum(process(path, feed) for path in paths)
+    print(f"feed episodes: {len(feed)}; pages: {len(paths)}; changed: {changed}")
 
 
 if __name__ == "__main__":

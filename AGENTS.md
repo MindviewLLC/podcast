@@ -87,6 +87,10 @@ secrets in `.scripts/`. `.slugignore` keeps it off the site, but the repo is pub
   and topic pages) carries that meta description exactly, never the full prose
   or a character cut; the CSS clamps it to 3 lines. `verify.py` fails on a card
   whose summary differs from its page's meta description.
+  A guest profile URL in parentheses after the guest's name (`Angie Jones
+  (https://x.com/techgirl1908), VP of…`) leaves the prose and the meta
+  description and becomes the first Resources item, labelled with the guest's
+  name, as on #119 and #125.
   **The feed's CDN can serve a copy up to a week old** (`s-maxage=605009`; it
   ignores cache-busting query strings and `Cache-Control: no-cache`), so a
   single fetch can be missing the newest episode. `hpp.fetch_feed` retries and
@@ -184,8 +188,10 @@ they must not (`verify.py` fails if they are).
   (that's how org logos and wrong faces get in), and never use a group photo
   or a logo. When you can't confirm it, use the initials avatar: a missing
   photo is better than a wrong one. Say in the run report where each new photo
-  came from. Get the image via `github.com/<user>.png`,
-  `unavatar.io/{twitter|linkedin}/<user>`, `unavatar.io/<domain>`, or the
+  came from. Get the image via `avatars.githubusercontent.com/<user>?s=400`
+  (`github.com/<user>.png` gets HTTP 403 in cloud sessions),
+  `unavatar.io/{twitter|linkedin}/<user>` (often HTTP 429 in cloud sessions),
+  `unavatar.io/<domain>`, or the
   speaker page's own image URL, and crop it square on the face if it isn't
   square. No photo → deterministic gradient initials avatar.
   Those sources often return PNG: convert to a real JPEG before saving as
@@ -332,7 +338,11 @@ then `twitter:card` / `:site` / `:creator` (`@happypathprog`) / `:title` /
   It also checks that every `transcripts/*.srt` is shown on its episode page and
   linked from `feed.xml`, that `feed.xml` parses and has exactly one item per episode page,
   and that `llms.txt` links every episode, guest and topic page and `llms-full.txt`
-  has a section for every episode.
+  has a section for every episode. Every hand-written count (home stats, "All N
+  episodes", "Browse N guests", the list and topic pages' descriptions, kickers
+  and ledes, the topics index's tag counts) must match the pages on disk, and the
+  guests index must list every guest once, sorted by first name under the right
+  letter.
 - `python3 .scripts/check_links.py` must pass — that is the *outbound* half, and
   it is the last step of `update.py`. It requests every external link on the
   site and fails on
