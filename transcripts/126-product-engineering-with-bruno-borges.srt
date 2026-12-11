@@ -1,0 +1,5073 @@
+1
+00:00:01,080 --> 00:00:03,400
+Welcome to Happy Path 
+Programming. 
+
+2
+00:00:03,760 --> 00:00:05,560
+I'm Bruce Eckel. 
+I'm James Ward. 
+
+3
+00:00:07,760 --> 00:00:09,480
+All right. 
+Welcome to Happy Path 
+
+4
+00:00:09,480 --> 00:00:12,080
+Programming. 
+We are on a roll. 
+
+5
+00:00:12,800 --> 00:00:14,680
+It's. 
+You are on a roll. 
+
+6
+00:00:15,040 --> 00:00:18,320
+We've been doing good, we're 
+finally back to good rhythm so 
+
+7
+00:00:18,320 --> 00:00:21,200
+and we've got winter tech form 
+coming up. 
+
+8
+00:00:21,280 --> 00:00:25,840
+We do March 1st through 5th. 
+Everything is up there. 
+
+9
+00:00:27,040 --> 00:00:29,960
+We've got the. 
+It'll be at the Center for the 
+
+10
+00:00:29,960 --> 00:00:32,800
+Arts again, which is a wonderful
+space to have it. 
+
+11
+00:00:34,040 --> 00:00:37,720
+Lots of good views, lots of. 
+Yeah, it's just, it's, it's 
+
+12
+00:00:37,720 --> 00:00:41,120
+really nice and we'll. 
+And it's yeah, it's all open 
+
+13
+00:00:41,120 --> 00:00:48,600
+spaces and spontaneous workshops
+and looks like, you know, well 
+
+14
+00:00:48,600 --> 00:00:52,440
+we have some snow here, probably
+get some more by then. 
+
+15
+00:00:52,480 --> 00:00:57,840
+Yeah. 
+And so, yeah, it's like, well, 
+
+16
+00:00:57,840 --> 00:01:03,840
+we call it a conference and 
+retreat because it is. 
+
+17
+00:01:03,840 --> 00:01:07,080
+It's a retreat, so. 
+People go away energized. 
+
+18
+00:01:07,320 --> 00:01:12,560
+They go away energized. 
+It doesn't, we don't like push 
+
+19
+00:01:12,560 --> 00:01:17,880
+you to do everything. 
+It's it's like, hey, if you need
+
+20
+00:01:17,880 --> 00:01:22,440
+to take a rest or go do 
+something rejuvenative, you are 
+
+21
+00:01:22,440 --> 00:01:23,840
+encouraged to do so. 
+Yeah. 
+
+22
+00:01:24,200 --> 00:01:26,960
+So that's great. 
+Winner Tech forum.com. 
+
+23
+00:01:26,960 --> 00:01:28,600
+Yeah, we'll have to get Bruno up
+here. 
+
+24
+00:01:28,760 --> 00:01:30,960
+Yeah. 
+So Speaking of Bruno, we have 
+
+25
+00:01:30,960 --> 00:01:35,200
+Bruno Borges with us today. 
+Bruno, you and I go way back, 
+
+26
+00:01:35,200 --> 00:01:39,080
+like decades back being in the 
+Java community and Java 
+
+27
+00:01:39,080 --> 00:01:43,080
+champions and, you know, been 
+been doing a lot of the same, 
+
+28
+00:01:43,680 --> 00:01:46,840
+been on the same journey in a 
+lot of ways and now turning into
+
+29
+00:01:46,840 --> 00:01:49,560
+the world of AI. 
+So yeah, say hi and introduce 
+
+30
+00:01:49,560 --> 00:01:52,000
+yourself and. 
+Well, hello, Yeah, hello 
+
+31
+00:01:52,000 --> 00:01:53,440
+everybody. 
+Yeah, I'm from the Borges. 
+
+32
+00:01:54,160 --> 00:01:57,240
+I work at Microsoft, James. 
+That I know for I would say 
+
+33
+00:01:57,760 --> 00:02:01,160
+almost 10 years maybe. 
+James yeah, at least, at least. 
+
+34
+00:02:01,320 --> 00:02:04,760
+Right. 
+And yeah, thanks for having me. 
+
+35
+00:02:04,920 --> 00:02:06,520
+I'm looking forward for the 
+conversation. 
+
+36
+00:02:07,160 --> 00:02:08,280
+Awesome. 
+Yeah. 
+
+37
+00:02:08,280 --> 00:02:11,400
+So let's start with some of your
+recent projects. 
+
+38
+00:02:12,080 --> 00:02:15,920
+I think, you know, like many of 
+us, there was always ideas and 
+
+39
+00:02:15,920 --> 00:02:19,440
+sometimes we would get to tackle
+those ideas. 
+
+40
+00:02:19,640 --> 00:02:24,480
+And now in the world of AI, 
+you've just become a factory of 
+
+41
+00:02:24,640 --> 00:02:27,960
+taking these ideas and getting 
+them out there and building 
+
+42
+00:02:27,960 --> 00:02:29,960
+things to to solve some 
+interesting problems. 
+
+43
+00:02:29,960 --> 00:02:33,000
+So, so you can give us an 
+overview or you can dive into 
+
+44
+00:02:33,000 --> 00:02:36,800
+one wherever you want to want 
+want to cover for what you've 
+
+45
+00:02:36,800 --> 00:02:39,480
+been building. 
+Yeah, I think as just like 
+
+46
+00:02:39,480 --> 00:02:44,320
+everybody who has access to a 
+reasonable amount or unlimited 
+
+47
+00:02:44,320 --> 00:02:49,040
+amount of tokens can achieve 
+these days, you know, we have, 
+
+48
+00:02:49,120 --> 00:02:52,120
+we have so many ideas that are 
+in the drought for many decades 
+
+49
+00:02:52,120 --> 00:02:56,600
+and then eventually, suddenly 
+now we have the resources to 
+
+50
+00:02:56,600 --> 00:02:59,720
+implement those ideas without 
+asking for permission, without 
+
+51
+00:02:59,720 --> 00:03:02,440
+asking for help and just, you 
+know, just getting it done. 
+
+52
+00:03:02,440 --> 00:03:06,440
+So I, I think it's a great time 
+to be perhaps an experienced 
+
+53
+00:03:06,440 --> 00:03:10,240
+developer who knows what we are 
+doing and being able to build 
+
+54
+00:03:10,240 --> 00:03:13,880
+something perhaps without the 
+deep understanding of a 
+
+55
+00:03:13,880 --> 00:03:16,360
+particular language, a 
+particular runtime, but having 
+
+56
+00:03:16,360 --> 00:03:20,080
+the, the, the understanding of 
+the overall software 
+
+57
+00:03:21,640 --> 00:03:24,960
+methodologies can help us, can 
+help us build something cool. 
+
+58
+00:03:25,480 --> 00:03:28,040
+And, and I say that because I, I
+do have friends who are 
+
+59
+00:03:28,920 --> 00:03:31,840
+questioning me. 
+Hey, should I going to computer 
+
+60
+00:03:31,840 --> 00:03:34,480
+science these days? 
+And I'm like, that's a tough 
+
+61
+00:03:34,480 --> 00:03:37,760
+question. 
+You know, for those, for those 
+
+62
+00:03:37,760 --> 00:03:40,600
+that are trying to enter into 
+the market, it's really 
+
+63
+00:03:40,600 --> 00:03:46,400
+difficult, but, but there are, 
+there are happy path to, to, to 
+
+64
+00:03:46,400 --> 00:03:48,800
+get into the industry. 
+And there, there are happy paths
+
+65
+00:03:48,840 --> 00:03:52,600
+as well for becoming an expert 
+even in the time of AI. 
+
+66
+00:03:52,960 --> 00:03:56,160
+And I think, and I think for 
+those that are in the industry 
+
+67
+00:03:56,160 --> 00:04:01,160
+for a for a while, AI can be a 
+great tool for implementing 
+
+68
+00:04:01,160 --> 00:04:04,960
+those ideas back in the days and
+you know, validating if those 
+
+69
+00:04:04,960 --> 00:04:07,920
+ideas were good in the 1st 
+place, you know? 
+
+70
+00:04:08,720 --> 00:04:14,160
+Yeah, my first experience, I 
+guess it was during the pandemic
+
+71
+00:04:14,160 --> 00:04:17,600
+maybe, and I had been learning 
+Rust. 
+
+72
+00:04:18,600 --> 00:04:21,519
+I'm just on my own watching 
+videos, you know, kind of slowly
+
+73
+00:04:21,519 --> 00:04:26,760
+picking it up. 
+And then I think it was ChatGPT 
+
+74
+00:04:26,760 --> 00:04:32,160
+came along and I started when I 
+was looking at a new topic, I 
+
+75
+00:04:32,160 --> 00:04:35,760
+would say, OK, create a little 
+example for me. 
+
+76
+00:04:36,200 --> 00:04:39,960
+And it was interesting because 
+the examples were almost always 
+
+77
+00:04:40,000 --> 00:04:45,000
+broken. 
+So for me, it was the exercise 
+
+78
+00:04:45,000 --> 00:04:48,200
+of going in. 
+I had to study the example and 
+
+79
+00:04:48,200 --> 00:04:50,480
+understand why it didn't work 
+and then I'd fix it. 
+
+80
+00:04:50,720 --> 00:04:53,440
+So it was almost like I had this
+constant stream of little 
+
+81
+00:04:53,440 --> 00:05:00,040
+quizzes and my understanding 
+just accelerated dramatically 
+
+82
+00:05:00,040 --> 00:05:04,600
+because I had this this tool. 
+So I suppose that would be a, a 
+
+83
+00:05:04,600 --> 00:05:07,120
+way to do it if you were trying 
+to learn something new. 
+
+84
+00:05:07,120 --> 00:05:10,880
+It's like, give me an example 
+that all the examples you give 
+
+85
+00:05:10,880 --> 00:05:14,920
+me have little flaws in them, so
+I have to go in and understand 
+
+86
+00:05:14,920 --> 00:05:18,360
+it well enough to fix it, yeah. 
+And now there is that. 
+
+87
+00:05:19,680 --> 00:05:23,520
+Go on. 
+With agents now it's like, what?
+
+88
+00:05:23,560 --> 00:05:25,920
+What do we actually need to 
+understand? 
+
+89
+00:05:25,920 --> 00:05:29,880
+I think that's kind of the open 
+question is is I don't have to 
+
+90
+00:05:29,880 --> 00:05:32,640
+understand REST syntax anymore? 
+No. 
+
+91
+00:05:33,000 --> 00:05:34,880
+Like that, those days are over, 
+right? 
+
+92
+00:05:34,880 --> 00:05:39,280
+But I do need to understand 
+engineering practices, how to 
+
+93
+00:05:39,280 --> 00:05:43,800
+architect complex systems. 
+Like there's there's concepts 
+
+94
+00:05:43,800 --> 00:05:47,800
+that are still valuable to 
+understand, but I don't it's 
+
+95
+00:05:47,840 --> 00:05:50,240
+hard to put my finger on exactly
+what those are. 
+
+96
+00:05:50,760 --> 00:05:55,680
+Yeah, well, I mean, like in my 
+case, I was learning Rust part 
+
+97
+00:05:56,200 --> 00:06:00,520
+predominantly to write 
+extensions for Python, for 
+
+98
+00:06:00,520 --> 00:06:02,000
+things that weren't running fast
+enough. 
+
+99
+00:06:02,360 --> 00:06:08,560
+And now it's just OK, turn this 
+function into a Python, you 
+
+100
+00:06:08,560 --> 00:06:11,880
+know, a Rust extension for 
+Python, and it does it and it 
+
+101
+00:06:11,880 --> 00:06:15,280
+works, right, because it has 
+really good guardrails on Rust 
+
+102
+00:06:15,920 --> 00:06:24,120
+and and that keeps changing. 
+So it is, I don't know. 
+
+103
+00:06:24,320 --> 00:06:29,240
+I'm I'm just baffled as to I was
+listening to a podcast 
+
+104
+00:06:29,280 --> 00:06:32,560
+yesterday. 
+I think it was the guy who wrote
+
+105
+00:06:32,640 --> 00:06:34,080
+rock language. 
+Oh. 
+
+106
+00:06:34,120 --> 00:06:36,080
+Yeah, Richard Feldman. 
+Richard Feldman So he's 
+
+107
+00:06:36,080 --> 00:06:40,240
+interviewing this guy and they 
+got onto the topic and the guy 
+
+108
+00:06:40,240 --> 00:06:43,480
+who was interviewing is a 
+professor. 
+
+109
+00:06:43,920 --> 00:06:49,640
+And so he's and his comment to 
+his students is, is I don't 
+
+110
+00:06:49,640 --> 00:06:58,160
+think that knowing about 
+computers is going to be a, you 
+
+111
+00:06:58,160 --> 00:07:04,280
+know, AI think we will still 
+need people who know about 
+
+112
+00:07:04,280 --> 00:07:08,560
+computers. 
+Exactly what you do with that 
+
+113
+00:07:08,720 --> 00:07:14,800
+knowledge is not clear right 
+now, But it's not like we just 
+
+114
+00:07:14,800 --> 00:07:17,280
+don't need people who understand
+computers anymore. 
+
+115
+00:07:17,880 --> 00:07:20,920
+And that seems reasonable to me.
+You know what's? 
+
+116
+00:07:20,920 --> 00:07:27,280
+Your take, if we look, I mean, 
+one of the videos that there are
+
+117
+00:07:27,280 --> 00:07:30,400
+some types of videos on YouTube 
+that fascinate me and, and one 
+
+118
+00:07:30,400 --> 00:07:34,880
+of them is manufacturing at 
+scale. 
+
+119
+00:07:36,120 --> 00:07:41,200
+Take a hammer for example. 
+Do do, do most people know how a
+
+120
+00:07:41,200 --> 00:07:44,320
+hammer is made? 
+You know that there is a form 
+
+121
+00:07:44,720 --> 00:07:48,120
+that they, they throw melted 
+steel on it and that will shape 
+
+122
+00:07:48,120 --> 00:07:52,160
+the head of the hammer. 
+How that thing gets created, 
+
+123
+00:07:52,160 --> 00:07:54,560
+how, how that part gets created.
+There's a machine that creates 
+
+124
+00:07:54,560 --> 00:07:56,320
+that thing and that there's 
+another machine that creates 
+
+125
+00:07:56,320 --> 00:07:57,920
+that other machine. 
+And there's always a machine 
+
+126
+00:07:57,920 --> 00:08:00,880
+that builds a machine in the 
+manufacturing industry these 
+
+127
+00:08:00,880 --> 00:08:03,800
+days, right? 
+And I think AI is becoming that 
+
+128
+00:08:04,040 --> 00:08:07,240
+type of machine, a machine that 
+builds machines in, in the 
+
+129
+00:08:07,240 --> 00:08:10,520
+software world, at least. 
+Now, is that a novel thing? 
+
+130
+00:08:10,560 --> 00:08:12,960
+Not really. 
+Compilers are machines that 
+
+131
+00:08:12,960 --> 00:08:16,760
+build machines, right? 
+So I think, I think AI is just 
+
+132
+00:08:16,760 --> 00:08:18,680
+another machine that builds 
+another machine that builds 
+
+133
+00:08:18,680 --> 00:08:21,320
+another machine. 
+It's just an extra layer of a 
+
+134
+00:08:21,320 --> 00:08:24,880
+machine. 
+And in the end, you know, this 
+
+135
+00:08:24,880 --> 00:08:28,840
+kind of brings me back to Star 
+Wars in that scene where Anna 
+
+136
+00:08:28,840 --> 00:08:32,480
+King Skywalker is a kid and he's
+building a robot and the kid is 
+
+137
+00:08:32,480 --> 00:08:35,720
+super smart. 
+However, it's still a kid. 
+
+138
+00:08:35,880 --> 00:08:40,640
+He cannot be he who was not able
+to accumulate enough knowledge 
+
+139
+00:08:40,640 --> 00:08:43,600
+and information to build a robot
+from from scratch. 
+
+140
+00:08:43,919 --> 00:08:46,920
+What he is doing, he's, he's, 
+he's using machines to build the
+
+141
+00:08:46,920 --> 00:08:49,640
+robot, right. 
+So I think, I think we as 
+
+142
+00:08:49,640 --> 00:08:53,520
+developers, as builders now as, 
+as architects of software, we 
+
+143
+00:08:53,520 --> 00:08:56,720
+are, if we look at AI as a 
+machine to help us build 
+
+144
+00:08:56,720 --> 00:08:59,600
+machines in the software world, 
+I think, I think that that is 
+
+145
+00:08:59,600 --> 00:09:03,200
+where the, the, the, the, our 
+industry is becoming. 
+
+146
+00:09:03,520 --> 00:09:07,840
+And now we have this world of 
+software factories, which is the
+
+147
+00:09:07,840 --> 00:09:09,880
+same thing as manufacturing 
+machines, building machines. 
+
+148
+00:09:09,880 --> 00:09:15,440
+And in the end, how, how do we 
+leverage that in a way that 
+
+149
+00:09:15,440 --> 00:09:21,400
+doesn't cripple us to be able to
+fix those machines, that good 
+
+150
+00:09:21,400 --> 00:09:24,200
+machines in the future. 
+And I think that is perhaps the,
+
+151
+00:09:24,200 --> 00:09:26,600
+the, the threat. 
+So having a little bit of 
+
+152
+00:09:26,600 --> 00:09:29,400
+understanding of how these 
+things are made is good. 
+
+153
+00:09:29,400 --> 00:09:31,400
+It's always good. 
+It's never bad. 
+
+154
+00:09:31,640 --> 00:09:35,720
+But how much energy and time we 
+put into learning all those 
+
+155
+00:09:35,720 --> 00:09:37,600
+things? 
+Maybe we don't need to. 
+
+156
+00:09:37,600 --> 00:09:41,520
+I mean, how many, how many 
+engineers actually know how to 
+
+157
+00:09:41,520 --> 00:09:43,280
+write a compiler? 
+Not many. 
+
+158
+00:09:43,280 --> 00:09:44,400
+I don't know how to write a 
+compiler. 
+
+159
+00:09:44,400 --> 00:09:48,600
+I skipped that part university 
+and I know many developers in 
+
+160
+00:09:48,600 --> 00:09:51,240
+the world don't know how to 
+build a compiler, but they they 
+
+161
+00:09:51,240 --> 00:09:54,400
+can build software. 
+And I think it's it's just the 
+
+162
+00:09:54,400 --> 00:10:01,400
+same thing happening. 
+I think the thing that I think 
+
+163
+00:10:01,400 --> 00:10:09,480
+we're not seeing is that there's
+vast amounts of software that 
+
+164
+00:10:10,120 --> 00:10:14,400
+has not been built and needs to 
+be built and everybody will 
+
+165
+00:10:14,400 --> 00:10:17,400
+occasionally go, Oh yeah, there 
+was this little project that I 
+
+166
+00:10:17,400 --> 00:10:20,160
+looked at doing just for myself 
+and it was too hard. 
+
+167
+00:10:20,680 --> 00:10:24,560
+So I never did it. 
+But then with AII did it. 
+
+168
+00:10:24,920 --> 00:10:29,760
+And when you look around, 
+there's a lot of either bad 
+
+169
+00:10:29,760 --> 00:10:35,760
+software or non existent 
+software in the world and there 
+
+170
+00:10:35,760 --> 00:10:44,840
+that's a lot of gaps to fill. 
+Isn't that also true for the 
+
+171
+00:10:44,840 --> 00:10:47,080
+booking industry, the books 
+industry, like there are many 
+
+172
+00:10:47,080 --> 00:10:51,000
+books, many stories, fictional 
+stories, non fictional stories, 
+
+173
+00:10:51,000 --> 00:10:55,840
+romances that are written down 
+and that those books are not 
+
+174
+00:10:55,840 --> 00:10:58,080
+great. 
+But the authors still wrote it 
+
+175
+00:10:58,080 --> 00:11:01,280
+because they were passionate 
+about the story that they wanted
+
+176
+00:11:01,280 --> 00:11:04,640
+to see written down, right? 
+So I think in the softer world 
+
+177
+00:11:04,640 --> 00:11:09,440
+now we are allowing people with 
+and without software experience 
+
+178
+00:11:09,440 --> 00:11:14,120
+in very different levels from 
+zero to 100 to build software, 
+
+179
+00:11:14,360 --> 00:11:17,440
+regardless if that software will
+be useful for another person or 
+
+180
+00:11:17,440 --> 00:11:21,080
+not. 
+You know, or people who do DIY 
+
+181
+00:11:21,080 --> 00:11:24,000
+projects at home. 
+They, they, they renovate their 
+
+182
+00:11:24,000 --> 00:11:27,800
+bathroom in a very odd way that 
+no one else would like to have a
+
+183
+00:11:27,800 --> 00:11:30,400
+bathroom like that, but they 
+want to have a bathroom like 
+
+184
+00:11:30,400 --> 00:11:31,720
+that. 
+And it's their choice, their 
+
+185
+00:11:31,720 --> 00:11:34,240
+option. 
+And they were, they went to Home
+
+186
+00:11:34,240 --> 00:11:37,720
+Depot and got the tools and 
+they, they did it right. 
+
+187
+00:11:37,920 --> 00:11:43,280
+And I think AI is giving that 
+capability as a tool for anybody
+
+188
+00:11:43,280 --> 00:11:46,840
+with with all different levels 
+of experience in software to 
+
+189
+00:11:46,840 --> 00:11:49,240
+build whatever they want, 
+whenever they want, however they
+
+190
+00:11:49,240 --> 00:11:51,600
+want. 
+Yeah. 
+
+191
+00:11:51,600 --> 00:11:57,480
+And it's, it's a spectrum of, of
+like maybe you as a non 
+
+192
+00:11:57,480 --> 00:12:00,200
+experienced developer can build 
+something just for you. 
+
+193
+00:12:00,520 --> 00:12:05,520
+That's very different than 
+building a large complex system 
+
+194
+00:12:05,520 --> 00:12:09,840
+with, you know, many production,
+you know, users and, and you 
+
+195
+00:12:09,840 --> 00:12:12,600
+know, it's just like, like that 
+requires a different level of 
+
+196
+00:12:12,720 --> 00:12:15,480
+expertise. 
+I was just at the Agentic AI 
+
+197
+00:12:15,480 --> 00:12:18,680
+Foundation one year party this 
+week in San Francisco, which was
+
+198
+00:12:18,680 --> 00:12:20,320
+awesome. 
+But I was chatting with somebody
+
+199
+00:12:20,320 --> 00:12:22,800
+there who's a start up founder, 
+not technical. 
+
+200
+00:12:23,120 --> 00:12:27,080
+And they're like, my code base 
+is up to 700,000 lines of code. 
+
+201
+00:12:27,480 --> 00:12:30,960
+I don't understand any of it. 
+And they've reached the point 
+
+202
+00:12:30,960 --> 00:12:34,880
+where they can't really move 
+forward anymore because of the 
+
+203
+00:12:35,080 --> 00:12:37,720
+accumulated technical debt that 
+they don't understand and 
+
+204
+00:12:37,720 --> 00:12:40,600
+architectural decisions, 
+architectural decisions. 
+
+205
+00:12:40,920 --> 00:12:44,440
+And so they're like, how do I, 
+how do I move forward? 
+
+206
+00:12:44,760 --> 00:12:47,320
+And it's like, I'm sorry, but 
+you're going to have to learn 
+
+207
+00:12:47,320 --> 00:12:49,440
+some architecture. 
+You're going to have to learn 
+
+208
+00:12:49,440 --> 00:12:52,040
+some system design. 
+You're going to have to be able 
+
+209
+00:12:52,040 --> 00:12:55,840
+to like refactor this place, 
+this, this giant code base so 
+
+210
+00:12:55,840 --> 00:12:57,480
+that you can keep moving 
+forward. 
+
+211
+00:12:57,760 --> 00:13:00,880
+And so I think that's it's, you 
+know, probably a journey that 
+
+212
+00:13:00,880 --> 00:13:03,200
+maybe not everybody will go on, 
+but some people will go on as 
+
+213
+00:13:03,200 --> 00:13:07,160
+like, like, OK, you, you, you 
+can get a long ways just vibe 
+
+214
+00:13:07,160 --> 00:13:11,240
+coding and not knowing anything.
+But at some point you may hit 
+
+215
+00:13:11,240 --> 00:13:14,640
+some, some barriers to, to that 
+approach. 
+
+216
+00:13:14,920 --> 00:13:18,280
+And then you're going to need 
+experts, people that actually 
+
+217
+00:13:18,800 --> 00:13:21,000
+know know how to architect this 
+thing and. 
+
+218
+00:13:22,280 --> 00:13:28,720
+I have two stories to share. 
+They are very similar. 1 is when
+
+219
+00:13:28,720 --> 00:13:31,240
+I was living in Vancouver until 
+last year. 
+
+220
+00:13:31,840 --> 00:13:36,800
+My kids were going to jiu jitsu 
+class and one morning I got this
+
+221
+00:13:36,800 --> 00:13:39,160
+e-mail. 
+It was Saturday morning. 
+
+222
+00:13:39,360 --> 00:13:42,880
+The e-mail arrives and says hey,
+the new platform for 
+
+223
+00:13:42,880 --> 00:13:46,840
+communication between school and
+parents is now live. 
+
+224
+00:13:47,360 --> 00:13:52,640
+Here's your username and 
+password and, and that e-mail 
+
+225
+00:13:52,640 --> 00:13:55,680
+already shot me, right. 
+Here's your username and 
+
+226
+00:13:55,680 --> 00:13:58,640
+password. 
+It's like, oh boy, here we go. 
+
+227
+00:13:58,840 --> 00:14:02,440
+So I go into the website, I'll 
+log in and I noticed that the 
+
+228
+00:14:02,440 --> 00:14:07,080
+platform was hosted by Lovable, 
+which is this AI platform for 
+
+229
+00:14:07,080 --> 00:14:09,760
+building web applications very 
+quickly, very easily. 
+
+230
+00:14:10,400 --> 00:14:15,040
+And, and I was experiencing 
+playing with Lovable myself at 
+
+231
+00:14:15,040 --> 00:14:17,840
+the time as I was going through 
+my MBA for some projects. 
+
+232
+00:14:18,440 --> 00:14:20,720
+So, so this, this system comes 
+online. 
+
+233
+00:14:20,960 --> 00:14:24,680
+It has a username and password 
+that gets sent by e-mail, very 
+
+234
+00:14:24,680 --> 00:14:27,680
+plain text. 
+And I log in and here's it. 
+
+235
+00:14:27,840 --> 00:14:30,920
+This is the part that scared the
+shit out of me. 
+
+236
+00:14:31,120 --> 00:14:34,880
+As I was typing the username. 
+I, I, I, I took the username 
+
+237
+00:14:34,880 --> 00:14:37,480
+fine, Bruno Borges. 
+And then I go to the password 
+
+238
+00:14:37,800 --> 00:14:39,840
+and the password was one of my 
+kids name. 
+
+239
+00:14:40,640 --> 00:14:45,760
+And I was like, OK, weird. 
+I type in the the password as in
+
+240
+00:14:45,760 --> 00:14:49,480
+the e-mail as as soon as I hit 
+the last character of the 
+
+241
+00:14:49,480 --> 00:14:53,600
+password, I log in. 
+I don't hit enter, I don't click
+
+242
+00:14:53,600 --> 00:14:56,240
+a button. 
+I just typed the last character.
+
+243
+00:14:56,840 --> 00:15:00,200
+So I was like, hold on, there is
+a loop here. 
+
+244
+00:15:00,200 --> 00:15:03,440
+There's a call back here in this
+JavaScript on the client side 
+
+245
+00:15:03,840 --> 00:15:08,600
+checking for the password. 
+So I investigate the source code
+
+246
+00:15:09,240 --> 00:15:15,400
+and I see my kids profile, my 
+profile, my data on ajs file, on
+
+247
+00:15:15,400 --> 00:15:18,240
+a Jason file in the client, on 
+the client side. 
+
+248
+00:15:18,840 --> 00:15:25,560
+But guess what was just my data.
+No everybody's data, the whole 
+
+249
+00:15:25,560 --> 00:15:29,000
+thing, all the parents and kids 
+and. 
+
+250
+00:15:29,120 --> 00:15:35,240
+And then to the cherry on top, 
+the Jason file also had the URL 
+
+251
+00:15:35,520 --> 00:15:40,440
+to ask 3 with all the pictures 
+hosted so I could see all the 
+
+252
+00:15:40,440 --> 00:15:44,960
+other kids pictures. 
+So that is exactly what you said
+
+253
+00:15:44,960 --> 00:15:47,080
+James. 
+Like having the idea of a system
+
+254
+00:15:47,080 --> 00:15:50,280
+design, thinking about 
+architecture, security, layers 
+
+255
+00:15:50,520 --> 00:15:54,560
+of protection, where the data 
+resides, how the data is 
+
+256
+00:15:54,560 --> 00:15:57,600
+accessed and by whom and how, 
+when. 
+
+257
+00:15:58,080 --> 00:16:01,640
+All those things are still 
+fundamentals in a in, in 
+
+258
+00:16:01,640 --> 00:16:06,000
+software design, in systems 
+design, actually system design, 
+
+259
+00:16:06,000 --> 00:16:12,200
+thinking that AI as a tool can 
+do a little bit of thinking for 
+
+260
+00:16:12,200 --> 00:16:17,560
+people, but only if people 
+prompt for it like AI doesn't. 
+
+261
+00:16:17,560 --> 00:16:20,600
+Do things, yeah, you have to 
+know talked about to direct. 
+
+262
+00:16:20,600 --> 00:16:23,760
+You you have to know to say make
+it secure. 
+
+263
+00:16:24,240 --> 00:16:26,200
+Cause oh. 
+That's different. 
+
+264
+00:16:26,200 --> 00:16:27,720
+Oh, you want it secure? 
+Oh yeah. 
+
+265
+00:16:28,400 --> 00:16:30,920
+That's that's totally different 
+design now. 
+
+266
+00:16:32,640 --> 00:16:35,960
+That's, that was very scary. 
+So I emailed the school, I got 
+
+267
+00:16:35,960 --> 00:16:38,360
+in contact with the person who 
+did the software and I said, 
+
+268
+00:16:38,360 --> 00:16:41,360
+look, this is a big problem. 
+Shut it down now or I'm going to
+
+269
+00:16:41,360 --> 00:16:44,120
+contact all the other parents 
+and I'm going to blow this thing
+
+270
+00:16:44,120 --> 00:16:45,880
+up. 
+And within an hour the website 
+
+271
+00:16:45,880 --> 00:16:49,720
+was shut down. 
+So the the second story is 
+
+272
+00:16:49,720 --> 00:16:53,680
+actually less scary but more 
+frightening. 
+
+273
+00:16:55,000 --> 00:16:59,640
+Less crazy but more frightening.
+I have a friend who works at a 
+
+274
+00:16:59,640 --> 00:17:02,640
+hospital. 
+He's a doctor and he's well 
+
+275
+00:17:02,640 --> 00:17:07,960
+respected, but he is trying to 
+make changes with the processes 
+
+276
+00:17:07,960 --> 00:17:11,240
+inside the hospital, especially 
+with appointments and scheduling
+
+277
+00:17:11,240 --> 00:17:13,520
+things. 
+The process today is very 
+
+278
+00:17:13,520 --> 00:17:15,359
+manual. 
+So he thought, you know what, 
+
+279
+00:17:15,359 --> 00:17:19,040
+I'm going to do a system, I'm 
+going to do a tool with Claude 
+
+280
+00:17:19,040 --> 00:17:23,359
+and build this web application 
+that I can put all the patients 
+
+281
+00:17:23,359 --> 00:17:27,440
+data in and then generate the 
+PDF forms for me. 
+
+282
+00:17:27,480 --> 00:17:30,120
+So I don't have the to fill the 
+forms by hand. 
+
+283
+00:17:30,800 --> 00:17:32,440
+I mean, that's a great. 
+Idea. 
+
+284
+00:17:32,520 --> 00:17:35,760
+Great automation. 
+Super, super fine automation. 
+
+285
+00:17:36,080 --> 00:17:40,880
+And, and then I asked him, so 
+where is this application 
+
+286
+00:17:40,880 --> 00:17:43,040
+hosted? 
+And he's like, oh, it's on, on 
+
+287
+00:17:43,040 --> 00:17:44,840
+OneDrive. 
+It's on my OneDrive. 
+
+288
+00:17:45,160 --> 00:17:48,880
+And I was like, OK, how does it 
+work? 
+
+289
+00:17:48,880 --> 00:17:52,280
+Well, I'll show you. 
+And so he, he opens his laptop 
+
+290
+00:17:52,280 --> 00:17:54,120
+and he goes into the folder on 
+OneDrive. 
+
+291
+00:17:54,520 --> 00:17:57,840
+He clicks on this HTML file and 
+opens on the browser. 
+
+292
+00:17:58,280 --> 00:18:01,880
+So from his perspective, it's a 
+web app because it's running the
+
+293
+00:18:01,880 --> 00:18:05,240
+browser, right? 
+And it's a tool for him. 
+
+294
+00:18:06,720 --> 00:18:09,600
+OK, where's the patient data? 
+Oh, I asked Claude to generate 
+
+295
+00:18:09,600 --> 00:18:13,560
+these Jason file out of this CSV
+file that I exported from the 
+
+296
+00:18:13,560 --> 00:18:15,920
+hospital system. 
+So I have all the patient data 
+
+297
+00:18:15,920 --> 00:18:18,240
+in in this Jason file. 
+I don't know how it works. 
+
+298
+00:18:18,400 --> 00:18:20,880
+Claude just did it for me. 
+I was like, OK, cool. 
+
+299
+00:18:21,760 --> 00:18:24,360
+Kind of works. 
+And and then I was like, OK, 
+
+300
+00:18:24,360 --> 00:18:25,360
+what? 
+What's our next step? 
+
+301
+00:18:25,360 --> 00:18:29,600
+Oh, my next step is to get more 
+nurses using this system with me
+
+302
+00:18:29,600 --> 00:18:32,040
+so they can also, you know, 
+improve the process. 
+
+303
+00:18:32,360 --> 00:18:33,800
+I was like, what do you mean 
+more nurses? 
+
+304
+00:18:33,800 --> 00:18:35,640
+Do you already have nurses using
+it? 
+
+305
+00:18:36,280 --> 00:18:38,760
+I was like, yeah, Oh yeah, I 
+have a few nurses that work with
+
+306
+00:18:38,760 --> 00:18:40,760
+me in the department and they 
+are accessing. 
+
+307
+00:18:41,000 --> 00:18:42,640
+So how do you, how did you 
+share? 
+
+308
+00:18:42,720 --> 00:18:44,880
+Well, I shared the OneDrive 
+folder with them. 
+
+309
+00:18:44,880 --> 00:18:48,800
+So they go into this OneDrive, 
+opening the browser and voila. 
+
+310
+00:18:49,200 --> 00:18:51,840
+So is it a tool? 
+Yes. 
+
+311
+00:18:52,040 --> 00:18:55,040
+Is it a web application from the
+user point of view? 
+
+312
+00:18:55,040 --> 00:18:57,400
+Yes, it is. 
+It opens in the browser, right? 
+
+313
+00:18:57,600 --> 00:19:00,400
+Is it hosted in the cloud? 
+Yes, it's on OneDrive. 
+
+314
+00:19:00,760 --> 00:19:03,320
+Is it secure? 
+Yes, it's protected. 
+
+315
+00:19:03,320 --> 00:19:06,360
+It's, it's on OneDrive and on 
+those with access to this folder
+
+316
+00:19:06,360 --> 00:19:09,760
+have access to the data. 
+And I was like, how do you 
+
+317
+00:19:09,760 --> 00:19:11,920
+manage, you know, data 
+corruption? 
+
+318
+00:19:11,920 --> 00:19:14,680
+What if somebody touches the 
+file at the same time as the 
+
+319
+00:19:14,680 --> 00:19:16,560
+other person? 
+Oh, I haven't tested that yet. 
+
+320
+00:19:16,640 --> 00:19:21,040
+It's like, OK, I guess you will 
+eventually find out that you do 
+
+321
+00:19:21,040 --> 00:19:24,880
+have many system design flaws. 
+You just don't know yet because 
+
+322
+00:19:24,880 --> 00:19:27,880
+you don't have experience 
+building systems with software 
+
+323
+00:19:27,880 --> 00:19:29,680
+for software. 
+So I think I think we are 
+
+324
+00:19:29,680 --> 00:19:34,720
+getting to this world of a lot 
+of non inexperienced people with
+
+325
+00:19:34,720 --> 00:19:38,840
+system design leveraging the 
+tool to build tools that they 
+
+326
+00:19:39,440 --> 00:19:43,120
+quickly realized the tool is 
+only valuable when it can be 
+
+327
+00:19:43,120 --> 00:19:47,080
+used by more people, right. 
+And I think that is one of the 
+
+328
+00:19:47,080 --> 00:19:49,360
+challenges that we are seeing in
+our industry with all these 
+
+329
+00:19:49,360 --> 00:19:52,400
+people building little tools for
+them, but who's going to use 
+
+330
+00:19:52,400 --> 00:19:55,680
+them? 
+How do you turn a system into 
+
+331
+00:19:55,680 --> 00:20:00,880
+something reusable by others is 
+the critical question that many 
+
+332
+00:20:00,880 --> 00:20:03,280
+people don't know how to answer.
+And even Claude cannot answer 
+
+333
+00:20:03,280 --> 00:20:07,720
+because Claude doesn't know the 
+IT policies of the hospital, the
+
+334
+00:20:07,840 --> 00:20:13,520
+Claude doesn't know the policies
+of parents to school 
+
+335
+00:20:13,520 --> 00:20:17,960
+communication that that school 
+has set up and the engineer who 
+
+336
+00:20:17,960 --> 00:20:20,800
+was outsourced. 
+Didn't prompt for it, didn't ask
+
+337
+00:20:20,800 --> 00:20:22,600
+for it. 
+So I think there is a lot of 
+
+338
+00:20:23,160 --> 00:20:27,560
+still open questions on how AI 
+can can be truly leveraged by 
+
+339
+00:20:27,600 --> 00:20:30,880
+non by inexperienced people in 
+system design. 
+
+340
+00:20:31,280 --> 00:20:35,200
+And I think that is a much 
+better opportunity than building
+
+341
+00:20:35,200 --> 00:20:37,760
+software factors because 
+software factors are automating 
+
+342
+00:20:37,760 --> 00:20:40,120
+the process for experienced 
+people. 
+
+343
+00:20:40,840 --> 00:20:44,840
+But the true opportunity is with
+non experienced people. 
+
+344
+00:20:44,960 --> 00:20:48,720
+And and and that's I think 11 
+major gap in our industry so 
+
+345
+00:20:48,720 --> 00:20:51,120
+that AI can be truly leveraged 
+by by everybody. 
+
+346
+00:20:52,560 --> 00:20:56,960
+Yeah, First off, I'm just 
+screaming HIPAA compliance on 
+
+347
+00:20:56,960 --> 00:21:00,360
+this. 
+Like, I'm, I'm sure that, you 
+
+348
+00:21:00,360 --> 00:21:02,760
+know, HIPAA I think is just in 
+the US, but I'm sure most 
+
+349
+00:21:02,760 --> 00:21:06,880
+countries have similar controls 
+around what you do with, with 
+
+350
+00:21:06,880 --> 00:21:10,600
+medical data and wow, yeah, 
+that's terrifying. 
+
+351
+00:21:10,840 --> 00:21:18,840
+I could see a business 
+opportunity for for some kind of
+
+352
+00:21:18,840 --> 00:21:25,120
+system where you could deploy 
+these kinds of applications, but
+
+353
+00:21:25,560 --> 00:21:31,360
+it would have security built 
+into the guardrail. 
+
+354
+00:21:31,360 --> 00:21:36,040
+Yeah, all of that's already. 
+So you could have, you know, so,
+
+355
+00:21:36,160 --> 00:21:40,000
+so people who are just wandering
+around making things, oh, look, 
+
+356
+00:21:40,000 --> 00:21:41,640
+I put it on the web. 
+It's not cool. 
+
+357
+00:21:42,360 --> 00:21:46,760
+They, they could be protected. 
+That I could see as a, as a 
+
+358
+00:21:46,760 --> 00:21:48,680
+pretty valuable startup. 
+Yeah. 
+
+359
+00:21:49,320 --> 00:21:51,760
+Yeah, I think lovable and then 
+some of the ones like it are 
+
+360
+00:21:52,000 --> 00:21:55,320
+maybe heading in that direction.
+But it'll be interesting to see 
+
+361
+00:21:55,640 --> 00:21:58,600
+how far they can actually get. 
+Like do they can they actually 
+
+362
+00:21:58,600 --> 00:22:04,080
+remove the expert or do we just 
+kind of move the the layer at 
+
+363
+00:22:04,080 --> 00:22:06,080
+which the experts are actually 
+needed? 
+
+364
+00:22:07,440 --> 00:22:11,240
+So, yeah, I think it's an open 
+question how that all evolves. 
+
+365
+00:22:11,360 --> 00:22:15,160
+It is I, I don't know how, how 
+to, you know, how to actually 
+
+366
+00:22:15,160 --> 00:22:17,760
+take advantage of this business 
+opportunity. 
+
+367
+00:22:18,480 --> 00:22:22,920
+And because in, in the end there
+is a, there's a little bit of a 
+
+368
+00:22:23,440 --> 00:22:25,560
+convincing to be done. 
+You can, you can provide the 
+
+369
+00:22:25,560 --> 00:22:28,960
+best solution. 
+But if a doctor at a hospital 
+
+370
+00:22:28,960 --> 00:22:32,280
+feels like they can build 
+something on cloud code and put 
+
+371
+00:22:32,280 --> 00:22:35,840
+on, open on, on, on SharePoint 
+or OneDrive and boom, they have 
+
+372
+00:22:35,840 --> 00:22:39,040
+an application. 
+I mean, that is unbeatable. 
+
+373
+00:22:39,280 --> 00:22:41,800
+I mean, how do you convince them
+to pay you the money when they 
+
+374
+00:22:41,800 --> 00:22:44,120
+can do them by themselves within
+a day? 
+
+375
+00:22:44,560 --> 00:22:47,480
+It's really hard to convince. 
+Hey, you don't know system 
+
+376
+00:22:47,480 --> 00:22:49,840
+design. 
+Let me show you they'll be like 
+
+377
+00:22:50,080 --> 00:22:52,240
+I, I would just ask Claude to do
+it for me. 
+
+378
+00:22:52,600 --> 00:22:56,280
+So it's a busy opportunity, yes,
+but how to leverage that it's, I
+
+379
+00:22:56,280 --> 00:22:57,760
+think it's very difficult. 
+Yeah. 
+
+380
+00:22:57,760 --> 00:23:00,520
+And that doctor may not even 
+know that the approach that 
+
+381
+00:23:00,520 --> 00:23:03,720
+they're taking is not the best 
+one and they could use some 
+
+382
+00:23:03,720 --> 00:23:06,880
+other platform and and get to a 
+a better system. 
+
+383
+00:23:06,880 --> 00:23:09,280
+And they were just probably not 
+aware that they need a better 
+
+384
+00:23:09,280 --> 00:23:11,240
+system, right? 
+Exactly. 
+
+385
+00:23:11,280 --> 00:23:18,600
+Yeah, well, like when I started 
+programming in C so very long 
+
+386
+00:23:18,600 --> 00:23:24,520
+ago, the idea of memory 
+management was just, I didn't 
+
+387
+00:23:24,680 --> 00:23:28,320
+really know what it was. 
+What's this Malek and free. 
+
+388
+00:23:28,320 --> 00:23:32,040
+And, you know, you call a, you 
+call some library function and 
+
+389
+00:23:32,040 --> 00:23:35,360
+they go, OK, allocate a bunch of
+memory before and remember to 
+
+390
+00:23:35,360 --> 00:23:38,280
+clean it up. 
+And it's like the program ends 
+
+391
+00:23:38,280 --> 00:23:42,560
+in the memory. 
+You know, it's like, no, no 
+
+392
+00:23:42,560 --> 00:23:44,440
+clue. 
+And then, you know, as time 
+
+393
+00:23:44,440 --> 00:23:48,440
+passes, you begin to understand,
+Oh, yeah, this is actually super
+
+394
+00:23:48,440 --> 00:23:50,760
+important. 
+But when you're a beginning 
+
+395
+00:23:50,760 --> 00:23:52,840
+programmer, you go. 
+I wrote the program. 
+
+396
+00:23:52,840 --> 00:23:54,680
+It worked. 
+Awesome. 
+
+397
+00:23:55,240 --> 00:23:58,040
+It compiles. 
+Or I wrote it in Java and you 
+
+398
+00:23:58,040 --> 00:24:02,240
+know, don't have to think about 
+memory management usually. 
+
+399
+00:24:03,920 --> 00:24:06,560
+I think a lot of software, I 
+think a lot of software 
+
+400
+00:24:06,560 --> 00:24:13,240
+developers who go down the path 
+of productizing a little tool 
+
+401
+00:24:13,240 --> 00:24:16,880
+that they built. 
+They do learn very fast how 
+
+402
+00:24:16,880 --> 00:24:20,400
+difficult it is to turn a tool 
+into a product. 
+
+403
+00:24:21,040 --> 00:24:26,960
+And, and the amount of layers of
+unknown things that they have 
+
+404
+00:24:26,960 --> 00:24:34,560
+to, to realize as they go. 
+You know, security design, UX, 
+
+405
+00:24:34,840 --> 00:24:39,160
+law, you know, legal statements,
+privacy statements, terms of 
+
+406
+00:24:39,160 --> 00:24:40,800
+conditions and so on and so 
+forth. 
+
+407
+00:24:41,320 --> 00:24:44,440
+And let alone when you start, 
+when you decide to charge for 
+
+408
+00:24:44,440 --> 00:24:48,040
+the product, then it it's 
+another level of problems with 
+
+409
+00:24:48,320 --> 00:24:51,720
+customer complaining, refunds, 
+taxes and so on. 
+
+410
+00:24:51,720 --> 00:24:56,840
+So I think, I think software is 
+indeed the easy part and just 
+
+411
+00:24:56,840 --> 00:24:59,760
+became easier and now these 
+days. 
+
+412
+00:25:00,280 --> 00:25:03,480
+Yeah, yeah. 
+And I, I think I've seen at 
+
+413
+00:25:03,480 --> 00:25:08,440
+least one kind of course for 
+product engineering that's like,
+
+414
+00:25:08,440 --> 00:25:11,880
+OK, you want to build a product,
+like here's all the pieces that 
+
+415
+00:25:11,880 --> 00:25:13,880
+you need to learn all those 
+things you just mentioned. 
+
+416
+00:25:14,200 --> 00:25:17,440
+And so it's at least like giving
+a, a road map and lay the land 
+
+417
+00:25:17,440 --> 00:25:19,680
+for like, here's the things you 
+probably don't know that you 
+
+418
+00:25:19,680 --> 00:25:21,360
+need to know to deliver a 
+product. 
+
+419
+00:25:21,640 --> 00:25:26,200
+And yeah, the coding part of 
+that is, you know, unnecessary 
+
+420
+00:25:26,200 --> 00:25:29,640
+at this point for for the 
+product engineering side. 
+
+421
+00:25:29,680 --> 00:25:33,960
+So would that be a thing that we
+should be advising students to 
+
+422
+00:25:34,120 --> 00:25:38,320
+be studying product engineering?
+Cuz that would make them maybe 
+
+423
+00:25:38,320 --> 00:25:41,120
+more hirable out of college? 
+Yep. 
+
+424
+00:25:42,520 --> 00:25:47,480
+The the charts for new jobs for 
+soft engineering, it's it's not 
+
+425
+00:25:47,480 --> 00:25:52,040
+not flat, but steady at I would 
+say like 30°. 
+
+426
+00:25:53,480 --> 00:25:57,920
+For product managers, it's a 
+skyrocketing the product 
+
+427
+00:25:57,920 --> 00:26:03,600
+management role, especially PMS 
+with technical, technical skills
+
+428
+00:26:03,840 --> 00:26:07,640
+that had a a career of software 
+engineering before becoming 
+
+429
+00:26:07,640 --> 00:26:10,680
+product managers. 
+Those are the best hires these 
+
+430
+00:26:10,680 --> 00:26:13,800
+days. 
+I know companies that have 
+
+431
+00:26:14,600 --> 00:26:19,440
+decided to actually fire PMS 
+that did not have technical 
+
+432
+00:26:19,440 --> 00:26:23,840
+background and hire PMS with 
+that technical background. 
+
+433
+00:26:24,160 --> 00:26:28,600
+Because when you when you have 
+APM that has a technical skills,
+
+434
+00:26:28,920 --> 00:26:32,240
+they can tell when AI is bull 
+shedding with the solution. 
+
+435
+00:26:33,040 --> 00:26:35,760
+They can see the implementation,
+they can see the code, they can 
+
+436
+00:26:35,760 --> 00:26:38,680
+see the architecture and realize
+this is bonkers. 
+
+437
+00:26:38,680 --> 00:26:42,280
+Let's do it again. 
+While APM that only thinks about
+
+438
+00:26:42,280 --> 00:26:47,440
+business like all of an MBA 
+program, that PM is kind of the 
+
+439
+00:26:47,440 --> 00:26:49,920
+doctor at the hospital. 
+It kind of works. 
+
+440
+00:26:49,920 --> 00:26:53,600
+It's solving my problem and I 
+can kind of scale and here we 
+
+441
+00:26:53,600 --> 00:26:57,640
+go, you know, ship it. 
+Yeah. 
+
+442
+00:26:57,640 --> 00:27:00,800
+I guess it would be interesting 
+to see if, if we actually the 
+
+443
+00:27:00,800 --> 00:27:05,400
+role in, in companies changes 
+from engineering, product 
+
+444
+00:27:05,400 --> 00:27:08,880
+managers split and even, you 
+know, QA, like we've got 10 
+
+445
+00:27:08,880 --> 00:27:13,240
+different roles that are covered
+generally and will that all 
+
+446
+00:27:13,240 --> 00:27:16,080
+collapse down into a single role
+that is product engineer. 
+
+447
+00:27:16,480 --> 00:27:20,000
+And then, 'cause we've raised 
+the abstractions up and you 
+
+448
+00:27:20,000 --> 00:27:23,160
+don't need to understand all the
+coding things anymore, but you 
+
+449
+00:27:23,160 --> 00:27:25,880
+still need to understand system 
+architecture and how to decide 
+
+450
+00:27:25,880 --> 00:27:28,400
+what to build and you know those
+sorts of things. 
+
+451
+00:27:28,800 --> 00:27:31,480
+But I think, but here's the 
+interesting part, I I do believe
+
+452
+00:27:31,720 --> 00:27:37,080
+that it is easier to turn an 
+engineer into a product manager 
+
+453
+00:27:37,320 --> 00:27:41,800
+and have business acumen then 
+turning a business person into a
+
+454
+00:27:41,800 --> 00:27:45,400
+software architect. 
+Oh, yeah, yeah, yeah, there's a 
+
+455
+00:27:45,560 --> 00:27:47,360
+question. 
+Learning curve is different, 
+
+456
+00:27:47,360 --> 00:27:50,800
+very different. 
+Different mindset, so James said
+
+457
+00:27:50,800 --> 00:27:53,560
+you had a bunch of projects you 
+were working on. 
+
+458
+00:27:53,560 --> 00:27:56,280
+Tell us about you've. 
+Been a product engineer on a few
+
+459
+00:27:56,480 --> 00:27:58,560
+on a few projects that you've 
+been working. 
+
+460
+00:27:58,560 --> 00:27:59,680
+On I have been a product 
+engineer. 
+
+461
+00:27:59,680 --> 00:28:02,840
+My I have been a product 
+engineer myself, you know, Peter
+
+462
+00:28:02,840 --> 00:28:07,480
+Parker. 
+So yes, I had I have. 
+
+463
+00:28:07,480 --> 00:28:09,840
+I have been experimenting with a
+few projects. 
+
+464
+00:28:09,840 --> 00:28:14,720
+One of them is called Gyro SVG 
+which is a Java library for 
+
+465
+00:28:14,720 --> 00:28:17,240
+converting SVG to several other 
+media. 
+
+466
+00:28:17,960 --> 00:28:20,920
+There are a few options in the 
+Java ecosystem, but none of them
+
+467
+00:28:21,160 --> 00:28:29,520
+with the same programming API as
+Cairo SVG which is 1 very very 
+
+468
+00:28:29,520 --> 00:28:33,400
+famous in the Python world. 
+So I thought, you know I want to
+
+469
+00:28:33,400 --> 00:28:36,680
+build a Java library that is as 
+easy as Cairo SVG. 
+
+470
+00:28:36,920 --> 00:28:41,840
+So I did Gyro SVG and it has the
+same performance as any other 
+
+471
+00:28:41,840 --> 00:28:45,880
+library out there, if not better
+for certain use cases. 
+
+472
+00:28:47,120 --> 00:28:50,360
+The other one is. 
+Real quick, before you go on to 
+
+473
+00:28:50,360 --> 00:28:54,280
+the next one with that one, what
+was your development process 
+
+474
+00:28:54,280 --> 00:28:58,200
+like? 
+Very few lines of prompting. 
+
+475
+00:28:58,480 --> 00:29:02,680
+Look at Carl SVG, a public API 
+and design the same thing but in
+
+476
+00:29:02,680 --> 00:29:05,240
+Java. 
+That was the initial prompt. 
+
+477
+00:29:05,560 --> 00:29:08,160
+And then how did you add 
+validation into it? 
+
+478
+00:29:08,840 --> 00:29:14,760
+So I asked to come up with 
+several different SVG files for 
+
+479
+00:29:14,760 --> 00:29:20,000
+different use cases that task 
+different features in the SVG 
+
+480
+00:29:20,000 --> 00:29:24,600
+specification, right? 
+And then for each SVG now 
+
+481
+00:29:24,760 --> 00:29:28,760
+convert to PNG using these 
+libraries and then my library as
+
+482
+00:29:28,760 --> 00:29:31,200
+well. 
+And then compare and benchmark. 
+
+483
+00:29:31,440 --> 00:29:34,320
+And then by looking at the 
+benchmark, I had this loop that 
+
+484
+00:29:34,320 --> 00:29:38,680
+would improve the implementation
+of the Java library to match the
+
+485
+00:29:38,680 --> 00:29:41,840
+best performing one of the other
+of the other libraries. 
+
+486
+00:29:42,160 --> 00:29:44,720
+That was basically the the the 
+approach so. 
+
+487
+00:29:44,960 --> 00:29:47,360
+Sounds like product, it totally 
+is product engineering. 
+
+488
+00:29:47,360 --> 00:29:50,920
+In that particular case you 
+don't have to really invent 
+
+489
+00:29:50,920 --> 00:29:53,720
+anything or make decisions cuz 
+you were just creating an 
+
+490
+00:29:53,720 --> 00:29:56,040
+implementation from something 
+that already existed so. 
+
+491
+00:29:56,400 --> 00:29:59,480
+No, exactly. 
+I wanted the Java ecosystem to 
+
+492
+00:29:59,480 --> 00:30:03,040
+have a library that could be as 
+easy to use by humans and by 
+
+493
+00:30:03,040 --> 00:30:07,240
+agents to convert SVG to PNG and
+other formats and color. 
+
+494
+00:30:07,240 --> 00:30:11,280
+SVG had a really good public 
+API, very easy to use and that 
+
+495
+00:30:11,280 --> 00:30:15,520
+was my design decision there. 
+And then how to improve the 
+
+496
+00:30:15,520 --> 00:30:17,800
+performance, that was the second
+design decision. 
+
+497
+00:30:17,800 --> 00:30:21,720
+And then from there, just just 
+working with the agents to get 
+
+498
+00:30:21,720 --> 00:30:25,160
+the project going and the the 
+benchmark and the harness for 
+
+499
+00:30:25,160 --> 00:30:26,160
+testing. 
+Yeah. 
+
+500
+00:30:26,880 --> 00:30:30,960
+Did you get very involved in the
+API design, like what the actual
+
+501
+00:30:31,080 --> 00:30:35,080
+like builder, builder, the way 
+that the builders worked or like
+
+502
+00:30:35,080 --> 00:30:38,280
+or did you did you mostly copy 
+what was in the telephone? 
+
+503
+00:30:39,440 --> 00:30:42,720
+After the first version came out
+of the first implementation of 
+
+504
+00:30:42,720 --> 00:30:47,400
+the public APII did ask for the.
+It was just a static methods. 
+
+505
+00:30:47,760 --> 00:30:52,400
+So it's like OK, static methods 
+are nice, but I want to tweak in
+
+506
+00:30:52,400 --> 00:30:56,000
+a in a builder format. 
+So I did ask for exactly what 
+
+507
+00:30:56,000 --> 00:30:58,280
+you mentioned because the first 
+person did not have a builder 
+
+508
+00:30:58,280 --> 00:31:00,520
+API. 
+So the second version did 
+
+509
+00:31:00,520 --> 00:31:02,560
+because I did ask for it. 
+Yeah. 
+
+510
+00:31:02,560 --> 00:31:05,640
+So I think that's one area where
+your expertise was really 
+
+511
+00:31:05,640 --> 00:31:09,640
+valuable because you wanted to 
+create an API that that was 
+
+512
+00:31:09,920 --> 00:31:13,200
+congruent with the ecosystem and
+how the ecosystem wants to use 
+
+513
+00:31:13,200 --> 00:31:16,880
+APIs and and even how the agents
+understand how to use APIs and 
+
+514
+00:31:16,880 --> 00:31:18,920
+Java in that case. 
+Exactly. 
+
+515
+00:31:18,920 --> 00:31:24,880
+So a a amateur programmer may 
+not even know to ask that 
+
+516
+00:31:24,960 --> 00:31:29,000
+question as your OH. 
+Well, an amateur programmer 
+
+517
+00:31:29,040 --> 00:31:34,360
+would not know even to ask about
+different implementations of 
+
+518
+00:31:34,360 --> 00:31:37,040
+that type of library in 
+different ecosystems. 
+
+519
+00:31:37,520 --> 00:31:40,960
+They were if it's a student at a
+university program and the 
+
+520
+00:31:40,960 --> 00:31:44,520
+professor said go implement 
+SVGTPNG, they would just go 
+
+521
+00:31:44,520 --> 00:31:47,600
+implement SVGTPNG in Java and be
+done with it, right? 
+
+522
+00:31:47,600 --> 00:31:49,960
+And that's it. 
+But no, I want I want something 
+
+523
+00:31:49,960 --> 00:31:54,760
+more comprehensive and I know 
+the ecosystem brother and I know
+
+524
+00:31:55,560 --> 00:32:00,200
+how how the Java JVM works. 
+So I know what is a good 
+
+525
+00:32:00,560 --> 00:32:03,880
+parallel work, a good serial 
+work that can can happen. 
+
+526
+00:32:04,760 --> 00:32:07,040
+I mean, that was those were some
+of the decisions that I made 
+
+527
+00:32:07,040 --> 00:32:10,200
+that specification actually, no,
+not a specification prompt. 
+
+528
+00:32:10,200 --> 00:32:12,440
+I did not use packet driven 
+development for gyro SVG. 
+
+529
+00:32:12,440 --> 00:32:14,680
+It was just prompt you. 
+Had the specification which was 
+
+530
+00:32:14,680 --> 00:32:17,520
+the other implementations that. 
+It got implementation, yes, car,
+
+531
+00:32:17,520 --> 00:32:19,640
+SVG. 
+So that was a good one. 
+
+532
+00:32:20,880 --> 00:32:25,400
+The second project was J Libby's
+factor, which came as an idea 
+
+533
+00:32:25,400 --> 00:32:29,360
+that I had documented when log 
+for J happened, log for shell, 
+
+534
+00:32:30,800 --> 00:32:35,400
+when log for shell happened. 
+I'm a Java, I'm one of the Java 
+
+535
+00:32:35,400 --> 00:32:38,840
+SMEs at Microsoft and they 
+contacted me and they said, Hey,
+
+536
+00:32:38,840 --> 00:32:41,200
+can you help us find where log 
+for J is being used? 
+
+537
+00:32:41,760 --> 00:32:45,160
+We have all these systems here 
+and they're being flagged, but 
+
+538
+00:32:45,160 --> 00:32:46,720
+we don't have Java in these 
+systems. 
+
+539
+00:32:47,000 --> 00:32:49,520
+And I'm like, oh, if it's being 
+flagged, you do have Java, just 
+
+540
+00:32:49,520 --> 00:32:51,200
+don't know you're, you're using 
+Java. 
+
+541
+00:32:51,200 --> 00:32:54,320
+And they're like, no, it's 
+elastic search, it's Hadoop. 
+
+542
+00:32:54,320 --> 00:32:57,760
+And I'm like, yeah, those are 
+Java based systems, right? 
+
+543
+00:32:58,120 --> 00:33:02,600
+So the team is is scanned 
+through everything at the source
+
+544
+00:33:02,600 --> 00:33:06,440
+level, but they couldn't tell at
+production level at runtime 
+
+545
+00:33:06,440 --> 00:33:09,760
+where log 4G was being loaded 
+and and being used. 
+
+546
+00:33:10,320 --> 00:33:14,280
+So so the all they could do was 
+look at the source and then ping
+
+547
+00:33:14,280 --> 00:33:18,160
+every system that those source 
+codes were mapped to to double 
+
+548
+00:33:18,160 --> 00:33:21,040
+check. 
+So I had this idea, OK, what if 
+
+549
+00:33:21,040 --> 00:33:27,680
+we could add an an an AJVM 
+monitoring agent where we can 
+
+550
+00:33:27,680 --> 00:33:30,920
+extract all the libraries that 
+are being loaded and and 
+
+551
+00:33:30,920 --> 00:33:35,080
+centralized in some database. 
+So we can track which system, 
+
+552
+00:33:35,080 --> 00:33:37,840
+which environment has all these 
+dependencies. 
+
+553
+00:33:38,560 --> 00:33:41,680
+And that's where J Lib inspector
+came to be from, from that lot 
+
+554
+00:33:41,680 --> 00:33:44,440
+for J problem. 
+So you load that agent and that 
+
+555
+00:33:44,440 --> 00:33:47,640
+agent now sends all these 
+metadata about all the 
+
+556
+00:33:47,640 --> 00:33:50,320
+dependencies, dependencies that 
+were loaded and dependencies 
+
+557
+00:33:50,320 --> 00:33:53,720
+that haven't been loaded yet, 
+but they are in the class path. 
+
+558
+00:33:54,360 --> 00:33:57,160
+So now we have, we have this 
+tool. 
+
+559
+00:33:57,160 --> 00:33:59,760
+We are not Full disclosure, we 
+are not using that tool in 
+
+560
+00:33:59,760 --> 00:34:03,200
+production at Microsoft. 
+It's totally experimental, but 
+
+561
+00:34:03,200 --> 00:34:07,320
+it is a tool that gives 
+potentially other other 
+
+562
+00:34:07,320 --> 00:34:11,719
+companies like Datadog Neurolog 
+to explore and and provide this 
+
+563
+00:34:11,719 --> 00:34:14,920
+information at a level, at 
+production level that truly 
+
+564
+00:34:14,920 --> 00:34:18,239
+represents where a dependency is
+being used, being referenced. 
+
+565
+00:34:18,480 --> 00:34:20,639
+Yeah. 
+And again, your expertise of 
+
+566
+00:34:20,639 --> 00:34:24,880
+knowing that a Java agent was 
+the was the right way to get 
+
+567
+00:34:24,880 --> 00:34:28,400
+that understanding, you know, 
+required your expertise, your, 
+
+568
+00:34:28,600 --> 00:34:29,960
+you know many. 
+Decades, yeah, I mean my 
+
+569
+00:34:30,000 --> 00:34:33,320
+problems, I think. 
+I think I would say for somebody
+
+570
+00:34:33,320 --> 00:34:37,320
+without experience, I you have 
+to think a little bit outside 
+
+571
+00:34:37,320 --> 00:34:39,320
+the box. 
+You have to be humble and say, I
+
+572
+00:34:39,320 --> 00:34:44,040
+don't know to the AI, hey, I 
+don't know what are what is the 
+
+573
+00:34:44,040 --> 00:34:47,280
+best way to monitor dependencies
+on a JVM? 
+
+574
+00:34:47,719 --> 00:34:50,679
+Give me all the options that you
+can think of and then the AI 
+
+575
+00:34:50,679 --> 00:34:53,800
+will bring all the options. 
+And then you have to ask AI, OK,
+
+576
+00:34:53,800 --> 00:34:56,120
+now give me the pros and cons of
+each option. 
+
+577
+00:34:56,600 --> 00:34:58,280
+And AI will give you the pros 
+and cons. 
+
+578
+00:34:58,280 --> 00:35:01,200
+And then you're like, OK, now 
+give me the ones that are 
+
+579
+00:35:01,200 --> 00:35:04,320
+realistically applicable in 
+production environments. 
+
+580
+00:35:04,480 --> 00:35:07,440
+And then AI will filter down and
+then narrow, narrow, narrow 
+
+581
+00:35:07,440 --> 00:35:11,720
+until you get to an option out 
+of that list that you can say to
+
+582
+00:35:11,840 --> 00:35:14,000
+AI, OK, now let's implement the 
+proof of concept. 
+
+583
+00:35:14,440 --> 00:35:18,880
+So you have to have that mindset
+of, OK, I don't know what I 
+
+584
+00:35:18,880 --> 00:35:20,600
+don't know. 
+I need to ask those questions 
+
+585
+00:35:20,600 --> 00:35:23,680
+1st and then find the best 
+solution. 
+
+586
+00:35:24,160 --> 00:35:26,920
+Because if I just go and ask, 
+give me a solution, give me an 
+
+587
+00:35:26,920 --> 00:35:31,760
+implementation of a monitoring 
+tool for dependencies on on Java
+
+588
+00:35:32,080 --> 00:35:35,920
+and hopefully AI can get that 
+right on the first shot. 
+
+589
+00:35:36,160 --> 00:35:39,240
+But you have no guarantees and 
+you don't know all the other 
+
+590
+00:35:39,240 --> 00:35:43,960
+options that were considered 
+back in the, the, the, the, the,
+
+591
+00:35:43,960 --> 00:35:48,240
+the deep network of AI to, to 
+consider as well. 
+
+592
+00:35:49,000 --> 00:35:53,520
+So having that understanding is 
+critical, but at least having 
+
+593
+00:35:53,560 --> 00:35:55,640
+the understanding of what you 
+don't know and asking those 
+
+594
+00:35:55,640 --> 00:35:57,600
+questions first is even better. 
+Yeah. 
+
+595
+00:35:58,480 --> 00:36:03,360
+Yeah. 
+It's interesting how how much 
+
+596
+00:36:04,040 --> 00:36:11,320
+really being curious is required
+to interact with the AI. 
+
+597
+00:36:11,800 --> 00:36:16,440
+And I've heard, I heard some 
+probably neuroscientists or 
+
+598
+00:36:16,440 --> 00:36:21,720
+something say that the human 
+brain is a machine for jumping 
+
+599
+00:36:21,720 --> 00:36:26,240
+to conclusions. 
+And when you're working with the
+
+600
+00:36:26,240 --> 00:36:32,640
+AI, you I've at least I find 
+that I realize constantly, oh, I
+
+601
+00:36:32,640 --> 00:36:36,240
+have jumped to a conclusion here
+where as I need to do a bunch of
+
+602
+00:36:36,600 --> 00:36:41,040
+intermediate queries. 
+I need to slow down and ask 
+
+603
+00:36:42,120 --> 00:36:46,640
+these questions. 
+It's, I, I mean, I'm, I'm hoping
+
+604
+00:36:46,640 --> 00:36:50,600
+one of the, the outcomes from 
+all this will be people learning
+
+605
+00:36:50,600 --> 00:36:56,200
+to be more curious. 
+Yeah, I heard a a fun story 
+
+606
+00:36:56,240 --> 00:36:59,240
+recently about the the origin of
+Dunning Kruger. 
+
+607
+00:36:59,920 --> 00:37:02,360
+Have you heard this? 
+The story of where? 
+
+608
+00:37:02,520 --> 00:37:05,040
+The origin. 
+OK, so the origin of Dunning 
+
+609
+00:37:05,040 --> 00:37:06,840
+Kruger. 
+You want to explain Dunning 
+
+610
+00:37:06,840 --> 00:37:14,400
+Kruger for OK, so basically the 
+it's kind of summarized. 
+
+611
+00:37:14,400 --> 00:37:17,440
+It's the less you know, the more
+you think you know. 
+
+612
+00:37:18,920 --> 00:37:21,920
+Yeah, it's a it's a cognitive 
+bias. 
+
+613
+00:37:21,920 --> 00:37:24,720
+Yeah, yeah. 
+So how it got discovered 
+
+614
+00:37:24,720 --> 00:37:28,960
+apparently was that back, I 
+don't know, that many decades 
+
+615
+00:37:28,960 --> 00:37:34,320
+ago, there was a bank robber who
+went into the bank and, and 
+
+616
+00:37:34,320 --> 00:37:39,000
+he'd, he'd robbed the bank and 
+then like got arrested 
+
+617
+00:37:39,000 --> 00:37:42,800
+immediately after and it turned 
+like he actually got out of the 
+
+618
+00:37:42,800 --> 00:37:44,640
+bank with the money. 
+And then, you know, the police 
+
+619
+00:37:44,640 --> 00:37:48,320
+just showed up at his house and 
+he was like, no, this is 
+
+620
+00:37:48,320 --> 00:37:50,880
+impossible. 
+I was invisible to the cameras. 
+
+621
+00:37:51,160 --> 00:37:53,880
+And they're like, what do you 
+mean you're how, how are you 
+
+622
+00:37:53,880 --> 00:37:56,400
+invisible to the cameras? 
+You didn't have a mask on your 
+
+623
+00:37:56,400 --> 00:37:59,400
+face or anything. 
+He's like, Oh, I, I rubbed lemon
+
+624
+00:37:59,400 --> 00:38:02,080
+juice on my face and I made it 
+so the cameras couldn't see my 
+
+625
+00:38:02,080 --> 00:38:04,360
+face. 
+And they were like, what are you
+
+626
+00:38:04,360 --> 00:38:06,600
+talking about? 
+And so obviously the guy went 
+
+627
+00:38:06,600 --> 00:38:11,320
+to, to prison for a long time. 
+And then one of the Dunning 
+
+628
+00:38:11,320 --> 00:38:15,120
+Kruger, Dunning or Kruger or 
+somebody had had heard this 
+
+629
+00:38:15,120 --> 00:38:19,200
+story and actually went and, and
+spent time with this bank robber
+
+630
+00:38:19,360 --> 00:38:23,080
+to try to understand like, like,
+why did you think that rubbing 
+
+631
+00:38:23,080 --> 00:38:25,400
+lemon juice on your face would 
+make you invisible to the 
+
+632
+00:38:25,400 --> 00:38:27,240
+cameras? 
+And it turned out that this bank
+
+633
+00:38:27,240 --> 00:38:29,200
+robber was actually just really 
+dumb. 
+
+634
+00:38:29,480 --> 00:38:34,040
+But they were so confident in 
+what they believed would hide 
+
+635
+00:38:34,040 --> 00:38:36,440
+them from the cameras that they 
+didn't even question. 
+
+636
+00:38:36,440 --> 00:38:39,600
+They brought no curiosity to 
+like, is this actually true? 
+
+637
+00:38:39,720 --> 00:38:42,640
+Should I test this theory that 
+lemon juice makes me invisible 
+
+638
+00:38:42,640 --> 00:38:45,120
+to the cameras? 
+Like they, you know, they were 
+
+639
+00:38:45,240 --> 00:38:47,560
+they. 
+Were lemon juice is the classic 
+
+640
+00:38:47,560 --> 00:38:51,560
+invisible ink so clearly, 
+clearly, if you clearly cover 
+
+641
+00:38:51,560 --> 00:38:54,480
+yourself, yeah, you'll be 
+invisible I mean. 
+
+642
+00:38:54,680 --> 00:38:58,480
+What is Hold on, hold on. 
+What if you wrap yourself on 
+
+643
+00:38:58,480 --> 00:39:01,480
+paper and then rub lime on the 
+paper? 
+
+644
+00:39:01,760 --> 00:39:03,480
+That could work. 
+We should try that that. 
+
+645
+00:39:03,480 --> 00:39:05,640
+Could work? 
+That could work I guess. 
+
+646
+00:39:05,640 --> 00:39:07,040
+I. 
+Don't think we should test it. 
+
+647
+00:39:07,040 --> 00:39:09,240
+I think we should go right to 
+robbing a bank. 
+
+648
+00:39:09,320 --> 00:39:11,240
+Yeah. 
+You know, yeah. 
+
+649
+00:39:12,160 --> 00:39:15,240
+Yeah, so I think, you know, I'm 
+sure we're all inflicted by 
+
+650
+00:39:15,240 --> 00:39:18,520
+Dunning Kruger in some way. 
+But maybe part of what AI is 
+
+651
+00:39:18,520 --> 00:39:21,560
+giving us access to is the 
+ability to run experiments 
+
+652
+00:39:21,560 --> 00:39:25,640
+quickly and easily and bring 
+curiosity and ask for options. 
+
+653
+00:39:25,880 --> 00:39:29,800
+And maybe part of the training 
+of using an AI is learning to 
+
+654
+00:39:29,800 --> 00:39:32,480
+ask those questions, learning to
+bring your curiosity. 
+
+655
+00:39:32,640 --> 00:39:36,280
+Oh yeah, yeah. 
+Overcome our own Dunning Kruger.
+
+656
+00:39:37,760 --> 00:39:41,120
+The the, the, these two 
+projects, they were done mostly 
+
+657
+00:39:41,120 --> 00:39:45,440
+like on the spot kind of thing. 
+I, I leverage a lot of my 
+
+658
+00:39:45,440 --> 00:39:49,880
+knowledge in the Java ecosystem.
+Now the third project is an 
+
+659
+00:39:49,880 --> 00:39:54,040
+example of a project that I 
+didn't have deep knowledge of 
+
+660
+00:39:54,040 --> 00:39:56,960
+the ecosystem, deep knowledge of
+the technology used. 
+
+661
+00:39:57,520 --> 00:40:00,080
+The technology is Kubernetes for
+the third project. 
+
+662
+00:40:00,560 --> 00:40:04,360
+So a lot of I did a lot of 
+questioning, a lot of this 
+
+663
+00:40:04,360 --> 00:40:07,080
+process, this thought process of
+like, I don't know these things 
+
+664
+00:40:07,080 --> 00:40:09,440
+give me all the options and then
+I'm going to decide on, I'm 
+
+665
+00:40:09,440 --> 00:40:11,800
+going to learn about them and 
+then understand and then decide.
+
+666
+00:40:12,600 --> 00:40:15,720
+So the third project is called 
+Brulet. 
+
+667
+00:40:15,760 --> 00:40:19,960
+And this one is that the 
+elevator page is companies have 
+
+668
+00:40:19,960 --> 00:40:22,960
+to manage golden images for 
+micro services for container 
+
+669
+00:40:22,960 --> 00:40:26,360
+workloads. 
+Companies set lots of policies, 
+
+670
+00:40:26,360 --> 00:40:29,360
+but they can't they cannot truly
+control what lands in 
+
+671
+00:40:29,360 --> 00:40:33,080
+production. 
+So Drewlett is a is a Kubernetes
+
+672
+00:40:33,080 --> 00:40:37,480
+operator that sham actually that
+goes into the nodes and then it 
+
+673
+00:40:37,480 --> 00:40:41,800
+controls and sacks the golden 
+image only when the workload 
+
+674
+00:40:41,800 --> 00:40:47,600
+arrives on Kubernetes node. 
+So the, the, the platform team 
+
+675
+00:40:47,600 --> 00:40:51,400
+is the, the team that actually 
+controls golden images that are 
+
+676
+00:40:51,400 --> 00:40:56,080
+used during runtime. 
+So, so that is the, the, the, 
+
+677
+00:40:56,080 --> 00:41:00,720
+the very short version of it. 
+And, and I for many, for I would
+
+678
+00:41:00,720 --> 00:41:05,800
+say 3-4 years, I was looking 
+into spin cube and K wasm which 
+
+679
+00:41:05,800 --> 00:41:08,560
+are solutions for running web 
+assembly applications on 
+
+680
+00:41:08,560 --> 00:41:11,680
+Kubernetes. 
+And I, I always have this 
+
+681
+00:41:11,680 --> 00:41:15,760
+feeling that, well, web assembly
+is byte code, Java is byte code.
+
+682
+00:41:15,960 --> 00:41:20,800
+Why can't we have something like
+spin cube and K wasm for Java as
+
+683
+00:41:20,800 --> 00:41:24,160
+well? 
+And the main requirement is well
+
+684
+00:41:24,160 --> 00:41:29,120
+we need to have the JVM on the 
+node just as much as a spin cube
+
+685
+00:41:29,120 --> 00:41:33,360
+runs the the runtime for web 
+assembly on the node. 
+
+686
+00:41:34,200 --> 00:41:36,240
+So I was like OK cool, that is 
+my POC. 
+
+687
+00:41:36,360 --> 00:41:39,320
+So I have this version of 
+Broulette that was very Java 
+
+688
+00:41:39,320 --> 00:41:43,240
+focused. 
+The main goal was I want to have
+
+689
+00:41:43,240 --> 00:41:47,320
+Java applications just the jar 
+file, just the bytecode on a 
+
+690
+00:41:47,320 --> 00:41:50,360
+container registry as an OCI 
+artifact. 
+
+691
+00:41:51,000 --> 00:41:55,560
+But the JVM is the platform team
+that defines and sets and 
+
+692
+00:41:55,560 --> 00:42:00,320
+configures and tunes on the note
+when the pod gets created just 
+
+693
+00:42:00,320 --> 00:42:04,760
+like Spin cube yeah. 
+So as I implemented the project,
+
+694
+00:42:05,960 --> 00:42:10,360
+I had this great version and I 
+went to Devox, Belgium and I had
+
+695
+00:42:10,360 --> 00:42:12,880
+a great presentation. 
+It's recorded. 
+
+696
+00:42:12,880 --> 00:42:15,760
+It's even on the landing of the 
+landing page of the of the 
+
+697
+00:42:15,760 --> 00:42:19,800
+project. 
+But then we started having all 
+
+698
+00:42:19,800 --> 00:42:22,200
+these security vulnerabilities 
+happening in the past few 
+
+699
+00:42:22,200 --> 00:42:25,560
+months. 
+We had Java itself, we had PHP, 
+
+700
+00:42:25,560 --> 00:42:29,440
+we had untrusted certificates 
+that had to be removed from 
+
+701
+00:42:30,240 --> 00:42:32,600
+everywhere, not just Java, but 
+everywhere. 
+
+702
+00:42:33,520 --> 00:42:38,120
+And then I realized, OK, hold 
+on, this project doesn't need to
+
+703
+00:42:38,120 --> 00:42:41,840
+be just for Java. 
+It can be for any language 
+
+704
+00:42:41,840 --> 00:42:44,560
+runtime. 
+In fact, it can be for any 
+
+705
+00:42:44,560 --> 00:42:50,080
+golden image that teams wants to
+manage so they can quickly patch
+
+706
+00:42:50,400 --> 00:42:54,760
+security issues in production 
+without waiting from the 
+
+707
+00:42:54,760 --> 00:42:59,840
+application teams to rebuild, 
+repatch, repackage, redeploy, 
+
+708
+00:42:59,840 --> 00:43:02,680
+and roll out those containers 
+into production. 
+
+709
+00:43:03,120 --> 00:43:09,240
+So what if we had this shift of 
+golden images being used by 
+
+710
+00:43:09,240 --> 00:43:14,400
+application teams to platform 
+teams and forcing their use? 
+
+711
+00:43:15,240 --> 00:43:17,840
+And that's Brulet. 
+Brulet is this project. 
+
+712
+00:43:18,120 --> 00:43:20,400
+But again, I did not know much 
+about Kubernetes. 
+
+713
+00:43:20,400 --> 00:43:23,440
+All I did was from a user 
+perspective, this is how spin 
+
+714
+00:43:23,440 --> 00:43:26,160
+cube works. 
+This is how Kubernetes works. 
+
+715
+00:43:26,560 --> 00:43:30,240
+It's like, OK, I know, I know a 
+little bit, but I I don't know 
+
+716
+00:43:30,240 --> 00:43:34,320
+everything. 
+OK, let's go AI give me, you 
+
+717
+00:43:34,320 --> 00:43:37,440
+know, apoc for Java. 
+But now we need to make it 
+
+718
+00:43:37,760 --> 00:43:43,480
+language agnostic. 
+So I have this branch on the 
+
+719
+00:43:43,480 --> 00:43:46,880
+repo that I did not. 
+This was actually deliberate. 
+
+720
+00:43:47,080 --> 00:43:52,560
+I created the branch empty and I
+said, look, use this other 
+
+721
+00:43:52,560 --> 00:43:56,040
+branch as just a reference. 
+But now let's create a 
+
+722
+00:43:56,040 --> 00:43:59,760
+specification that is language 
+agnostic and focus on golden 
+
+723
+00:43:59,760 --> 00:44:02,640
+image management and the 
+implement. 
+
+724
+00:44:02,680 --> 00:44:05,920
+The implementation of what 
+Brulet is today is actually a 
+
+725
+00:44:05,920 --> 00:44:11,600
+pivot from scratch but with 
+references to the ideas and a 
+
+726
+00:44:11,600 --> 00:44:15,360
+little bit of the the developer 
+experience and user experience 
+
+727
+00:44:15,360 --> 00:44:18,920
+from the CLI etcetera that the 
+Java specific version had. 
+
+728
+00:44:20,120 --> 00:44:22,920
+And the project is fully on spec
+driven development. 
+
+729
+00:44:22,920 --> 00:44:27,080
+The specification is this 
+markdown file and it defines all
+
+730
+00:44:27,080 --> 00:44:30,120
+the capabilities and how things 
+should be done. 
+
+731
+00:44:31,080 --> 00:44:35,520
+I had a feature that went on a 
+couple of weeks ago that was OK.
+
+732
+00:44:35,520 --> 00:44:39,840
+What if I roll back a workload? 
+Do I get the previous version of
+
+733
+00:44:39,840 --> 00:44:42,320
+the runtime or do I get the 
+latest version of the runtime 
+
+734
+00:44:42,320 --> 00:44:46,800
+with the security patch? 
+So I was like it's a rollback. 
+
+735
+00:44:46,800 --> 00:44:48,840
+I need to go back to the 
+previous version of security 
+
+736
+00:44:48,840 --> 00:44:53,280
+patch as well because that is 
+the intent right behind the 
+
+737
+00:44:53,280 --> 00:44:56,360
+rollback. 
+If the user wants to rollback 
+
+738
+00:44:56,360 --> 00:44:59,960
+the version of the application 
+for some reason but with a new 
+
+739
+00:45:00,160 --> 00:45:03,400
+security patch, then they have 
+to fix the reference to the 
+
+740
+00:45:03,400 --> 00:45:05,280
+version with security patch in 
+production. 
+
+741
+00:45:05,720 --> 00:45:10,480
+A lot of design ID is and and 
+and thought process on the 
+
+742
+00:45:10,480 --> 00:45:14,440
+defaults the operations. 
+All of that went into the 
+
+743
+00:45:14,440 --> 00:45:17,320
+specification, but the 
+implementation is all in Go and 
+
+744
+00:45:17,320 --> 00:45:19,320
+I I don't look much into the 
+code. 
+
+745
+00:45:19,360 --> 00:45:23,680
+I'm not a goal developer, but I 
+do have this task harness that 
+
+746
+00:45:23,680 --> 00:45:26,720
+validates all the use cases 
+based on the specification. 
+
+747
+00:45:27,240 --> 00:45:30,360
+So that's my my thought process 
+and my implementation method for
+
+748
+00:45:30,360 --> 00:45:32,760
+for Brulet, I have a 
+specification that I understand.
+
+749
+00:45:33,160 --> 00:45:37,480
+I have checklists, checklists 
+and requirements and have test 
+
+750
+00:45:37,480 --> 00:45:42,760
+harness and I validate on kind 
+my local cluster. 
+
+751
+00:45:42,760 --> 00:45:46,840
+I validate on AKS, I validate on
+GKE waiting from somebody from 
+
+752
+00:45:46,840 --> 00:45:50,760
+Amazon to task on EKS. 
+And then that is that is a 
+
+753
+00:45:50,760 --> 00:45:53,480
+method for this project. 
+But it became a project. 
+
+754
+00:45:53,960 --> 00:45:58,240
+It started as a project to mimic
+web assembly for the Java world 
+
+755
+00:45:58,600 --> 00:46:03,640
+and actually turned into a 
+security project for Kubernetes 
+
+756
+00:46:03,640 --> 00:46:07,040
+workloads and golden images. 
+But that pivot only happened 
+
+757
+00:46:07,400 --> 00:46:10,200
+because of my understanding of 
+product engineering and and 
+
+758
+00:46:10,200 --> 00:46:15,200
+product management, not Go. 
+Yeah, that's fascinating. 
+
+759
+00:46:15,640 --> 00:46:18,320
+And I'm sure that some of this 
+was motivated by your past 
+
+760
+00:46:18,320 --> 00:46:22,400
+experience into application 
+servers and J to E, because it 
+
+761
+00:46:22,400 --> 00:46:24,920
+sounds like, you know, there's 
+some commonality here between 
+
+762
+00:46:24,920 --> 00:46:27,920
+what we used to do a long time 
+ago with our application servers
+
+763
+00:46:27,920 --> 00:46:30,000
+is like there's the platform 
+team, they manage the 
+
+764
+00:46:30,000 --> 00:46:32,720
+application server. 
+Me as a developer I just 
+
+765
+00:46:32,720 --> 00:46:35,640
+delivered them my JAR file and 
+they get to manage the runtime 
+
+766
+00:46:35,640 --> 00:46:37,560
+and and all that and so. 
+That's correct. 
+
+767
+00:46:37,640 --> 00:46:41,360
+Yes, I got this comparison a few
+times when I when I mentioned 
+
+768
+00:46:41,360 --> 00:46:44,920
+the project and my my. 
+My understanding of the 
+
+769
+00:46:44,920 --> 00:46:48,120
+comparison is yes, there are 
+some concepts that are the same.
+
+770
+00:46:48,120 --> 00:46:50,640
+It's the platform team that 
+manages the runtime. 
+
+771
+00:46:51,080 --> 00:46:54,920
+However, in a Kubernetes world, 
+the platform team can actually 
+
+772
+00:46:54,920 --> 00:46:57,920
+have multiple run times. 
+They can actually have multiple 
+
+773
+00:46:57,920 --> 00:47:00,080
+golden images. 
+A golden image for Java 21, a 
+
+774
+00:47:00,080 --> 00:47:05,240
+golden image for PHP 8A, golden 
+image for Python 3.13. 
+
+775
+00:47:05,800 --> 00:47:08,360
+Well, but Bruno, some of our 
+workloads, they run on Python 
+
+776
+00:47:08,360 --> 00:47:09,960
+3.15. 
+That's fine. 
+
+777
+00:47:09,960 --> 00:47:12,360
+Let's create a golden image for 
+Python 315. 
+
+778
+00:47:12,960 --> 00:47:18,400
+But 15 can be .3 dot 15.7, which
+is a security patch that the 
+
+779
+00:47:18,400 --> 00:47:22,000
+platform team is managing and 
+applied across all the 
+
+780
+00:47:22,000 --> 00:47:25,120
+applications, right? 
+So I think I think that is a 
+
+781
+00:47:25,480 --> 00:47:28,120
+little bit different from 
+application service that that 
+
+782
+00:47:28,120 --> 00:47:31,840
+they were all or nothing. 
+Your application has to run on 
+
+783
+00:47:31,840 --> 00:47:33,800
+Weblogic version 21. 
+Period. 
+
+784
+00:47:34,160 --> 00:47:37,120
+Yeah, right in here. 
+No, it's actually flexible the 
+
+785
+00:47:37,160 --> 00:47:39,400
+the Kubernetes. 
+Generalized to the Kubernetes, 
+
+786
+00:47:39,560 --> 00:47:40,840
+yeah. 
+Exactly. 
+
+787
+00:47:40,840 --> 00:47:42,200
+And it's up to the platform 
+team. 
+
+788
+00:47:42,200 --> 00:47:44,720
+And if the platform team wants 
+to choose no, this namespace 
+
+789
+00:47:44,720 --> 00:47:49,680
+here can load any regular OCI 
+artifact container, this one 
+
+790
+00:47:49,680 --> 00:47:51,840
+here only brulet. 
+It's totally up to them. 
+
+791
+00:47:52,200 --> 00:47:57,120
+Yeah, that's cool. 
+Cool project and super useful. 
+
+792
+00:47:57,160 --> 00:48:00,840
+I think there's there's maybe 
+some connection to what build 
+
+793
+00:48:00,840 --> 00:48:04,600
+packs was trying to do with, 
+with managing underlying images 
+
+794
+00:48:04,600 --> 00:48:07,840
+with with build packs. 
+But I like that it kind of moves
+
+795
+00:48:07,840 --> 00:48:11,840
+things to the Kubernetes 
+operator side is owning that 
+
+796
+00:48:11,840 --> 00:48:14,560
+versus versus the developer 
+choosing to? 
+
+797
+00:48:15,960 --> 00:48:19,160
+Yeah, the comparison with the 
+comparison with build pack is 
+
+798
+00:48:19,160 --> 00:48:22,520
+also useful. 
+Build pack is a still OK. 
+
+799
+00:48:22,520 --> 00:48:24,800
+It's it's something that can be 
+abstracted away from the 
+
+800
+00:48:24,800 --> 00:48:28,600
+developer, but it's still 
+something that happens on during
+
+801
+00:48:28,600 --> 00:48:33,520
+build time, right? 
+So your application digest will 
+
+802
+00:48:33,520 --> 00:48:35,640
+change in production. 
+Right. 
+
+803
+00:48:36,200 --> 00:48:40,680
+With with with this approach the
+application digest can be the 
+
+804
+00:48:40,680 --> 00:48:44,240
+same right you just you just 
+changing the golden image be 
+
+805
+00:48:44,240 --> 00:48:48,640
+beneath underneath it on the 
+actual node natural. 
+
+806
+00:48:48,640 --> 00:48:49,880
+Pods. 
+Yeah, on the pods. 
+
+807
+00:48:49,880 --> 00:48:54,320
+So I think, I think it's in my 
+view it is a novel way of 
+
+808
+00:48:54,320 --> 00:48:58,600
+operating. 
+I haven't seen any any solution 
+
+809
+00:48:58,600 --> 00:49:02,320
+out there that does this way. 
+And I do understand teams that 
+
+810
+00:49:02,320 --> 00:49:05,600
+say that we cannot do this way, 
+it would never work. 
+
+811
+00:49:05,960 --> 00:49:09,440
+Or some teams that say, well our
+process is already well 
+
+812
+00:49:09,440 --> 00:49:13,480
+automated, we use git OPS, we 
+have estimated CD that pushes to
+
+813
+00:49:13,480 --> 00:49:16,280
+production very fast. 
+And I'm like OK great, you're 
+
+814
+00:49:16,280 --> 00:49:19,080
+good to go. 
+But I do know customers that 
+
+815
+00:49:19,080 --> 00:49:23,880
+have a hard time polishing 
+golden images and making sure 
+
+816
+00:49:23,880 --> 00:49:26,880
+that hey, this untrusted 
+certificate got removed. 
+
+817
+00:49:26,960 --> 00:49:30,960
+We need to roll out 400 micro 
+services within 24 hours. 
+
+818
+00:49:31,200 --> 00:49:34,560
+How do you do that when a third 
+of the application teams are on 
+
+819
+00:49:34,560 --> 00:49:38,040
+holidays, right? 
+So so you need you you need you 
+
+820
+00:49:38,040 --> 00:49:41,480
+need an option that allows you 
+to be faster in the security 
+
+821
+00:49:41,480 --> 00:49:44,160
+roll up. 
+And another saying another thing
+
+822
+00:49:44,160 --> 00:49:49,840
+to say here is your your 
+vulnerable, your window of 
+
+823
+00:49:51,320 --> 00:49:55,800
+attacking the surface is, is as 
+long as the last service gets 
+
+824
+00:49:55,800 --> 00:49:59,600
+patched, right? 
+You can, you can patch 399 
+
+825
+00:49:59,600 --> 00:50:03,480
+microservices, but if one of 
+them is taking longer, that is 
+
+826
+00:50:03,640 --> 00:50:07,040
+your window of attack of, of 
+being attacked, right? 
+
+827
+00:50:07,080 --> 00:50:10,520
+It doesn't matter if you fixed 
+all the other 399 very fast. 
+
+828
+00:50:10,920 --> 00:50:14,600
+So being able to fix all of them
+at once, that is a capability 
+
+829
+00:50:14,600 --> 00:50:16,040
+that this project is now 
+bringing. 
+
+830
+00:50:16,600 --> 00:50:19,440
+That's cool. 
+Do you have a sense of how long 
+
+831
+00:50:19,440 --> 00:50:24,160
+it would have taken you to make 
+Brulet 3 years ago versus how 
+
+832
+00:50:24,160 --> 00:50:26,720
+long it took you? 
+Oh I, I I tried. 
+
+833
+00:50:27,600 --> 00:50:33,360
+I tried to write a Kubernetes 
+operator about 3 years ago when 
+
+834
+00:50:33,400 --> 00:50:37,160
+when I was wrapping up my talks 
+on performance tuning Java on 
+
+835
+00:50:37,160 --> 00:50:39,960
+Kubernetes. 
+I wanted to have this operator 
+
+836
+00:50:39,960 --> 00:50:43,760
+that would call SJVMS based on 
+some policies. 
+
+837
+00:50:46,160 --> 00:50:50,680
+Based on my research, 11 big JVM
+is better than two half and half
+
+838
+00:50:50,680 --> 00:50:55,280
+JVMS overall like rule of thumb.
+So I wanted to have this 
+
+839
+00:50:55,280 --> 00:50:58,920
+operator that would coalesce 2 
+JVMS that land 2 Part 2 replicas
+
+840
+00:50:58,920 --> 00:51:02,440
+that land on the same node. 
+I wanted to coalesce them into a
+
+841
+00:51:02,440 --> 00:51:05,360
+single pod with more resources 
+and more, more CPU and more 
+
+842
+00:51:05,360 --> 00:51:09,160
+memory. 
+And I was reading into the the 
+
+843
+00:51:09,160 --> 00:51:12,440
+operator SDKS and trying to 
+understand how to build 1 and 
+
+844
+00:51:12,440 --> 00:51:16,680
+like, Nah, man, never mind, this
+is too much, this is too much. 
+
+845
+00:51:16,680 --> 00:51:20,160
+It's not my day job, right? 
+So I I let it go. 
+
+846
+00:51:20,160 --> 00:51:24,400
+But now goes back, you open your
+drawer of ideas and you can try 
+
+847
+00:51:24,400 --> 00:51:27,880
+things that are super complex 
+and super hard to build from 
+
+848
+00:51:27,880 --> 00:51:30,520
+scratch. 
+You know, I would say a project 
+
+849
+00:51:30,520 --> 00:51:35,800
+like this would have taken at 
+least 3-4 experienced engineers 
+
+850
+00:51:36,120 --> 00:51:39,520
+at least six months of project, 
+6 months to a year of project. 
+
+851
+00:51:39,960 --> 00:51:41,600
+And now you just. 
+Do just to come up with all the 
+
+852
+00:51:42,120 --> 00:51:46,040
+yeah, well, yeah, I guess. 
+It's amazing. 
+
+853
+00:51:47,600 --> 00:51:49,800
+Well, that's cool. 
+Everybody that's on Kubernetes 
+
+854
+00:51:49,800 --> 00:51:54,200
+should check out Brulet. 
+You also have your amazing 
+
+855
+00:51:54,200 --> 00:51:56,360
+website you created on modern 
+Java. 
+
+856
+00:51:57,400 --> 00:52:01,720
+Yeah, that was a fun one. 
+So it's called Java Evolved dot 
+
+857
+00:52:01,720 --> 00:52:04,840
+dev. 
+It's a static, fully static 
+
+858
+00:52:04,840 --> 00:52:14,600
+website that has all about 115 
+patterns, maybe 114, something 
+
+859
+00:52:14,600 --> 00:52:19,920
+like that, 100 plus of patterns 
+in Java development all the way 
+
+860
+00:52:19,920 --> 00:52:25,880
+from Java 8 to Java 21 or 25. 
+And then what is the modern 
+
+861
+00:52:25,880 --> 00:52:28,960
+version of that pattern? 
+So if you find, for example, a 
+
+862
+00:52:28,960 --> 00:52:31,400
+POJO, we have a, there was a 
+POJO pattern. 
+
+863
+00:52:31,400 --> 00:52:34,520
+And then you, the modern version
+is a record class, right? 
+
+864
+00:52:34,880 --> 00:52:40,080
+And, and it shows things like 
+that for developers who have not
+
+865
+00:52:40,080 --> 00:52:42,560
+been up to date with the Java 
+evolution. 
+
+866
+00:52:43,000 --> 00:52:46,120
+So whenever I see somebody on 
+social media, well, Java is old,
+
+867
+00:52:46,160 --> 00:52:49,280
+you know, and. 
+They say oh Java is verbose, you
+
+868
+00:52:49,280 --> 00:52:52,120
+just sent them your website. 
+So I asked them when was the 
+
+869
+00:52:52,120 --> 00:52:55,480
+last time that you used Java? 
+Oh, it was Java 11, Java 8 I can
+
+870
+00:52:55,480 --> 00:52:57,600
+remember. 
+So I sent them the website and 
+
+871
+00:52:57,600 --> 00:52:59,960
+they're like my God, a lot has 
+changed. 
+
+872
+00:53:00,520 --> 00:53:04,360
+And that project was also done 
+with GitHub copilot all the way 
+
+873
+00:53:04,360 --> 00:53:07,760
+through. 
+I did do agents for translation.
+
+874
+00:53:07,960 --> 00:53:12,080
+So the translation is also in I 
+think there's like 12 languages 
+
+875
+00:53:12,520 --> 00:53:17,080
+and all translated with AI using
+I think I used cloud Sony at the
+
+876
+00:53:17,080 --> 00:53:21,160
+time for the translation. 
+It's not perfect, but it works. 
+
+877
+00:53:21,400 --> 00:53:23,880
+And you know The funny thing 
+about bad translations? 
+
+878
+00:53:23,880 --> 00:53:26,680
+People talk about it. 
+So there is a viral. 
+
+879
+00:53:27,800 --> 00:53:30,480
+Aspect to it. 
+So let me ask a question about 
+
+880
+00:53:30,480 --> 00:53:36,000
+that because I haven't dabbled 
+in Java for a long time and one 
+
+881
+00:53:36,000 --> 00:53:41,680
+of the things that was a big 
+issue was companies wouldn't 
+
+882
+00:53:41,680 --> 00:53:45,320
+upgrade. 
+Is that still a problem? 
+
+883
+00:53:46,360 --> 00:53:48,880
+Because I mean, you're talking 
+about all these new features, 
+
+884
+00:53:49,160 --> 00:53:51,960
+but then there are people that 
+go, well, we're still on, I 
+
+885
+00:53:51,960 --> 00:53:54,720
+don't know, Java 8 or whatever 
+it is. 
+
+886
+00:53:55,560 --> 00:53:57,360
+And so we don't get those 
+features. 
+
+887
+00:53:57,560 --> 00:54:01,000
+What's the latest Java report 
+that just came out from Was it? 
+
+888
+00:54:01,000 --> 00:54:02,480
+Datadog. 
+Datadog. 
+
+889
+00:54:02,480 --> 00:54:03,280
+Yeah. 
+Datadog. 
+
+890
+00:54:03,560 --> 00:54:04,600
+Yeah. 
+What did they did? 
+
+891
+00:54:05,760 --> 00:54:08,480
+I'm opening here. 
+Yeah, they did a report 
+
+892
+00:54:08,480 --> 00:54:11,800
+recently. 
+And what is the number? 
+
+893
+00:54:12,280 --> 00:54:15,840
+OK, here it is. 
+According to Datadog, who has, 
+
+894
+00:54:16,320 --> 00:54:21,040
+the majority of their customers 
+are on AWS and a lot of data and
+
+895
+00:54:21,040 --> 00:54:30,160
+and a lot of data are Java 
+customers, 2040% are on Java 21 
+
+896
+00:54:31,720 --> 00:54:36,400
+which is the second latest LTS 
+version of of the of of Open JDK
+
+897
+00:54:36,400 --> 00:54:39,480
+for across all the distributions
+commercial distributions. 
+
+898
+00:54:39,640 --> 00:54:42,440
+Or that's the that's the most, 
+the largest adopted. 
+
+899
+00:54:43,120 --> 00:54:48,920
+The most won 21 and then you 
+have Java 25 with 9% and Java 17
+
+900
+00:54:48,920 --> 00:54:53,040
+at 31%. 
+Now what we have to keep in mind
+
+901
+00:54:53,040 --> 00:54:57,800
+here is for cloud deployments, 
+it's it is a lot easier to 
+
+902
+00:54:57,920 --> 00:55:01,280
+upgrade to a newer JDKS when 
+you're JVM. 
+
+903
+00:55:01,880 --> 00:55:05,760
+When it comes to client side 
+desktop legacy Java application 
+
+904
+00:55:05,760 --> 00:55:07,600
+that is a completely different 
+story. 
+
+905
+00:55:08,080 --> 00:55:11,120
+So when we go into healthcare 
+industry, banking industry, 
+
+906
+00:55:11,120 --> 00:55:15,840
+government industry, logistics 
+industry, and you name it, those
+
+907
+00:55:15,840 --> 00:55:18,880
+industries, those verticals, 
+they do have a bunch of ISV 
+
+908
+00:55:18,880 --> 00:55:23,000
+software that was developed back
+in the early 2000s that used 
+
+909
+00:55:23,000 --> 00:55:25,880
+Java 8. 
+And those are very different 
+
+910
+00:55:25,880 --> 00:55:28,640
+story about upgrading to a newer
+version of Java. 
+
+911
+00:55:29,080 --> 00:55:31,160
+Now, can you do it with AI these
+days? 
+
+912
+00:55:31,160 --> 00:55:34,880
+100% it's a lot easier. 
+So I think it it all depends how
+
+913
+00:55:34,880 --> 00:55:38,480
+much, how much, how much, how 
+much of tokens the IC VS want to
+
+914
+00:55:38,480 --> 00:55:41,240
+pay for to modernize their 
+desktop applications. 
+
+915
+00:55:41,560 --> 00:55:43,000
+Right. 
+And they've been going along 
+
+916
+00:55:43,720 --> 00:55:46,440
+with this version of Java for 
+all this time. 
+
+917
+00:55:46,440 --> 00:55:48,800
+And it's like, well, what's the 
+incentive to update? 
+
+918
+00:55:49,000 --> 00:55:52,320
+Yeah, there, there isn't. 
+There isn't much incentive truly
+
+919
+00:55:52,320 --> 00:55:55,080
+for them because the user 
+doesn't gain much. 
+
+920
+00:55:55,800 --> 00:55:58,720
+The end user is not gaining much
+because it's a client side 
+
+921
+00:55:58,720 --> 00:56:02,800
+application doesn't need latency
+throughput, you know, doesn't 
+
+922
+00:56:02,800 --> 00:56:05,240
+need to save on memory. 
+The laptop was already bought 
+
+923
+00:56:05,240 --> 00:56:08,240
+the piece, the the, the PC is 
+already on the desk of the the 
+
+924
+00:56:08,240 --> 00:56:10,440
+cashier. 
+What what's, what's the motive, 
+
+925
+00:56:10,480 --> 00:56:11,560
+right? 
+It's really hard. 
+
+926
+00:56:12,000 --> 00:56:15,080
+And there's risk, like there's a
+chance that something breaks and
+
+927
+00:56:15,080 --> 00:56:16,840
+so. 
+Yeah, there is risk, right? 
+
+928
+00:56:17,120 --> 00:56:21,040
+The only the only true 
+motivation would be compliance, 
+
+929
+00:56:21,960 --> 00:56:26,000
+but compliance is being covered 
+by Oracle support licensing for 
+
+930
+00:56:26,000 --> 00:56:29,560
+their Java 8A Zoo system Also 
+provides commercial support for 
+
+931
+00:56:29,560 --> 00:56:33,440
+Java Eight I think. 
+I think Red Hat does as well. 
+
+932
+00:56:34,160 --> 00:56:35,920
+Maybe Amazon does as well, I'm 
+not sure. 
+
+933
+00:56:36,280 --> 00:56:39,760
+So I think there is still 
+several commercial options for 
+
+934
+00:56:39,760 --> 00:56:44,400
+support that cover the 
+compliance matter of the of 
+
+935
+00:56:44,400 --> 00:56:46,240
+their industry. 
+When you're a regulated. 
+
+936
+00:56:46,400 --> 00:56:50,120
+Industry, yeah. 
+Until that gets cleared there, 
+
+937
+00:56:50,240 --> 00:56:51,840
+we won't see much of A change 
+there. 
+
+938
+00:56:52,960 --> 00:56:58,080
+We should point the AI at the 
+like Datadog reports and have it
+
+939
+00:56:58,080 --> 00:57:03,360
+give us a velocity like is the 
+general general velocity of Java
+
+940
+00:57:03,360 --> 00:57:06,960
+upgrades increasing, staying the
+same, decreasing. 
+
+941
+00:57:07,160 --> 00:57:11,800
+My my hunch is that that it is 
+increasing that people are are 
+
+942
+00:57:12,360 --> 00:57:14,680
+probably because of, you know, 
+more workloads on cloud, 
+
+943
+00:57:14,680 --> 00:57:18,360
+whatever, but but the the 
+general velocity is that people 
+
+944
+00:57:18,360 --> 00:57:21,760
+are upgrading Java more quickly 
+than they used to. 
+
+945
+00:57:22,560 --> 00:57:25,040
+It is that that is happening. 
+I can tell you that from at 
+
+946
+00:57:25,040 --> 00:57:27,760
+least from Microsoft Data, we do
+see customers moving faster 
+
+947
+00:57:27,760 --> 00:57:31,640
+these days and, and, and that 
+happens because again, like for 
+
+948
+00:57:31,640 --> 00:57:34,320
+most, for most workloads in the 
+cloud, they are back end 
+
+949
+00:57:34,320 --> 00:57:37,000
+systems. 
+So it's a lot easier to make 
+
+950
+00:57:37,280 --> 00:57:40,240
+changes because it's just data 
+processing applications. 
+
+951
+00:57:40,440 --> 00:57:44,320
+There's no UI. 
+The UI is usually node JS or 
+
+952
+00:57:44,320 --> 00:57:49,240
+some HTML static, you know, 
+calling REST AP is. 
+
+953
+00:57:49,240 --> 00:57:53,160
+There are applications using for
+sure JSF, Spring MVC, and a few 
+
+954
+00:57:53,200 --> 00:57:57,440
+other libraries, but those are 
+minimum for for the majority is 
+
+955
+00:57:58,120 --> 00:58:00,720
+when I say minimum, I, I, I 
+won't put a number into it, I'll
+
+956
+00:58:00,720 --> 00:58:06,760
+just say it it. 
+It's not like it's not like it 
+
+957
+00:58:06,760 --> 00:58:09,720
+prevents people from modernizing
+because again, people can 
+
+958
+00:58:09,720 --> 00:58:13,720
+modernize the JVM for back end 
+systems because the UI is being 
+
+959
+00:58:13,720 --> 00:58:15,280
+rendered by a third party 
+library. 
+
+960
+00:58:15,840 --> 00:58:18,840
+As long as that third party 
+library is is is compatible with
+
+961
+00:58:18,840 --> 00:58:23,320
+a newer JHK, it's fine. 
+Yeah, it's all through REST or 
+
+962
+00:58:23,760 --> 00:58:26,720
+whatever. 
+Yeah, when it's when it's client
+
+963
+00:58:26,720 --> 00:58:29,720
+side desktop application that is
+a a big pain in the ass. 
+
+964
+00:58:29,720 --> 00:58:34,920
+Like you have Swing AWT or SWT, 
+a lot of our legacy applications
+
+965
+00:58:34,920 --> 00:58:40,200
+in SWT and then Java Fax is a 
+contender, but the adoption was 
+
+966
+00:58:40,200 --> 00:58:42,480
+never huge. 
+So not much legacy there. 
+
+967
+00:58:42,680 --> 00:58:44,240
+In fact, I would say the 
+majority of Java Fax 
+
+968
+00:58:44,240 --> 00:58:47,240
+applications these days are 
+actually modern Java already 
+
+969
+00:58:47,840 --> 00:58:51,320
+because because Java Fax has 
+always been pushing for, for 
+
+970
+00:58:51,680 --> 00:58:54,840
+modern Java development. 
+Yeah, I would expect 
+
+971
+00:58:54,840 --> 00:58:58,400
+modernization and upgrade to 
+happen faster and faster these 
+
+972
+00:58:58,400 --> 00:59:01,080
+days. 
+Oracle is now pushing security 
+
+973
+00:59:01,080 --> 00:59:03,320
+patches every month or every two
+months now. 
+
+974
+00:59:03,680 --> 00:59:06,200
+They went, they used to be 
+quarterly, but now they're going
+
+975
+00:59:06,200 --> 00:59:10,840
+faster because of AI. 
+And, and I think, I think 
+
+976
+00:59:10,840 --> 00:59:13,640
+companies will just feel more 
+comfortable with the idea of 
+
+977
+00:59:13,640 --> 00:59:15,600
+just just upgrade men. 
+Like, why? 
+
+978
+00:59:15,600 --> 00:59:19,040
+Why are you holding back when we
+can have all these automation to
+
+979
+00:59:19,040 --> 00:59:22,200
+validate if the upgrade has 
+worked and you don't need to 
+
+980
+00:59:22,200 --> 00:59:25,840
+spend days, weeks fixing code 
+when AI can do it in a few 
+
+981
+00:59:25,840 --> 00:59:31,800
+hours. 
+I mean, even even AWS, AWS and 
+
+982
+00:59:31,800 --> 00:59:34,080
+Microsoft have solutions for 
+migration modernization. 
+
+983
+00:59:34,720 --> 00:59:37,640
+Modean is a startup in this 
+business with their open rewrite
+
+984
+00:59:37,640 --> 00:59:41,360
+engine based on open rewrite. 
+That makes it super fast. 
+
+985
+00:59:42,120 --> 00:59:43,920
+I think. 
+I think when it when it comes to
+
+986
+00:59:43,920 --> 00:59:46,440
+security patches, that's again, 
+we're going back to Brewer. 
+
+987
+00:59:46,440 --> 00:59:49,760
+That's where I want, I want to 
+see people being even more 
+
+988
+00:59:49,760 --> 00:59:52,640
+aggressive with rollout of 
+security patches. 
+
+989
+00:59:53,200 --> 00:59:57,960
+And I think being able to 
+streamline that process allows 
+
+990
+00:59:58,000 --> 01:00:00,600
+customers to do that. 
+You know, you just need to be 
+
+991
+01:00:00,600 --> 01:00:03,560
+brave enough. 
+Yeah, yeah. 
+
+992
+01:00:03,560 --> 01:00:07,280
+It's very different between a 
+security patch on a platform 
+
+993
+01:00:07,280 --> 01:00:11,240
+versus like I've had 
+applications on Bootstrap 3 and 
+
+994
+01:00:11,240 --> 01:00:14,720
+I'm like, I should probably 
+upgrade them to Bootstrap 5, but
+
+995
+01:00:14,880 --> 01:00:17,440
+the likelihood that I break 
+something is very high. 
+
+996
+01:00:17,440 --> 01:00:20,360
+And you know, what value am I 
+actually getting by doing this 
+
+997
+01:00:20,360 --> 01:00:22,440
+upgrade? 
+That's not really necessary. 
+
+998
+01:00:22,920 --> 01:00:25,680
+And so yeah, migrating. 
+You see, now this is 
+
+999
+01:00:25,680 --> 01:00:27,800
+interesting. 
+This is an interesting topic, 
+
+1000
+01:00:27,800 --> 01:00:31,680
+maybe for another conversation, 
+but the more we become product 
+
+1001
+01:00:31,680 --> 01:00:36,560
+engineers, the more we actually 
+start to understand why the 
+
+1002
+01:00:36,560 --> 01:00:40,480
+business people wouldn't allow 
+us to upgrade things just for 
+
+1003
+01:00:40,480 --> 01:00:44,680
+the sake of upgrading things. 
+Yeah, even though it's fast and 
+
+1004
+01:00:44,680 --> 01:00:47,000
+it's safe, there's always a 
+little bit of risk. 
+
+1005
+01:00:47,360 --> 01:00:50,120
+Yeah. 
+Awesome. 
+
+1006
+01:00:50,160 --> 01:00:52,440
+Anything else you're working on 
+that you want to highlight? 
+
+1007
+01:00:53,560 --> 01:00:57,800
+I'm working on my holidays now, 
+today's my last day before 
+
+1008
+01:00:57,800 --> 01:01:04,040
+closing shop until until January
+and so this was a nice a nice 
+
+1009
+01:01:04,040 --> 01:01:05,640
+way to close it. 
+Awesome. 
+
+1010
+01:01:06,520 --> 01:01:08,680
+Excellent. 
+Well enjoy your holidays and 
+
+1011
+01:01:09,000 --> 01:01:13,440
+yeah, hopefully see you in 2027 
+somewhere on the road and and 
+
+1012
+01:01:13,440 --> 01:01:16,640
+yeah, that's always good to see 
+you, Bruno. 
+
+1013
+01:01:16,640 --> 01:01:19,360
+So. 
+Thanks man to say miss you and 
+
+1014
+01:01:19,360 --> 01:01:20,360
+Bruce. 
+Nice meeting you bud. 
+
+1015
+01:01:20,440 --> 01:01:21,480
+Nice, it was fun.
