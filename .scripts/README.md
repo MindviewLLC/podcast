@@ -85,6 +85,15 @@ for 30 days and failures are never cached. Three verdicts:
 
 Run by hand:
 
+- `ready.py` — run after `update.py`, before publishing. Spotify's transcript,
+  Apple's episode page and YouTube's thumbnail each arrive some time after the
+  audio. For every episode that aired in the last 7 days, it checks the page
+  has the Transcript panel, the Apple Podcasts pill and, from `#109`, the
+  YouTube pill and thumbnail. It exits 1 when an episode that isn't on
+  `origin/main` yet is missing one: hold it and re-run later. An episode that
+  is already live, or aired 7 or more days ago, is only reported, so it never
+  blocks forever (#117 and #123 have no video; #123 has no transcript).
+
 - `youtube.py` — lists the YouTube channel by episode number and reports
   episodes (from `#109`) whose real-video thumbnail (not the logo still of a
   podcast re-publish) isn't in

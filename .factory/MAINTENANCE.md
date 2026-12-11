@@ -130,6 +130,12 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
 - Regenerate exactly as `AGENTS.md` describes, then run `python3 .scripts/update.py --refresh`. Run it
   on every run, even with no new episodes: it refreshes the feed-derived metadata and re-checks links.
   If it fails, fix the cause (for example a missing dependency) and run it again.
+- Run `python3 .scripts/ready.py`. A new episode goes out only once Spotify's transcript, Apple's
+  episode page and YouTube's real video and thumbnail have all reached it, and each arrives some time
+  after the audio. If it prints `NOT READY`, push the rolling PR but don't merge it. Report each
+  episode and what it's waiting on, and the next run picks up the PR (re-run `update.py --refresh`
+  first). Not ready isn't a failure or a reason for `needs-human`. After 7 days an episode counts as
+  settled with whatever it has, and the tool then passes; report what is still missing.
 - Fix what `check_links.py` reports, following `AGENTS.md`. Don't draw share cards by hand, and never
   re-render existing cards.
 
@@ -163,6 +169,7 @@ All of the site's own changes go in the single rolling maintenance PR, titled `M
      sources in `AGENTS.md`, or fixes from step 5 that keep `DESIGN.md`'s look;
    - every link it adds or changes passed `check_links.py` (or is "unverified" as `AGENTS.md`
      describes);
+   - `ready.py` passed on it (step 4);
    - nothing in it is unconfirmed.
 4. **Request human review instead** (`needs-human` plus a comment) for anything in the "Needs a human"
    list, when CI fails and you can't fix it, or when any merge condition doesn't hold.
