@@ -327,6 +327,15 @@ then `twitter:card` / `:site` / `:creator` (`@happypathprog`) / `:title` /
   band just before `</main>`.
 
 ## Verify before finishing
+- `python3 .scripts/ready.py` must pass before a new episode is published.
+  Spotify's transcript, Apple's episode page and YouTube's thumbnail reach a new
+  episode some time after its audio, so a page built at once can go out without
+  them (it happened on #126, whose transcript reached the feed after the page
+  went live). For each episode that aired in the last 7 days and isn't on
+  `origin/main` yet, it fails unless the page has the Transcript panel, the
+  Apple pill and, from #109, the YouTube pill and thumbnail. When it fails,
+  hold the episode and run again later. Once 7 days have passed it publishes
+  the episode with whatever it has.
 - `python3 .scripts/verify.py` must pass (it is a step of `update.py`).
   It checks that every page parses, that every `<img>` has `width`/`height`
   (and the hero art isn't lazy-loaded), that every `.jpg` is a real JPEG,
