@@ -126,7 +126,9 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   continue with `update.py --refresh --feed-behind-ok`.
 - Check the YouTube channel with `python3 .scripts/youtube.py` (`--apply` saves missing thumbnails
   and deletes those episodes' audio-only share cards so they redraw; then point the pages at the
-  image). Report how many videos it found and how many episodes changed.
+  image). Report how many videos it found and how many episodes changed. An episode it lists as
+  "not classified yet" has an upload YouTube is still processing: say "re-check next run" for it in
+  the report.
 - Regenerate exactly as `AGENTS.md` describes, then run `python3 .scripts/update.py --refresh`. Run it
   on every run, even with no new episodes: it refreshes the feed-derived metadata and re-checks links.
   If it fails, fix the cause (for example a missing dependency) and run it again.
