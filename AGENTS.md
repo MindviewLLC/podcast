@@ -140,7 +140,7 @@ their 222 tags).
 | `java-and-jvm` | java, jvm, jdk, openjdk, graalvm, spring, quarkus, clojure, groovy, gatherers, virtual threads, loom |
 | `kotlin` | kotlin, kotlinconf, ktor, jetbrains |
 | `language-design` | language design, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native |
-| `process-and-careers` | career, careers, hiring, interview, management, manager, agile, culture, company culture, community, communities, compassionate, mentoring, organization, software factories |
+| `process-and-careers` | career, careers, hiring, interview, management, manager, agile, culture, company culture, community, communities, compassionate, mentoring, organization, software factories, product engineer, product engineers, product engineering |
 | `python` | python, pythonic, pypi, django, mojo |
 | `rust` | rust, cargo, borrow checker |
 | `scala` | scala, scala 3, dotty, akka |
