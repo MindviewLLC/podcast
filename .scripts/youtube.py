@@ -11,6 +11,8 @@ videos, and the podcast's audio re-published from the RSS feed with the show
 logo as a still image. `real_videos` tells them apart by comparing each
 thumbnail with images/hpp.jpg (the logo uploads score under 5, real videos over
 60), so a re-publish never supplies a thumbnail or a "Watch on YouTube" link.
+An upload with no thumbnail yet (YouTube is still processing it) can't be
+classified; `main` lists those as "not classified yet" so a run re-checks them.
 Video only started at CUTOFF. Saving a thumbnail deletes that episode's
 audio-only share card so `make_cards.py` redraws it with the photo.
 
@@ -142,17 +144,32 @@ def is_logo(image: bytes) -> bool:
     return ImageStat.Stat(ImageChops.difference(square, logo)).mean[0] < LOGO_DIFF
 
 
+def classify(vids: dict[str, str]) -> tuple[dict[int, tuple[str, bytes]], dict[int, list[str]]]:
+    """(real, pending). `real` is `real_videos`. `pending` maps each episode
+    with no real video to its uploads that have no thumbnail at all: YouTube
+    serves none while it is still processing a new upload, so those can't be
+    told apart from a re-publish yet and should be checked again next run."""
+    real: dict[int, tuple[str, bytes]] = {}
+    pending: dict[int, list[str]] = {}
+    for num, ids in sorted(by_episode(vids).items()):
+        blank = []
+        for vid in ids:
+            b = thumbnail(vid)
+            if b is None:
+                blank.append(vid)
+            elif not is_logo(b):
+                real[num] = (vid, b)
+                break
+        else:
+            if blank:
+                pending[num] = blank
+    return real, pending
+
+
 def real_videos(vids: dict[str, str]) -> dict[int, tuple[str, bytes]]:
     """Episode number -> (video id, thumbnail) of its real video, for every
     episode that has one; podcast re-publishes (logo thumbnails) are skipped."""
-    out: dict[int, tuple[str, bytes]] = {}
-    for num, ids in sorted(by_episode(vids).items()):
-        for vid in ids:
-            b = thumbnail(vid)
-            if b and not is_logo(b):
-                out[num] = (vid, b)
-                break
-    return out
+    return classify(vids)[0]
 
 
 def missing_thumbnails(real: dict[int, tuple[str, bytes]]) -> dict[int, tuple[str, bytes]]:
@@ -191,8 +208,12 @@ def main() -> None:
     no_page = sorted(n for n in eps if n not in slugs)
     if no_page:
         print("on YouTube but no episode page yet: " + ", ".join(f"#{n}" for n in no_page))
-    real = real_videos(vids)
+    real, pending = classify(vids)
     print(f"episodes with a real video (not a podcast re-publish): {len(real)}")
+    if pending:
+        print("not classified yet (no thumbnail from YouTube, probably still processing): "
+              + ", ".join(f"#{n} {' '.join(ids)}" for n, ids in pending.items())
+              + " (re-check next run)")
     missing = missing_thumbnails(real)
     if not missing:
         print("thumbnails: none missing")

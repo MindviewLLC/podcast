@@ -91,7 +91,9 @@ Run by hand:
   `images/episodes/` yet; `--apply` saves them and deletes the audio-only share
   card so it redraws, and writes the 640×360 `<slug>-sm.jpg` copy of any
   thumbnail that lacks one. The pages then need to point at the new images
-  (the hero at `<slug>.jpg`, the cards at `<slug>-sm.jpg`).
+  (the hero at `<slug>.jpg`, the cards at `<slug>-sm.jpg`). An episode whose
+  uploads have no thumbnail yet (YouTube still processing a new upload) is
+  listed as "not classified yet": re-check it next run.
 
 - `make_og_default.py --force` — redraws `images/og-default.jpg`, the branded
   fallback card for the home, list and topic pages. Only needed if the brand
