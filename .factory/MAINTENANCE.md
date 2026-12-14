@@ -69,17 +69,20 @@ deploy.
 
 ## 1. Load guidance
 
-- This is a static site with no build, so there are no SkillsJars to extract. Read the `zen-of-websites`
-  and `zen-of-projects` Skills from their repository (a fetch of https://start.jamesward.com gets
-  HTTP 403 in cloud sessions):
+- This is a static site with no build, so there are no SkillsJars to extract. Read the `zen-of-websites`,
+  `zen-of-maintenance` and `zen-of-projects` Skills from their repository (a fetch of
+  https://start.jamesward.com gets HTTP 403 in cloud sessions):
   `git clone -q --depth 1 https://github.com/jamesward/skills /tmp/jamesward-skills || git -C /tmp/jamesward-skills pull -q`,
-  then read `/tmp/jamesward-skills/skills/zen-of-websites/SKILL.md` and
+  then read `/tmp/jamesward-skills/skills/zen-of-websites/SKILL.md`,
+  `/tmp/jamesward-skills/skills/zen-of-maintenance/SKILL.md` and
   `/tmp/jamesward-skills/skills/zen-of-projects/SKILL.md` (or their `.factory/skills/<skill>/SKILL.md`
-  copies while an unreleased version is being tested). Follow zen-of-projects' "Maintenance Routine"
-  steps that apply to a site, including step 8 ("Improve the factory").
+  copies while an unreleased version is being tested). Follow zen-of-maintenance's "Maintenance
+  Routine" steps that apply to a site, including step 8 ("Improve the factory") and step 9 ("Work on
+  open issues").
 - `zen-of-websites` holds everything specific to sites; this file refers to it rather than repeating
-  it. From `zen-of-projects`, follow the general rules: one source of truth, the rolling PR, the merge /
-  human-review / escalation policy. Its sbt, Maven and Gradle sections don't apply.
+  it. From `zen-of-maintenance`, follow the rolling PR and the merge / human-review / escalation
+  policy; from `zen-of-projects`, the general rules such as one source of truth. Their sbt, Maven and
+  Gradle sections don't apply.
 - Read `AGENTS.md` (how to regenerate the site, data sources, images, social sharing, verification),
   `SPEC.md`, `DESIGN.md`, `VOICE.md` and `.scripts/README.md`. `AGENTS.md` is the authority on how the pages are
   produced; this file only says what a maintenance run does.
@@ -193,4 +196,4 @@ End the run with a report, and use it as the rolling PR's description when there
 - isitagentready and Lighthouse results;
 - anything merged, with its CI result;
 - anything that needs a maintainer.
-- **Issues:** each issue worked on (zen-of-projects step 9) with its PR or comment, or "none eligible" and why.
+- **Issues:** each issue worked on (zen-of-maintenance step 9) with its PR or comment, or "none eligible" and why.
