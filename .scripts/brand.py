@@ -8,6 +8,7 @@ from __future__ import annotations
 import colorsys
 import os
 import re
+import subprocess
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
@@ -49,10 +50,25 @@ _MONO_BOLD = [
 ]
 
 
+def _fontconfig_files() -> dict[str, str]:
+    """Font files fontconfig knows, by file name: finds the same fonts where
+    they don't live under /usr/share/fonts (NixOS keeps them in /nix/store)."""
+    try:
+        out = subprocess.run(["fc-list", "-f", "%{file}\n"], capture_output=True,
+                             text=True, timeout=30).stdout
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    return {os.path.basename(f): f for f in sorted(out.splitlines()) if f}
+
+
 def _resolve(candidates: list[str]) -> str:
     for path in candidates:
         if os.path.exists(path):
             return path
+    known = _fontconfig_files()
+    for path in candidates:
+        if os.path.basename(path) in known:
+            return known[os.path.basename(path)]
     raise SystemExit(
         "No usable font found. Tried:\n  " + "\n  ".join(candidates) +
         "\nInstall the fonts (Debian/Ubuntu: apt-get install "

@@ -1,0 +1,5590 @@
+1
+00:00:01,080 --> 00:00:02,000
+Welcome. 
+To. 
+
+2
+00:00:02,240 --> 00:00:04,560
+Happy path programming. 
+I'm Bruce Eckel. 
+
+3
+00:00:04,720 --> 00:00:09,160
+I'm James Ward. 
+Oh, it's such a beautiful day in
+
+4
+00:00:09,160 --> 00:00:12,080
+Crested Butte, Colorado. 
+We have the Winter Tech Forum 
+
+5
+00:00:12,080 --> 00:00:15,240
+coming up. 
+March 1st it's go to 
+
+6
+00:00:15,240 --> 00:00:18,920
+winterforum.com. 
+When you get Josh up here for 
+
+7
+00:00:18,920 --> 00:00:21,320
+that one, you know. 
+For sure I could. 
+
+8
+00:00:21,320 --> 00:00:24,560
+I could be persuaded. 
+Just my Yeah, let's just do. 
+
+9
+00:00:24,640 --> 00:00:26,920
+I'll just get it on it. 
+March. 
+
+10
+00:00:26,960 --> 00:00:28,320
+That's even. 
+That's not a bad time of the 
+
+11
+00:00:28,320 --> 00:00:30,720
+year, no? 
+So much fun then we should have 
+
+12
+00:00:30,720 --> 00:00:32,800
+a lot of snow by then. 
+Yeah, hopefully. 
+
+13
+00:00:33,520 --> 00:00:34,880
+Yeah. 
+All right. 
+
+14
+00:00:34,880 --> 00:00:37,280
+Well, today we have Josh Long 
+back with us. 
+
+15
+00:00:37,280 --> 00:00:39,880
+It's been maybe a couple of 
+years since we had you on but 
+
+16
+00:00:40,240 --> 00:00:41,800
+but good to good. 
+To have you back, Josh. 
+
+17
+00:00:42,800 --> 00:00:45,600
+Yeah, well, it's a good thing 
+nothing's changed since then. 
+
+18
+00:00:47,160 --> 00:00:49,240
+Yeah, the world is exactly the 
+same. 
+
+19
+00:00:49,400 --> 00:00:52,360
+Things don't change that past. 
+Where have you been most 
+
+20
+00:00:52,360 --> 00:00:56,120
+recently? 
+Utah and then Australia right 
+
+21
+00:00:56,120 --> 00:00:57,480
+before that. 
+Yeah. 
+
+22
+00:00:57,480 --> 00:00:59,400
+I wish I could have gone Salt 
+Lake City with you. 
+
+23
+00:01:00,040 --> 00:01:00,600
+How? 
+How? 
+
+24
+00:01:00,640 --> 00:01:02,200
+Me too, bro. 
+That would have been so much 
+
+25
+00:01:02,200 --> 00:01:04,800
+fun. 
+Yeah, how was everything? 
+
+26
+00:01:04,800 --> 00:01:07,440
+There it's summer there summer 
+that. 
+
+27
+00:01:07,520 --> 00:01:11,760
+Sounds nice and you did what was
+the conference there the. 
+
+28
+00:01:11,800 --> 00:01:16,000
+Series yow it's. 
+Called yow in Melbourne and and 
+
+29
+00:01:16,000 --> 00:01:18,040
+they didn't do Sydney this year 
+this winter. 
+
+30
+00:01:18,080 --> 00:01:19,920
+But no Sydney. 
+Brisbane or something? 
+
+31
+00:01:20,080 --> 00:01:22,080
+Yeah, it was Melbourne, 
+Brisbane. 
+
+32
+00:01:22,080 --> 00:01:24,240
+And I did. 
+And then I went to Sydney to go 
+
+33
+00:01:24,240 --> 00:01:30,400
+visit some organizations there 
+that and then, yeah, I, I, I, I 
+
+34
+00:01:30,440 --> 00:01:31,640
+fell sick. 
+Friend Rod. 
+
+35
+00:01:32,080 --> 00:01:34,600
+Rod Johnson there. 
+No, because I fell sick. 
+
+36
+00:01:34,600 --> 00:01:36,480
+I We were meant to like. 
+Oh man. 
+
+37
+00:01:36,840 --> 00:01:39,840
+I was going to see Gregor, our 
+friend Gregor open and then Rod 
+
+38
+00:01:39,880 --> 00:01:42,200
+at the same time. 
+And guess what? 
+
+39
+00:01:42,200 --> 00:01:46,400
+I didn't see either of them, any
+of them, because I was, I got 
+
+40
+00:01:46,400 --> 00:01:49,400
+some sort of cold flu thing 
+going on and I was down for the 
+
+41
+00:01:49,400 --> 00:01:52,680
+count for a couple of days. 
+And you know, I'm pretty 
+
+42
+00:01:52,680 --> 00:01:54,600
+resilient. 
+A couple days and some medicine 
+
+43
+00:01:54,600 --> 00:01:58,120
+there, but I sounded, I sounded 
+like I sound like a Bruce there.
+
+44
+00:01:58,120 --> 00:02:00,600
+I'm I've got a little I've got 
+the remnants of the congestion, 
+
+45
+00:02:00,600 --> 00:02:02,920
+you know, I'm just Yep, yeah, 
+I'm talking a little bit, yeah. 
+
+46
+00:02:03,760 --> 00:02:07,080
+Hanging. 
+On OK, so I wanted some. 
+
+47
+00:02:07,080 --> 00:02:11,000
+Things should be open source in 
+just congestion. 
+
+48
+00:02:12,640 --> 00:02:18,320
+I wanted to chat about AI, of 
+course, and imagine it's it's 
+
+49
+00:02:18,320 --> 00:02:22,800
+been just obviously a wild year.
+And so let's, let's start with 
+
+50
+00:02:22,800 --> 00:02:26,200
+like, like obviously you're in 
+the Spring AI world and you and 
+
+51
+00:02:26,200 --> 00:02:29,320
+I have done a bunch of Spring AI
+presentations. 
+
+52
+00:02:29,320 --> 00:02:31,640
+What is Spring AI? 
+Oh, let's start there. 
+
+53
+00:02:35,600 --> 00:02:39,200
+Well, you know, it's the IT, it 
+brings the no, that's why I'm at
+
+54
+00:02:39,200 --> 00:02:42,040
+4:00. 
+Well, it sorry, yeah, fair it 
+
+55
+00:02:42,040 --> 00:02:43,080
+brings. 
+The four watched our 
+
+56
+00:02:43,080 --> 00:02:45,640
+presentations, not. 
+It's you're not missing 
+
+57
+00:02:45,640 --> 00:02:48,800
+anything, trust me. 
+It's it, it brings the four 
+
+58
+00:02:48,800 --> 00:02:51,760
+pillars of Spring, which is to 
+say portable service 
+
+59
+00:02:51,760 --> 00:02:54,760
+abstractions that that make 
+boilerplate go away through 
+
+60
+00:02:54,760 --> 00:02:58,000
+things like the template 
+pattern, aspect oriented 
+
+61
+00:02:58,000 --> 00:03:01,280
+programming, auto configuration 
+and dependency injection. 
+
+62
+00:03:01,280 --> 00:03:03,760
+Those 4 pillars that have been 
+the foundational layer of 
+
+63
+00:03:04,000 --> 00:03:06,280
+Spring. 
+It brings that to the domain of 
+
+64
+00:03:06,480 --> 00:03:09,920
+building AI, right? 
+AI systems in, in services. 
+
+65
+00:03:09,920 --> 00:03:13,360
+And So what does that mean? 
+It means basically the stuff you
+
+66
+00:03:13,360 --> 00:03:17,000
+would need to build your own 
+harness tool, calling MCP A to a
+
+67
+00:03:17,120 --> 00:03:20,760
+security integration with all 
+the models, right? 
+
+68
+00:03:20,760 --> 00:03:24,000
+And all the rag technologies and
+things like that. 
+
+69
+00:03:24,000 --> 00:03:27,640
+So that that stuff Spring AI, 
+it's been out there since 2023. 
+
+70
+00:03:28,200 --> 00:03:34,480
+It's now 2 version 2.1. 
+And at the same time, as we've 
+
+71
+00:03:34,480 --> 00:03:37,920
+been talking to people about 
+Spring ads foundational layer, 
+
+72
+00:03:39,120 --> 00:03:42,440
+other people have said, OK, 
+well, this is that is everything
+
+73
+00:03:42,440 --> 00:03:48,640
+I need to connect my application
+to an AI to to to to integrate 
+
+74
+00:03:48,640 --> 00:03:53,120
+with AI technologies. 
+But how do I model these sort of
+
+75
+00:03:53,120 --> 00:03:57,840
+multi step workflows? 
+You know, I like a our friend 
+
+76
+00:03:57,840 --> 00:04:02,160
+Rod our but whom we just spoke. 
+He he he says something I always
+
+77
+00:04:02,160 --> 00:04:06,160
+thought was quite compelling. 
+He he talks yeah, Raja, yeah, 
+
+78
+00:04:06,400 --> 00:04:07,200
+name drop. 
+Hello. 
+
+79
+00:04:07,200 --> 00:04:14,080
+Jeez, anyway, he, he talks about
+how if you do a single shot with
+
+80
+00:04:14,080 --> 00:04:16,720
+a model and you ask it a 
+question, how often do you get 
+
+81
+00:04:16,720 --> 00:04:18,480
+the exact right response the 
+very first time? 
+
+82
+00:04:18,760 --> 00:04:23,080
+And he said he, he submits that 
+it's probably not 9 out of 10 
+
+83
+00:04:23,080 --> 00:04:25,280
+times, right? 
+It's not 90%, but let's say 
+
+84
+00:04:25,280 --> 00:04:28,040
+charitably that it is. 
+That's still just 90%. 
+
+85
+00:04:28,040 --> 00:04:32,040
+And that if if you had an up 
+time or an SLA with anything 
+
+86
+00:04:32,040 --> 00:04:35,120
+else in your system that was 
+just 90%, you would ask for a 
+
+87
+00:04:35,120 --> 00:04:38,120
+refund, right? 
+If I imagine if Oracle only 
+
+88
+00:04:38,120 --> 00:04:41,520
+promised to be available 90% of 
+the time or, or your e-mail or 
+
+89
+00:04:41,520 --> 00:04:44,080
+whatever, that's one nine of 
+availability. 
+
+90
+00:04:44,080 --> 00:04:45,440
+It's unacceptable in the 
+enterprise. 
+
+91
+00:04:45,560 --> 00:04:48,080
+And yet we somehow have 
+convinced ourselves that that's 
+
+92
+00:04:48,160 --> 00:04:51,080
+tolerable in the AI space and it
+just isn't. 
+
+93
+00:04:51,320 --> 00:04:55,520
+And so how do you push these AI 
+models to better results? 
+
+94
+00:04:55,520 --> 00:04:57,920
+It's not by making them smarter.
+You know, it's the same old 
+
+95
+00:04:57,920 --> 00:05:01,680
+argument as before, right? 
+The do I scale my database up or
+
+96
+00:05:01,680 --> 00:05:04,280
+do I scale out and have multiple
+databases that are redundant and
+
+97
+00:05:04,480 --> 00:05:06,000
+have quorum and consensus and 
+all that? 
+
+98
+00:05:06,480 --> 00:05:08,000
+You don't, you don't make your 
+models. 
+
+99
+00:05:08,320 --> 00:05:10,560
+You know there's going to be 
+gains of course in these 
+
+100
+00:05:10,560 --> 00:05:12,880
+frontier models, the bigger they
+are, there's slight slightly 
+
+101
+00:05:12,880 --> 00:05:16,240
+better results you get. 
+But at some point with a 
+
+102
+00:05:16,240 --> 00:05:20,120
+sufficiently complicated task, 
+it just, it's just going to fall
+
+103
+00:05:20,120 --> 00:05:22,360
+apart. 
+It won't know where in which to 
+
+104
+00:05:22,360 --> 00:05:23,960
+go. 
+It doesn't know which tools to 
+
+105
+00:05:23,960 --> 00:05:25,480
+use. 
+It gets context brought. 
+
+106
+00:05:25,920 --> 00:05:29,120
+And so the way you, you, you 
+urge these models on to the 
+
+107
+00:05:29,120 --> 00:05:32,520
+right result is to give them 
+guide rail, guard rails. 
+
+108
+00:05:32,680 --> 00:05:33,960
+You know, you, you put them on 
+rails. 
+
+109
+00:05:33,960 --> 00:05:36,240
+Literally you tell them, I need 
+you to go from this step to this
+
+110
+00:05:36,240 --> 00:05:38,160
+step to this step. 
+And if it doesn't work, if you 
+
+111
+00:05:38,160 --> 00:05:40,360
+didn't get that response, loop 
+back and go do this. 
+
+112
+00:05:40,360 --> 00:05:42,880
+And then you can also do 
+concurrency and you know, you've
+
+113
+00:05:42,880 --> 00:05:47,840
+got workflow, basically just 
+basic programming logic 101 kind
+
+114
+00:05:47,840 --> 00:05:51,480
+of stuff that needs to happen at
+a higher level for these these 
+
+115
+00:05:51,520 --> 00:05:55,280
+agents, you know, and that's the
+that's been missing in Spring AI
+
+116
+00:05:55,280 --> 00:05:59,200
+proper, which is fine. 
+Others have taken up the mantle,
+
+117
+00:05:59,200 --> 00:06:02,560
+right? 
+And Rod's in Babel project build
+
+118
+00:06:02,560 --> 00:06:05,720
+on top of Spring AI. 
+It addresses that space COOG, 
+
+119
+00:06:05,720 --> 00:06:09,240
+the amazing COG project, both of
+these amazing projects, Rod's in
+
+120
+00:06:09,240 --> 00:06:11,280
+Babel and also COG from 
+Jetprint. 
+
+121
+00:06:11,280 --> 00:06:13,120
+It takes up that that space, 
+right? 
+
+122
+00:06:14,480 --> 00:06:17,600
+So it wasn't like there were no 
+options, just none directly from
+
+123
+00:06:17,600 --> 00:06:19,720
+Spring AI, even though those 
+other projects integrated with 
+
+124
+00:06:19,720 --> 00:06:22,680
+and sat on top of Spring AI. 
+Yes, Sir, you're in front of the
+
+125
+00:06:22,680 --> 00:06:24,360
+brain. 
+Why? 
+
+126
+00:06:24,400 --> 00:06:29,400
+OK, one of the things that I 
+found is some very often it 
+
+127
+00:06:30,120 --> 00:06:35,640
+works better to have the AI 
+build the thing itself rather 
+
+128
+00:06:35,640 --> 00:06:39,440
+than use a framework. 
+Why should I use Spring AI? 
+
+129
+00:06:41,120 --> 00:06:47,440
+Because it in in a in a single 
+application, what is the? 
+
+130
+00:06:47,480 --> 00:06:50,320
+What is the model going to use 
+to talk to other? 
+
+131
+00:06:50,360 --> 00:06:52,400
+Like if you're asking the model 
+to write the code right, is that
+
+132
+00:06:52,400 --> 00:06:54,480
+what you're talking about? 
+Code generation, right? 
+
+133
+00:06:55,280 --> 00:06:56,960
+It's like like the whole 
+argument of like. 
+
+134
+00:06:56,960 --> 00:06:58,600
+Why do I need a framework when 
+the? 
+
+135
+00:06:58,800 --> 00:07:02,160
+AI right, and I think the 
+argument is more the the 
+
+136
+00:07:02,160 --> 00:07:05,160
+argument is stronger now more 
+than ever, because as we vibe 
+
+137
+00:07:05,160 --> 00:07:08,640
+code more and more things, there
+are still, you know, we talked 
+
+138
+00:07:08,640 --> 00:07:10,840
+about dark factories. 
+I don't like the idea of a dark 
+
+139
+00:07:10,840 --> 00:07:12,400
+factory. 
+I'm not I'm not for it, right? 
+
+140
+00:07:12,600 --> 00:07:16,240
+The idea that we have a factory 
+of where there's no lights 
+
+141
+00:07:16,240 --> 00:07:18,640
+because the robots are going to 
+write everything and nobody's 
+
+142
+00:07:18,640 --> 00:07:20,600
+checking it. 
+That's that world is terrifying 
+
+143
+00:07:20,600 --> 00:07:22,360
+to me. 
+I don't trust these models just 
+
+144
+00:07:22,440 --> 00:07:24,480
+that much yet, right. 
+So I'm all about the light 
+
+145
+00:07:24,480 --> 00:07:26,840
+factory. 
+And to the extent that that's 
+
+146
+00:07:26,840 --> 00:07:29,000
+true, and to the extent that 
+these models are going to write 
+
+147
+00:07:29,000 --> 00:07:32,000
+more and more code for me, I 
+need shorthands, I need 
+
+148
+00:07:32,000 --> 00:07:35,760
+shortcuts, I need shorthands for
+things that I can sort of take 
+
+149
+00:07:35,760 --> 00:07:38,360
+for granted. 
+So security, that's not what 
+
+150
+00:07:38,360 --> 00:07:40,520
+you, you do not want to vibe 
+code security, right? 
+
+151
+00:07:40,520 --> 00:07:42,520
+That's just let the framework do
+it. 
+
+152
+00:07:42,760 --> 00:07:44,240
+Get it right once, make sure it 
+works. 
+
+153
+00:07:44,240 --> 00:07:46,720
+Until your agent make it secure 
+that doesn't. 
+
+154
+00:07:46,720 --> 00:07:48,280
+Work, yeah, make no mistakes, 
+right? 
+
+155
+00:07:48,320 --> 00:07:49,520
+Like that just doesn't work 
+right? 
+
+156
+00:07:49,520 --> 00:07:51,720
+It's not going to be OK and 
+you're going to have to answer 
+
+157
+00:07:51,720 --> 00:07:54,840
+questions with regulators. 
+Similarly for other things that 
+
+158
+00:07:54,840 --> 00:07:56,600
+matter. 
+There's just always a value in 
+
+159
+00:07:56,840 --> 00:08:00,240
+in, you know, I want the code to
+be the, the code that is 
+
+160
+00:08:00,360 --> 00:08:02,920
+business differentiating. 
+I want that to stand out. 
+
+161
+00:08:02,920 --> 00:08:04,800
+And the stuff that's 
+infrastructure, I want to have a
+
+162
+00:08:04,800 --> 00:08:06,280
+shortcut for that. 
+I want to have a shorthand for 
+
+163
+00:08:06,280 --> 00:08:07,960
+that. 
+And as often as that, that's a 
+
+164
+00:08:07,960 --> 00:08:10,960
+framework and also the language.
+The language hides some of that 
+
+165
+00:08:10,960 --> 00:08:13,400
+nonsense and then the framework 
+hides even more, right? 
+
+166
+00:08:13,600 --> 00:08:15,240
+So now you can focus on the 
+stuff that matters. 
+
+167
+00:08:15,240 --> 00:08:17,560
+And to the extent that you've 
+got to review code, you've got 
+
+168
+00:08:17,560 --> 00:08:20,840
+to review even more of it now. 
+So that shortcut is very, very 
+
+169
+00:08:20,840 --> 00:08:25,760
+valuable, right? 
+And as these frameworks around 
+
+170
+00:08:25,760 --> 00:08:29,720
+this stuff have matured, 
+they've, they've dealt with all 
+
+171
+00:08:29,720 --> 00:08:34,559
+the weird corner cases that come
+up, like models are non 
+
+172
+00:08:34,559 --> 00:08:38,240
+deterministic, obviously, but 
+they also do just absolutely 
+
+173
+00:08:38,240 --> 00:08:41,720
+dumb things sometimes. 
+Like sometimes you ask for for 
+
+174
+00:08:41,799 --> 00:08:45,120
+structured data back and the 
+data that you get back is not 
+
+175
+00:08:45,120 --> 00:08:48,960
+valid, Jason. 
+And so like, like it's like, 
+
+176
+00:08:48,960 --> 00:08:51,360
+sure, you could, you could wait 
+until you hit that in your 
+
+177
+00:08:51,360 --> 00:08:55,720
+production system, or you could 
+rely on a framework that is 
+
+178
+00:08:55,920 --> 00:08:59,880
+uncovered all the dead bodies 
+for you and, and you know, come 
+
+179
+00:08:59,880 --> 00:09:03,160
+up with all the ways to, to work
+around the, the crazy things 
+
+180
+00:09:03,160 --> 00:09:05,480
+that the models do sometimes. 
+Yeah, but that's this. 
+
+181
+00:09:05,600 --> 00:09:07,720
+And and gives you. 
+What about next month? 
+
+182
+00:09:09,400 --> 00:09:12,080
+Yeah, I think. 
+There's just always new like, 
+
+183
+00:09:12,320 --> 00:09:15,600
+like quirks in these systems 
+that I'm, I'm grateful that that
+
+184
+00:09:15,600 --> 00:09:18,840
+people have to, the people are 
+out there building libraries 
+
+185
+00:09:18,840 --> 00:09:22,680
+that that are finding the quirks
+for me so I don't have to and 
+
+186
+00:09:22,680 --> 00:09:24,480
+especially so I don't have to 
+find those in. 
+
+187
+00:09:24,840 --> 00:09:28,760
+But I feel like there's some 
+libraries, I mean, like all the 
+
+188
+00:09:28,960 --> 00:09:32,520
+all the work that we've done 
+looking at effect systems that 
+
+189
+00:09:32,520 --> 00:09:38,080
+seems to me like guardrails that
+are really, I mean, I guess 
+
+190
+00:09:38,080 --> 00:09:41,200
+they're solid because they have 
+what mathematical backgrounds 
+
+191
+00:09:41,200 --> 00:09:44,960
+and things like that. 
+But then it seems like there's 
+
+192
+00:09:44,960 --> 00:09:50,680
+other libraries that don't 
+necessarily give you that. 
+
+193
+00:09:51,360 --> 00:09:54,720
+And I don't know the I'm just so
+I'd say. 
+
+194
+00:09:54,720 --> 00:10:00,600
+Spring is is that for enterprise
+apps like like it is. 
+
+195
+00:10:00,840 --> 00:10:04,280
+It's not exactly effect 
+oriented, but it does put some 
+
+196
+00:10:04,280 --> 00:10:08,840
+constraints on model generated 
+code around, giving it 
+
+197
+00:10:08,840 --> 00:10:11,760
+architectural patterns to 
+follow, very similar to what 
+
+198
+00:10:11,760 --> 00:10:17,160
+what we do with effect systems. 
+It gives you know abstractions 
+
+199
+00:10:17,160 --> 00:10:20,360
+for things that you don't want 
+to have to write or maintain, 
+
+200
+00:10:20,360 --> 00:10:23,040
+like security. 
+From scratch overtime, yeah. 
+
+201
+00:10:23,120 --> 00:10:26,480
+Yeah, OK. 
+And so, so obviously enterprises
+
+202
+00:10:26,480 --> 00:10:31,200
+use Spring like like very 
+heavily because it, it allows 
+
+203
+00:10:31,400 --> 00:10:35,080
+them to have the standard 
+architecture so that the, you 
+
+204
+00:10:35,080 --> 00:10:37,600
+know, in some of these places, 
+thousands of developers that are
+
+205
+00:10:37,600 --> 00:10:41,400
+working on a code base have 1 
+consistent way to build the 
+
+206
+00:10:41,400 --> 00:10:43,360
+architecture of, of their. 
+System. 
+
+207
+00:10:44,320 --> 00:10:48,720
+Yeah. 
+And so, so for those customers, 
+
+208
+00:10:48,720 --> 00:10:52,000
+like sure, they could go build 
+their own AI harness. 
+
+209
+00:10:52,000 --> 00:10:57,520
+I've I've built a number of AI 
+harnesses and it's not it's not 
+
+210
+00:10:57,520 --> 00:11:00,480
+valuable work, right? 
+Like it's, it's, it's 
+
+211
+00:11:00,600 --> 00:11:03,320
+undifferentiated. 
+If you can use a harness that's 
+
+212
+00:11:03,320 --> 00:11:06,280
+off the shelf that has the 
+features that we'll get into of 
+
+213
+00:11:06,400 --> 00:11:09,560
+of spring like like you should 
+like, like it's. 
+
+214
+00:11:10,520 --> 00:11:13,880
+And I get the, you know, the the
+goal of enterprise programming 
+
+215
+00:11:13,880 --> 00:11:17,720
+is to say, all right, let's take
+all the common stuff that every 
+
+216
+00:11:18,320 --> 00:11:22,280
+business app might use and 
+standardize it. 
+
+217
+00:11:22,800 --> 00:11:24,360
+Yeah, I mean, that still makes 
+sense. 
+
+218
+00:11:24,360 --> 00:11:29,960
+But I, I also wonder, you know, 
+as AI get smarter and smarter, 
+
+219
+00:11:29,960 --> 00:11:32,120
+what's it gonna? 
+And maybe it'll come up with a 
+
+220
+00:11:32,120 --> 00:11:33,800
+better framework for that kind 
+of stuff. 
+
+221
+00:11:33,880 --> 00:11:34,960
+I don't know. 
+Yeah. 
+
+222
+00:11:35,000 --> 00:11:36,360
+Probably will. 
+Yeah. 
+
+223
+00:11:36,640 --> 00:11:38,320
+Yeah. 
+And there's I mean there's 
+
+224
+00:11:38,320 --> 00:11:41,280
+innovation in the space. 
+I do want to talk about like the
+
+225
+00:11:41,440 --> 00:11:46,120
+the progression and Spring AI 
+from you know, chat client to 
+
+226
+00:11:46,160 --> 00:11:49,320
+agents and that sort of thing. 
+But but I think this background 
+
+227
+00:11:49,320 --> 00:11:52,440
+is is helpful. 
+So another thing to consider on 
+
+228
+00:11:52,440 --> 00:11:56,960
+this topic thread is that often 
+where Spring is used, we are 
+
+229
+00:11:56,960 --> 00:12:00,120
+talking about very large teams. 
+And what you don't want in a 
+
+230
+00:12:00,120 --> 00:12:04,640
+large team is for every 
+developer or sub team to be like
+
+231
+00:12:04,640 --> 00:12:07,920
+inventing their own framework. 
+And so having one standard 
+
+232
+00:12:07,920 --> 00:12:11,160
+framework that everyone uses and
+one standard way of doing things
+
+233
+00:12:11,440 --> 00:12:13,960
+definitely has value when you 
+get into large team sizes. 
+
+234
+00:12:14,120 --> 00:12:18,320
+Well, and it also creates a, 
+what is it? 
+
+235
+00:12:18,320 --> 00:12:21,480
+A vocabulary that everybody 
+understands, which I think it's 
+
+236
+00:12:21,520 --> 00:12:24,680
+maybe. 
+More vocabulary and then even 
+
+237
+00:12:24,680 --> 00:12:28,880
+like operational consistency. 
+So, so in Spring there's a whole
+
+238
+00:12:28,880 --> 00:12:32,320
+observability platform. 
+And so anytime somebody builds 
+
+239
+00:12:32,320 --> 00:12:35,240
+something in Spring, they're 
+like doing, they're getting the 
+
+240
+00:12:35,240 --> 00:12:38,480
+observability in a standard way 
+across to all the different 
+
+241
+00:12:38,480 --> 00:12:41,800
+parts of the stack. 
+And so you want like traces to 
+
+242
+00:12:41,800 --> 00:12:45,520
+go through to be linked from the
+web request to the database 
+
+243
+00:12:45,560 --> 00:12:49,120
+database request to the AI to 
+the tool calls like like you 
+
+244
+00:12:49,120 --> 00:12:51,800
+want to have like that kind of 
+telemetry just out-of-the-box. 
+
+245
+00:12:51,800 --> 00:12:53,520
+And I. 
+Have to I have another really 
+
+246
+00:12:53,520 --> 00:13:02,240
+basic question which is Spring 
+was created because J2 EE didn't
+
+247
+00:13:02,240 --> 00:13:05,640
+work right? 
+Is that more or less Spring is a
+
+248
+00:13:05,640 --> 00:13:10,640
+replacement for J2EE? 
+It it it's, it's not all of J2 
+
+249
+00:13:10,640 --> 00:13:12,120
+EE. 
+Well, it's called Jucardi 
+
+250
+00:13:12,120 --> 00:13:15,760
+nowadays, but yeah, it's it. 
+We, we replaced the parts that 
+
+251
+00:13:16,000 --> 00:13:18,840
+kind of, but like some parts are
+really quite good. 
+
+252
+00:13:18,840 --> 00:13:23,720
+JDBC is a low level API, but 
+it's fit for purpose. 
+
+253
+00:13:23,720 --> 00:13:27,920
+So people use it. 
+And you know, I'm, I'm JMS was a
+
+254
+00:13:27,920 --> 00:13:30,880
+thing you could have done if you
+had a better choice, which we do
+
+255
+00:13:30,880 --> 00:13:32,040
+today. 
+But I, I don't know. 
+
+256
+00:13:32,840 --> 00:13:35,040
+I, I guess I'm, I'm saying we 
+didn't want to replace the whole
+
+257
+00:13:35,040 --> 00:13:38,160
+thing, just the parts that were 
+notably bad. 
+
+258
+00:13:38,160 --> 00:13:42,280
+And at the time that was EJB one
+dot O and 1.1 and you know 2 dot
+
+259
+00:13:42,280 --> 00:13:45,200
+O and two. 
+But it's. 
+
+260
+00:13:45,280 --> 00:13:47,080
+Far beyond. 
+It's exceeded that scope. 
+
+261
+00:13:47,760 --> 00:13:49,720
+It's far beyond that scope now. 
+Right we are. 
+
+262
+00:13:49,960 --> 00:13:51,520
+There's no. 
+But that was the Jaccardi. 
+
+263
+00:13:53,440 --> 00:13:58,280
+Yeah, 2024 years ago, right? 
+It's but in in today's world, 
+
+264
+00:13:58,320 --> 00:14:01,520
+like there's no AI framework in 
+the Jakarta space, there's no, 
+
+265
+00:14:01,880 --> 00:14:04,280
+there's no microservices stacked
+really there's none of that, is 
+
+266
+00:14:04,280 --> 00:14:06,480
+there? 
+They're decades behind and all 
+
+267
+00:14:06,480 --> 00:14:07,640
+the other ways that matter, 
+right? 
+
+268
+00:14:10,040 --> 00:14:11,600
+Microservices. 
+For purpose. 
+
+269
+00:14:12,040 --> 00:14:17,160
+Yeah, tell me about the the the 
+cool microservicey thing in 
+
+270
+00:14:17,160 --> 00:14:20,160
+Spring that allows you to like 
+develop this. 
+
+271
+00:14:21,040 --> 00:14:24,320
+No, no, the the one that allows 
+you to like develop locally is 
+
+272
+00:14:24,320 --> 00:14:28,760
+if microservices don't exist, 
+but then deploy 2 microservices.
+
+273
+00:14:29,000 --> 00:14:30,880
+Yes, Modulif. 
+Yeah, right. 
+
+274
+00:14:31,120 --> 00:14:32,480
+That's a super cool thing in 
+Spring. 
+
+275
+00:14:33,200 --> 00:14:34,760
+It's not even a a microservice, 
+right? 
+
+276
+00:14:34,760 --> 00:14:37,760
+It's a How do I write code in 
+such a way that I can take 
+
+277
+00:14:37,760 --> 00:14:41,240
+advantage of modularity? 
+And if I want to extrapolate out
+
+278
+00:14:41,280 --> 00:14:45,040
+kind of like our old friend, AKA
+right, like AKA you can write or
+
+279
+00:14:45,040 --> 00:14:47,840
+or or OTP and Erlang, right? 
+You could, you could write your 
+
+280
+00:14:47,840 --> 00:14:50,480
+code in such a way that it's 
+local and your boundaries are 
+
+281
+00:14:50,480 --> 00:14:52,840
+local in process. 
+But then if I want to 
+
+282
+00:14:52,840 --> 00:14:55,880
+extrapolate out, it wouldn't be 
+all that much retooling to make 
+
+283
+00:14:55,880 --> 00:14:58,440
+the events that I'm publishing 
+in, as you know, tell don't 
+
+284
+00:14:58,760 --> 00:15:02,040
+don't ask architecture where 
+things broadcast events. 
+
+285
+00:15:02,240 --> 00:15:04,200
+Those events are in JVM by 
+default. 
+
+286
+00:15:04,560 --> 00:15:06,520
+And then if you extrapolate out 
+and you decide to distribute, 
+
+287
+00:15:07,360 --> 00:15:09,680
+you know, you've written your 
+code already in such a way that 
+
+288
+00:15:09,680 --> 00:15:11,480
+you you can do this pretty 
+naturally. 
+
+289
+00:15:11,480 --> 00:15:14,520
+You know, it's deterministic. 
+I can go here, set up an adapter
+
+290
+00:15:14,560 --> 00:15:16,720
+and now I'm publishing to Kafka 
+or random Q or whatever. 
+
+291
+00:15:17,600 --> 00:15:21,360
+That's a little. 
+Bit like like EJB local and 
+
+292
+00:15:21,360 --> 00:15:25,160
+remote beans. 
+No, it's, it sounds like events.
+
+293
+00:15:25,160 --> 00:15:26,160
+That's it. 
+CQRS. 
+
+294
+00:15:26,160 --> 00:15:28,640
+It's nothing special. 
+Yeah, yeah. 
+
+295
+00:15:28,640 --> 00:15:30,920
+It's CQRS that can be 
+distributed if you want it to 
+
+296
+00:15:30,920 --> 00:15:34,040
+be, yeah. 
+OK, so Spring AI. 
+
+297
+00:15:34,320 --> 00:15:37,680
+So Spring AI. 
+Is well so to to Bruce's point, 
+
+298
+00:15:37,680 --> 00:15:42,800
+though, I was just going to say 
+the AI is turning spring into 
+
+299
+00:15:42,800 --> 00:15:44,920
+the future that AI would build 
+right. 
+
+300
+00:15:44,920 --> 00:15:49,480
+We are using AI, you know, the 
+community uses AI, the feedback 
+
+301
+00:15:49,480 --> 00:15:52,040
+we get from these cases there. 
+So it's kind of this wonderful 
+
+302
+00:15:52,040 --> 00:15:55,640
+thing about having a, a single 
+place where people are focusing 
+
+303
+00:15:55,640 --> 00:15:58,000
+their attention is that this 
+thing is evolving and getting 
+
+304
+00:15:58,000 --> 00:16:00,040
+better and, and responding to 
+these cases that people are 
+
+305
+00:16:00,040 --> 00:16:02,480
+discovering when using AI. 
+And so that's Part 1. 
+
+306
+00:16:02,480 --> 00:16:07,040
+Part 2 is it's cheaper to use a 
+framework like spring when vibe 
+
+307
+00:16:07,040 --> 00:16:09,640
+coding, because now again, I, I 
+don't have to, to spend tokens 
+
+308
+00:16:09,640 --> 00:16:13,000
+on the stuff that's already 
+built, you know, amortized over 
+
+309
+00:16:13,000 --> 00:16:16,440
+all the apps that people build. 
+I'm just writing, they, all the 
+
+310
+00:16:16,440 --> 00:16:18,480
+models know what Spring is. 
+They know where to plug it in. 
+
+311
+00:16:18,680 --> 00:16:21,160
+They know how to say, I want to 
+secure this with Oauth. 
+
+312
+00:16:21,160 --> 00:16:24,520
+So it's a the the value of the 
+framework is more important than
+
+313
+00:16:24,520 --> 00:16:26,760
+ever in the world of AI by 
+coding right 'cause it's cheaper
+
+314
+00:16:26,960 --> 00:16:29,520
+and it's faster to just like for
+humans. 
+
+315
+00:16:29,960 --> 00:16:31,800
+It's a shorthand. 
+I I don't have to spend mental 
+
+316
+00:16:31,800 --> 00:16:34,280
+tokens trying to figure out 
+security on every new project. 
+
+317
+00:16:34,280 --> 00:16:38,080
+It's just there. 
+Yeah. 
+
+318
+00:16:38,360 --> 00:16:39,920
+OK. 
+So let's go into Spring AI. 
+
+319
+00:16:40,960 --> 00:16:44,280
+Spring AI is one O was a year 
+and a half ago, is that right 
+
+320
+00:16:44,280 --> 00:16:46,000
+May? 
+May 2025. 
+
+321
+00:16:46,000 --> 00:16:47,040
+I can't believe it. 
+Yeah. 
+
+322
+00:16:47,680 --> 00:16:51,560
+Yeah, and you and I, you know, 
+got in and started building some
+
+323
+00:16:51,720 --> 00:16:55,520
+some cool stuff around Spring I 
+10 and got excited about it. 
+
+324
+00:16:55,800 --> 00:17:03,120
+But it started in a primitive 
+way to like like a chat client, 
+
+325
+00:17:03,120 --> 00:17:05,960
+right, Like a chat client. 
+Is this like primitive for 
+
+326
+00:17:05,960 --> 00:17:10,040
+talking to an LLM? 
+And there was support for like 
+
+327
+00:17:10,040 --> 00:17:14,960
+like a little bit of an agentic 
+loop, but no support for higher 
+
+328
+00:17:14,960 --> 00:17:18,319
+level workflows, orchestration, 
+some of those things you said 
+
+329
+00:17:18,319 --> 00:17:20,760
+like Coogan and Babel had had 
+tackled. 
+
+330
+00:17:21,960 --> 00:17:25,440
+So give us the the like 
+progression from that one OA 
+
+331
+00:17:25,440 --> 00:17:27,560
+year and a half ago to where we 
+are now. 
+
+332
+00:17:28,920 --> 00:17:32,520
+Well, so OK, we were lucky. 
+We, I mean the, the spring 
+
+333
+00:17:32,520 --> 00:17:35,680
+community and the open source 
+community provide right. 
+
+334
+00:17:35,840 --> 00:17:39,200
+And so we wanted to support that
+higher level workflow, but 
+
+335
+00:17:39,200 --> 00:17:41,760
+there's just so much to be done 
+at that foundational layer. 
+
+336
+00:17:41,760 --> 00:17:44,400
+It is the integration upon which
+everything else built. 
+
+337
+00:17:44,560 --> 00:17:47,560
+So we spent a lot of time, you 
+know, just when we thought we 
+
+338
+00:17:47,560 --> 00:17:50,040
+were done, they announced MCP. 
+Just when we were thought they 
+
+339
+00:17:50,040 --> 00:17:52,920
+were done, they announced skills
+and all these other things, 
+
+340
+00:17:52,920 --> 00:17:53,960
+right? 
+So there's always something, 
+
+341
+00:17:54,200 --> 00:17:58,000
+it's never really done, right. 
+And especially the AI space and 
+
+342
+00:17:58,000 --> 00:18:01,400
+the MCPO off specification 
+itself, there's been like 4 
+
+343
+00:18:01,400 --> 00:18:03,560
+different versions in like a 
+year, right? 
+
+344
+00:18:03,560 --> 00:18:06,080
+Like it, it's, and they're all 
+standard, right? 
+
+345
+00:18:06,080 --> 00:18:07,040
+So we have to. 
+It's just. 
+
+346
+00:18:07,040 --> 00:18:12,800
+Keeping up with MCP alone is is 
+quite a task and and we should 
+
+347
+00:18:12,800 --> 00:18:17,680
+point out that the Java SDK for 
+MCP is built and maintained 
+
+348
+00:18:17,680 --> 00:18:21,480
+primarily by the Spring team. 
+And you can use that inside of 
+
+349
+00:18:21,480 --> 00:18:24,120
+Spring or outside of Spring. 
+But but that's a lot of work 
+
+350
+00:18:24,120 --> 00:18:27,720
+that the Spring team has taken 
+on to to be the the primary way 
+
+351
+00:18:27,720 --> 00:18:31,400
+that people do MCP within Java. 
+Right. 
+
+352
+00:18:31,440 --> 00:18:36,080
+And and so all that's say we had
+our hands full and that's OK 
+
+353
+00:18:36,080 --> 00:18:38,040
+because again, there was there's
+solutions like Enable, there's 
+
+354
+00:18:38,040 --> 00:18:41,000
+solutions like COOG now COG 
+contemporaneous with all that. 
+
+355
+00:18:41,000 --> 00:18:47,160
+That's a Jet brains initiative, 
+really well done workflow on top
+
+356
+00:18:47,160 --> 00:18:50,120
+of some connectors that they 
+had, but not nearly to the 
+
+357
+00:18:50,120 --> 00:18:52,120
+extent that Spring AI has had 
+them. 
+
+358
+00:18:52,320 --> 00:18:55,720
+And one of the big things 
+announced at Kotlin Conf, which 
+
+359
+00:18:55,840 --> 00:18:57,600
+by the way, do you know, that 
+was like May this year. 
+
+360
+00:18:58,240 --> 00:19:02,080
+I was talking to Vadim. 
+Yeah, I think that was May. 
+
+361
+00:19:02,160 --> 00:19:03,640
+No, I was talking to Sebastian 
+Eigner. 
+
+362
+00:19:03,800 --> 00:19:05,320
+That was May. 
+I thought that was like a minute
+
+363
+00:19:05,320 --> 00:19:07,600
+ago. 
+It was, oh, I'm getting old. 
+
+364
+00:19:07,600 --> 00:19:12,080
+The time is flying so fast. 
+Anyway, the big things in it so 
+
+365
+00:19:12,120 --> 00:19:15,040
+weird. 
+The anyway, he said that one of 
+
+366
+00:19:15,080 --> 00:19:18,280
+the big things we announced at 
+the keynote back then was that 
+
+367
+00:19:18,280 --> 00:19:20,400
+Kook has this really deep 
+integration with Spring AI. 
+
+368
+00:19:20,560 --> 00:19:27,280
+What we didn't announce was that
+the eventual goal was for a lot 
+
+369
+00:19:27,280 --> 00:19:31,480
+of the great ideas in Kook to 
+land in Spring AI. 
+
+370
+00:19:31,480 --> 00:19:33,320
+And they just decommissioned 
+COOC. 
+
+371
+00:19:33,560 --> 00:19:34,960
+It's been shuttered, 
+unfortunately. 
+
+372
+00:19:35,280 --> 00:19:38,160
+But they were so generous. 
+I mean, jet brains, you know, 
+
+373
+00:19:38,160 --> 00:19:42,960
+they're, they're great. 
+They're just an amazing, yeah, 
+
+374
+00:19:42,960 --> 00:19:45,920
+great, great eggs. 
+They donated a lot of that work 
+
+375
+00:19:45,920 --> 00:19:49,160
+and they collaborated with us. 
+And so Spring AI agent is 
+
+376
+00:19:49,160 --> 00:19:54,320
+informed by those ideas. 
+And so while it's a brand new 
+
+377
+00:19:54,600 --> 00:19:57,200
+project, it's really not. 
+We're we're building up on years
+
+378
+00:19:57,200 --> 00:19:59,720
+of amazing engineering by an 
+amazing group of people. 
+
+379
+00:20:00,480 --> 00:20:03,520
+And we, we molded that to sit on
+top of Spring AI. 
+
+380
+00:20:03,840 --> 00:20:05,760
+And the intent is for that to go
+GA. 
+
+381
+00:20:06,560 --> 00:20:09,400
+It's experimental, as you know, 
+as all things AI are, it's 
+
+382
+00:20:09,400 --> 00:20:12,520
+experimental right now, but 
+it'll go GA and Spring AI 3 dot 
+
+383
+00:20:12,520 --> 00:20:14,680
+O in May. 
+That's a tongue twister. 
+
+384
+00:20:16,320 --> 00:20:18,680
+And so we are, we want people to
+try it out, start that spring to
+
+385
+00:20:18,680 --> 00:20:21,120
+do Spring AI agent rackets 
+experimental. 
+
+386
+00:20:22,240 --> 00:20:26,360
+And so this, the new Spring AI 
+agent stuff is this like higher 
+
+387
+00:20:26,360 --> 00:20:30,760
+level abstraction over the 
+actual like chat client and the 
+
+388
+00:20:30,800 --> 00:20:34,160
+under the underpinning pieces of
+memory and you know, all the 
+
+389
+00:20:34,160 --> 00:20:37,320
+things that you need. 
+Maybe just walk us through what,
+
+390
+00:20:37,360 --> 00:20:40,360
+what if you're building an agent
+in Spring AI? 
+
+391
+00:20:40,600 --> 00:20:42,720
+What are all the things that you
+have in reach? 
+
+392
+00:20:42,720 --> 00:20:44,920
+Like obviously there's chat 
+client, but then what are the 
+
+393
+00:20:44,960 --> 00:20:48,240
+other things that you can pull 
+into your agent and then 
+
+394
+00:20:48,240 --> 00:20:50,760
+including like, like how you 
+then orchestrate across all 
+
+395
+00:20:50,760 --> 00:20:54,400
+those? 
+Oh, so so you and I, we've kind 
+
+396
+00:20:54,400 --> 00:20:58,040
+of gotten we have a process what
+the the natural progression is. 
+
+397
+00:20:58,440 --> 00:21:00,520
+I want to take a check line and 
+turn it into what's called a 
+
+398
+00:21:00,520 --> 00:21:03,360
+check line agent. 
+But the core interface in Spring
+
+399
+00:21:03,440 --> 00:21:07,440
+AI agent is just guess what? 
+It's called agent and it models 
+
+400
+00:21:07,440 --> 00:21:09,680
+one interaction. 
+Well, that's a weird word. 
+
+401
+00:21:09,760 --> 00:21:13,680
+It models 1 interaction with the
+model right it it the domain is 
+
+402
+00:21:13,680 --> 00:21:16,600
+1 interaction with a model data 
+in, data out. 
+
+403
+00:21:16,600 --> 00:21:19,480
+I get one input type, 1 output 
+type and you can. 
+
+404
+00:21:19,520 --> 00:21:22,120
+I send a prompt, I get. 
+I get the model response. 
+
+405
+00:21:22,840 --> 00:21:26,240
+But I can do very coarse grained
+interaction that I can say this 
+
+406
+00:21:26,240 --> 00:21:29,000
+is responsible for. 
+In our famous Prancer example, 
+
+407
+00:21:29,120 --> 00:21:32,200
+we have this example where we 
+the adoption of dogs. 
+
+408
+00:21:32,720 --> 00:21:35,840
+In that example, you might have 
+one Czech client that is able to
+
+409
+00:21:35,840 --> 00:21:39,160
+look in the database and do Rag 
+and learn about which dogs are 
+
+410
+00:21:39,160 --> 00:21:42,200
+on the shelter for adoption. 
+And that might talk to skills, 
+
+411
+00:21:42,640 --> 00:21:46,560
+anthropic skills to load to load
+facts about cats and dogs. 
+
+412
+00:21:46,720 --> 00:21:51,640
+That's the first I right, the 
+first identify step in the 
+
+413
+00:21:51,640 --> 00:21:53,320
+workflow. 
+Well, then the next thing is 
+
+414
+00:21:53,320 --> 00:21:56,080
+what? 
+OK, what if the user didn't send
+
+415
+00:21:56,080 --> 00:22:01,080
+us a useful information about 
+they didn't give us enough to to
+
+416
+00:22:01,160 --> 00:22:03,080
+to narrow it down to a 
+particular dog. 
+
+417
+00:22:03,520 --> 00:22:06,600
+We can then send them to a 
+refinement step where we listed 
+
+418
+00:22:06,600 --> 00:22:08,480
+more information. 
+And that's human in the loop, 
+
+419
+00:22:09,000 --> 00:22:10,160
+right? 
+Human in the loop was kind of 
+
+420
+00:22:10,160 --> 00:22:13,440
+like it's, there was no natural 
+way to handle that in Spring AI 
+
+421
+00:22:13,520 --> 00:22:16,680
+core, because what's to handle? 
+There's only one step, right? 
+
+422
+00:22:17,920 --> 00:22:21,400
+But now there is. 
+So now we can do human loop. 
+
+423
+00:22:21,400 --> 00:22:23,160
+We, we throw control back to the
+user. 
+
+424
+00:22:23,440 --> 00:22:26,000
+They answer the question, it 
+goes back to the model and you 
+
+425
+00:22:26,000 --> 00:22:27,720
+can do a loop until they've 
+answered the question. 
+
+426
+00:22:27,840 --> 00:22:31,720
+We never leave that step, right?
+And then once they've given us 
+
+427
+00:22:31,720 --> 00:22:35,240
+an answer, we can go to the next
+agent, which is another node in 
+
+428
+00:22:35,240 --> 00:22:37,080
+the workflow. 
+And that agent can be the 
+
+429
+00:22:37,080 --> 00:22:39,600
+scheduling 1 and that can talk 
+to MCP, for example. 
+
+430
+00:22:39,800 --> 00:22:42,520
+So that chat client, that second
+chat client can have a pointer 
+
+431
+00:22:42,520 --> 00:22:44,920
+to our MCP service. 
+The first one has a pointer to 
+
+432
+00:22:44,920 --> 00:22:47,600
+our skills and they're and they 
+can even have different models. 
+
+433
+00:22:47,600 --> 00:22:49,960
+The first one could be using 
+Bedrock and the second one, it 
+
+434
+00:22:49,960 --> 00:22:52,080
+could be using JEV or something 
+like that, right? 
+
+435
+00:22:52,080 --> 00:22:55,400
+Like you can use right sized 
+models for different use cases 
+
+436
+00:22:55,400 --> 00:22:57,960
+here now. 
+And even better, because you 
+
+437
+00:22:57,960 --> 00:23:00,000
+don't have to have the same 
+model for all steps. 
+
+438
+00:23:00,240 --> 00:23:03,520
+If you upgrade the model, you 
+don't have to retest and 
+
+439
+00:23:03,520 --> 00:23:05,600
+recertify the whole thing, 
+because the existing ones can 
+
+440
+00:23:05,600 --> 00:23:07,480
+still use the old ones that work
+just fine. 
+
+441
+00:23:07,720 --> 00:23:10,920
+But you decide, maybe you're 
+using a cheap small fast rider 
+
+442
+00:23:10,960 --> 00:23:12,640
+or fast model today, but you 
+want to use JEV. 
+
+443
+00:23:13,080 --> 00:23:16,680
+So you you change this one node 
+in the graph to use JEV instead.
+
+444
+00:23:16,920 --> 00:23:18,320
+Everything else is still using 
+bedrock. 
+
+445
+00:23:18,600 --> 00:23:20,400
+It's fine, right? 
+Don't touch that. 
+
+446
+00:23:20,400 --> 00:23:22,840
+It's good. 
+And now it's easy to do that. 
+
+447
+00:23:22,840 --> 00:23:24,400
+It's natural to model these 
+agents that way. 
+
+448
+00:23:26,160 --> 00:23:29,400
+Let's take a little tangent into
+System One models and JEV 'cause
+
+449
+00:23:29,400 --> 00:23:32,160
+that was that was the whole 
+thing that I was glad got got. 
+
+450
+00:23:32,400 --> 00:23:36,680
+Was that was that? 
+Spring AI22 dot 1 was so just 
+
+451
+00:23:36,720 --> 00:23:38,480
+to, to step back and explain for
+a second. 
+
+452
+00:23:38,480 --> 00:23:42,560
+So JEV was announced what like 
+two or three months ago. 
+
+453
+00:23:42,560 --> 00:23:46,520
+So it's still pretty new and it,
+it's not an LLM. 
+
+454
+00:23:46,640 --> 00:23:52,120
+It is, it is a lower level 
+construct for AI that is really 
+
+455
+00:23:52,120 --> 00:23:58,600
+about like classification. 
+And so with with JEV and there's
+
+456
+00:23:58,600 --> 00:24:02,040
+other system models out there 
+now there's a number of open 
+
+457
+00:24:02,600 --> 00:24:05,080
+open weights, you know, system 
+one models. 
+
+458
+00:24:05,360 --> 00:24:07,360
+And so it's become a generalized
+thing. 
+
+459
+00:24:07,960 --> 00:24:11,960
+Open AI has their decisions API,
+which is similar to JEV. 
+
+460
+00:24:12,320 --> 00:24:17,480
+And so the idea is that for some
+tasks that can be formed into a 
+
+461
+00:24:17,480 --> 00:24:22,200
+classification problem, let's 
+not use the heavy LLM model, 
+
+462
+00:24:22,200 --> 00:24:26,400
+let's use a lighter Wave 1. 
+And it's super fast. 
+
+463
+00:24:26,520 --> 00:24:31,200
+Like like I when I use Java or 
+open a eyes decision APII 
+
+464
+00:24:31,560 --> 00:24:35,400
+usually get a response from it 
+in like 300 milliseconds, you 
+
+465
+00:24:35,400 --> 00:24:39,120
+know, like, and sending it a 
+bunch of of context as well, 
+
+466
+00:24:39,120 --> 00:24:42,520
+like like it can handle a lot of
+context very quickly. 
+
+467
+00:24:42,840 --> 00:24:45,160
+But what I get back is a 
+classification. 
+
+468
+00:24:45,360 --> 00:24:48,720
+And what Jev came up with around
+this was that your 
+
+469
+00:24:48,720 --> 00:24:51,920
+classification can be done in 
+three ways and you can ask for 
+
+470
+00:24:51,920 --> 00:24:53,920
+multiple classifications in a 
+single request. 
+
+471
+00:24:53,920 --> 00:24:57,960
+So you can get a like yes, no, 
+you can get a multiple choice 
+
+472
+00:24:57,960 --> 00:25:01,400
+rate these and then you can get,
+I think the other one is 
+
+473
+00:25:01,560 --> 00:25:04,440
+multiple choice, but just tell 
+me which one is the right one or
+
+474
+00:25:04,440 --> 00:25:06,680
+something like that. 
+So I think those are the three 
+
+475
+00:25:06,920 --> 00:25:09,840
+kind of low level primitives and
+in the system one models that 
+
+476
+00:25:09,840 --> 00:25:11,600
+get that right. 
+Right. 
+
+477
+00:25:11,920 --> 00:25:13,760
+Yeah. 
+And so now in Spring AI, we have
+
+478
+00:25:13,760 --> 00:25:15,920
+this decision. 
+Sorry, we have a yeah, decision 
+
+479
+00:25:15,920 --> 00:25:18,920
+model interface specifically to 
+accommodate that. 
+
+480
+00:25:18,920 --> 00:25:21,960
+And so you can configure chat 
+client to talk to this decision 
+
+481
+00:25:21,960 --> 00:25:25,920
+model, speed it of a human 
+language input question, a 
+
+482
+00:25:25,920 --> 00:25:29,120
+prompt, and then it'll give you 
+back, you know, like you say an 
+
+483
+00:25:29,120 --> 00:25:33,360
+enum or a values or a boolean or
+something finite, you know, 
+
+484
+00:25:33,960 --> 00:25:35,520
+there's a known space of 
+answers. 
+
+485
+00:25:36,800 --> 00:25:38,080
+That's awesome. 
+It's really fast. 
+
+486
+00:25:38,080 --> 00:25:40,280
+So you can, you can have 
+different chat clients that are 
+
+487
+00:25:40,280 --> 00:25:41,600
+suited for different use cases 
+there. 
+
+488
+00:25:43,080 --> 00:25:44,920
+I think that's cool. 
+I think we're in a good place. 
+
+489
+00:25:45,520 --> 00:25:48,920
+Yeah. 
+So then in Spring AI, there's 
+
+490
+00:25:48,920 --> 00:25:52,880
+the higher, higher level agent, 
+but then there's the ability to 
+
+491
+00:25:52,880 --> 00:25:55,960
+create the like orchestration 
+across multiple agents. 
+
+492
+00:25:55,960 --> 00:25:59,240
+Is that how that and and so 
+that's where you like kind of 
+
+493
+00:25:59,240 --> 00:26:02,960
+define your workflow is like 
+like you got your agent that has
+
+494
+00:26:03,680 --> 00:26:08,000
+specific memory, specific tools,
+specific rag, whatever, like all
+
+495
+00:26:08,000 --> 00:26:09,720
+the different whatever you want 
+to put in your agent. 
+
+496
+00:26:09,720 --> 00:26:12,640
+But then you can compose 
+multiple agents together into a 
+
+497
+00:26:12,640 --> 00:26:14,040
+workflow. 
+Right. 
+
+498
+00:26:14,040 --> 00:26:16,320
+And so it's, this is where it 
+gets like turtles all the way 
+
+499
+00:26:16,320 --> 00:26:18,560
+down. 
+So you can create an agent. 
+
+500
+00:26:18,800 --> 00:26:20,760
+So you've got this graph, right?
+Let's talk about the graph. 
+
+501
+00:26:21,120 --> 00:26:23,960
+You've got a graph. 
+Each graph has nodes and there's
+
+502
+00:26:24,000 --> 00:26:26,880
+edges between the nodes. 
+Your job is to describe this 
+
+503
+00:26:27,080 --> 00:26:29,520
+the, the, the movement of the 
+state machine from one node to 
+
+504
+00:26:29,520 --> 00:26:32,400
+another along those edges. 
+And you can say I want this to 
+
+505
+00:26:32,400 --> 00:26:34,840
+move along this edge. 
+If something is true, I want to 
+
+506
+00:26:34,840 --> 00:26:36,640
+talk to the database and make 
+sure that we've determined 
+
+507
+00:26:36,760 --> 00:26:39,000
+there's actually a dog of this 
+ID, right? 
+
+508
+00:26:39,080 --> 00:26:41,000
+Valid check. 
+I don't want it's not allowed to
+
+509
+00:26:41,000 --> 00:26:43,720
+move beyond that node unless 
+that that check that guard whale
+
+510
+00:26:43,840 --> 00:26:47,200
+comes back as true. 
+And and so you can do you can 
+
+511
+00:26:47,200 --> 00:26:49,400
+model this very simple 
+progression from node to node 
+
+512
+00:26:49,640 --> 00:26:52,080
+and each node has on it 
+something that's happening. 
+
+513
+00:26:52,240 --> 00:26:53,880
+Usually that's an agent you plug
+in. 
+
+514
+00:26:54,000 --> 00:26:56,560
+It could be a check by an agent,
+or it could be there's other you
+
+515
+00:26:56,560 --> 00:26:58,160
+can write. 
+You can literally just implement
+
+516
+00:26:58,160 --> 00:27:00,080
+the interface agent and just 
+make your code. 
+
+517
+00:27:00,080 --> 00:27:01,560
+It doesn't have to have any 
+model at all, right? 
+
+518
+00:27:01,840 --> 00:27:05,520
+But the the point is it's you've
+got this, you're just placing 
+
+519
+00:27:06,240 --> 00:27:09,080
+these agents on this state 
+machine, you know, follow the 
+
+520
+00:27:09,080 --> 00:27:12,040
+bouncing ball. 
+Well, that whole graph can in 
+
+521
+00:27:12,040 --> 00:27:14,640
+turn be wrapped up as, guess 
+what, a graph agent. 
+
+522
+00:27:15,240 --> 00:27:17,920
+And so the input is the very 
+first input to the very first 
+
+523
+00:27:17,920 --> 00:27:20,440
+node, and the output is the last
+output of the very last node, 
+
+524
+00:27:20,440 --> 00:27:22,040
+right. 
+And so now to the aggregate 
+
+525
+00:27:22,040 --> 00:27:24,320
+agent. 
+And then you can turn that that 
+
+526
+00:27:24,320 --> 00:27:29,360
+new agent into a tool which you 
+can then consume from another 
+
+527
+00:27:29,360 --> 00:27:30,840
+check client, which can be used 
+in another agent. 
+
+528
+00:27:31,160 --> 00:27:36,080
+Even crazier, you can also make 
+all these agents automatically A
+
+529
+00:27:36,080 --> 00:27:40,760
+to a services, right? 
+So now I can make my agent into 
+
+530
+00:27:40,800 --> 00:27:43,840
+the A to A service, right? 
+And then I can consume that from
+
+531
+00:27:43,840 --> 00:27:48,600
+another application via Spring 
+Air or Micro. 
+
+532
+00:27:48,600 --> 00:27:51,000
+Services but micro agents 
+through a. 
+
+533
+00:27:51,080 --> 00:27:53,440
+Yeah. 
+I mean, it's kind of like I, I 
+
+534
+00:27:53,440 --> 00:27:57,120
+know it's a little, this is more
+like Java Spaces Genie. 
+
+535
+00:27:57,120 --> 00:27:57,880
+Yeah, right. 
+Yeah. 
+
+536
+00:27:58,040 --> 00:28:01,080
+I can throw workers out there 
+that answer questions and I can 
+
+537
+00:28:01,080 --> 00:28:04,280
+ask the hive, hey, which one of 
+you can handle this question or 
+
+538
+00:28:04,280 --> 00:28:06,640
+this task? 
+And the agent can volunteer with
+
+539
+00:28:06,640 --> 00:28:09,280
+its agent card and say, hey, I'm
+here, I can do it, right? 
+
+540
+00:28:11,160 --> 00:28:11,560
+Yeah. 
+So. 
+
+541
+00:28:11,720 --> 00:28:12,960
+So I'm coming. 
+Like, like you. 
+
+542
+00:28:13,560 --> 00:28:15,480
+Yeah. 
+So it's composed the the 
+
+543
+00:28:15,480 --> 00:28:19,840
+abstractions are composable and 
+then also remotable through beta
+
+544
+00:28:20,440 --> 00:28:22,040
+A. 
+So you you write your, you write
+
+545
+00:28:22,040 --> 00:28:26,920
+your agent however you want it 
+to work, and then you just what,
+
+546
+00:28:26,920 --> 00:28:29,200
+Put an annotation on it if you 
+want to expose it as an A to a 
+
+547
+00:28:29,200 --> 00:28:31,440
+agent or something. 
+Which remote agent? 
+
+548
+00:28:32,480 --> 00:28:38,080
+No, I mean, so the A to a stuff 
+is it's it's verbose, OK, and 
+
+549
+00:28:39,240 --> 00:28:43,840
+the the new stuff that just 
+dropped this morning makes it a 
+
+550
+00:28:43,840 --> 00:28:46,440
+fair bit easier. 
+But you still have to define a 
+
+551
+00:28:46,440 --> 00:28:52,400
+few beans, the most important of
+which is a is a card and a card 
+
+552
+00:28:52,400 --> 00:28:55,560
+is. 
+The meta, the agent, Yeah. 
+
+553
+00:28:55,720 --> 00:28:57,040
+Yeah, I was. 
+Thank you. 
+
+554
+00:28:57,040 --> 00:28:59,240
+That's much better. 
+I was going to liken it to a 
+
+555
+00:28:59,520 --> 00:29:02,320
+WSTL for soap, and I was going 
+to see I I know you guys were 
+
+556
+00:29:02,320 --> 00:29:05,400
+about to pack up and run. 
+It's not as terrifying as that. 
+
+557
+00:29:05,400 --> 00:29:09,720
+It's literally just a few human 
+language sentences about, OK, 
+
+558
+00:29:09,720 --> 00:29:11,840
+what's the name of this thing? 
+What does it do? 
+
+559
+00:29:12,120 --> 00:29:14,120
+Well, you know, you're, you're 
+you're advertising. 
+
+560
+00:29:14,920 --> 00:29:16,120
+It's a card. 
+It's your business card. 
+
+561
+00:29:16,400 --> 00:29:18,720
+I'm good for this, right. 
+But you've got to write that. 
+
+562
+00:29:18,800 --> 00:29:20,680
+And so it, it cannot be 
+inferred. 
+
+563
+00:29:21,040 --> 00:29:24,120
+I suppose if you how to model do
+it, you can infer, but 
+
+564
+00:29:24,120 --> 00:29:26,120
+somebody's got to write it down 
+and put it in a string 
+
+565
+00:29:26,120 --> 00:29:27,480
+somewhere. 
+So that's, that's the job. 
+
+566
+00:29:28,320 --> 00:29:29,440
+Yeah. 
+Define that. 
+
+567
+00:29:29,520 --> 00:29:31,280
+And then otherwise it's pretty 
+straightforward. 
+
+568
+00:29:31,280 --> 00:29:34,800
+Yeah, yeah. 
+So that's cool. 
+
+569
+00:29:34,800 --> 00:29:38,600
+I think there's, there's some 
+really good stuff in this, 
+
+570
+00:29:38,600 --> 00:29:41,880
+especially for enterprises that 
+are, that are building, you 
+
+571
+00:29:41,880 --> 00:29:45,600
+know, agents that need to be 
+more reliable, you know, and, 
+
+572
+00:29:45,600 --> 00:29:48,480
+and, and have guardrails like, 
+you know, one of the things in 
+
+573
+00:29:48,480 --> 00:29:52,520
+here is like the, the ability 
+for a, a specific agent to have 
+
+574
+00:29:52,520 --> 00:29:55,440
+its own guardrails. 
+And so you can do those in, in a
+
+575
+00:29:55,440 --> 00:29:57,920
+couple different ways. 
+The the guardrails part, I think
+
+576
+00:29:57,920 --> 00:30:03,120
+we have the bedrock guardrail 
+support in, in spring AI and 
+
+577
+00:30:03,120 --> 00:30:05,800
+then, and then there's also like
+client side guardrail and you 
+
+578
+00:30:05,800 --> 00:30:08,560
+know, client side guardrails 
+where that you can apply as 
+
+579
+00:30:08,560 --> 00:30:12,120
+well. 
+So, yeah, I mean it's if you're 
+
+580
+00:30:12,120 --> 00:30:16,360
+building your own agent in an 
+enterprise like like this is 
+
+581
+00:30:16,640 --> 00:30:20,440
+this is so much better of an 
+option than you know, link chain
+
+582
+00:30:20,440 --> 00:30:23,120
+and and some of those options. 
+And it's natural. 
+
+583
+00:30:23,120 --> 00:30:29,400
+And so here's my, my 
+prognostication, my forecast, 
+
+584
+00:30:29,640 --> 00:30:35,320
+my, my doom saying is, is 
+basically, I'm worried that 
+
+585
+00:30:35,320 --> 00:30:37,720
+we're going to spend the next, 
+all of us collectively, we, the,
+
+586
+00:30:38,120 --> 00:30:40,560
+the real we, I, I'm worried that
+we're going to spend the next 
+
+587
+00:30:40,560 --> 00:30:43,560
+year building agents to build 
+software factories. 
+
+588
+00:30:43,560 --> 00:30:46,320
+And I'm, I cannot wait for us to
+get past that moment. 
+
+589
+00:30:46,720 --> 00:30:50,880
+I do not want to be spending the
+next year in the mud building 
+
+590
+00:30:50,880 --> 00:30:54,200
+factories out of agents. 
+I just, I do not care. 
+
+591
+00:30:54,920 --> 00:30:56,760
+And I know we have to do it. 
+I know it's going to be like, 
+
+592
+00:30:57,360 --> 00:30:59,240
+who's going to build the softer 
+factory of the two? 
+
+593
+00:30:59,240 --> 00:31:03,000
+I don't care. 
+But anyway, that's a use case. 
+
+594
+00:31:03,000 --> 00:31:05,600
+You could certainly solve a 
+Spring agent, but please, don't,
+
+595
+00:31:06,040 --> 00:31:10,760
+you know, build me. 
+If you want to like so real 
+
+596
+00:31:10,760 --> 00:31:13,920
+quick on software factories, I 
+built my software factory to 
+
+597
+00:31:13,920 --> 00:31:17,920
+maintain all my open source 
+projects and and servers and 
+
+598
+00:31:17,920 --> 00:31:22,240
+stuff for me, but it's all I 
+just like hacked it together 
+
+599
+00:31:22,240 --> 00:31:25,320
+because when I started building 
+it, there wasn't a lot out there
+
+600
+00:31:25,320 --> 00:31:27,720
+on how to build a software 
+factory and so but. 
+
+601
+00:31:27,720 --> 00:31:30,080
+In fact, everybody's just acting
+together. 
+
+602
+00:31:30,080 --> 00:31:32,640
+That's why I I can't wait to get
+past this moment and think it's 
+
+603
+00:31:32,680 --> 00:31:34,960
+something we just always kind of
+works and move on. 
+
+604
+00:31:35,480 --> 00:31:39,280
+So one of the problems that I 
+have with my software factory is
+
+605
+00:31:39,280 --> 00:31:42,520
+that the factory itself is 
+defined in markdown. 
+
+606
+00:31:42,920 --> 00:31:47,120
+And that's not awesome. 
+Like like if I modeled it 
+
+607
+00:31:47,120 --> 00:31:53,200
+instead in in a Spring AI, you 
+know, workflow graph, it would 
+
+608
+00:31:53,200 --> 00:31:56,080
+be a whole lot better because 
+that would you know, more 
+
+609
+00:31:56,080 --> 00:32:00,640
+deterministic instructions and 
+process right now. 
+
+610
+00:32:01,040 --> 00:32:05,080
+Just do that and then ask the AI
+to translate it to. 
+
+611
+00:32:05,640 --> 00:32:10,160
+I could, I absolutely should 
+because because yeah, I mean it,
+
+612
+00:32:10,240 --> 00:32:13,880
+it's, it's just like baling wire
+and duct tape everywhere right 
+
+613
+00:32:13,880 --> 00:32:16,280
+now. 
+And it's all just markdown. 
+
+614
+00:32:16,280 --> 00:32:19,600
+So it's like maybe the factory 
+is going to follow my process 
+
+615
+00:32:19,600 --> 00:32:24,240
+and markdown maybe, you know, 
+sometimes, sometimes and and no 
+
+616
+00:32:24,240 --> 00:32:28,760
+guardrails, no like like good 
+ways to integrate MCPS and you 
+
+617
+00:32:28,760 --> 00:32:30,480
+know, it's. 
+So big I. 
+
+618
+00:32:30,560 --> 00:32:33,200
+Just I got to I got to rebuild 
+my factory on on Spring and I. 
+
+619
+00:32:33,720 --> 00:32:34,800
+Yeah. 
+Wait, you just said. 
+
+620
+00:32:34,800 --> 00:32:39,360
+I just I'm struck by I'm the 
+youngest here by a a country 
+
+621
+00:32:39,360 --> 00:32:42,920
+mile and the least experienced 
+and I've got a quarter of a 
+
+622
+00:32:42,920 --> 00:32:46,840
+century in this industry and I 
+know all of you have a good deal
+
+623
+00:32:47,000 --> 00:32:49,760
+more and I reckon if. 
+You put all of our. 
+
+624
+00:32:50,960 --> 00:32:54,080
+I I take it yeah. 
+And I reckon if we put all of 
+
+625
+00:32:54,080 --> 00:32:57,960
+our experience together, there's
+got to be more than you know, 
+
+626
+00:32:57,960 --> 00:32:59,760
+we're going to closer to 100 
+than not right? 
+
+627
+00:33:00,000 --> 00:33:03,360
+And yet. 
+And yet I don't think I would 
+
+628
+00:33:03,360 --> 00:33:05,400
+have ever imagined a sentence 
+like the one you decided, which 
+
+629
+00:33:05,400 --> 00:33:10,560
+is my software factories in 
+markdown like I if you had asked
+
+630
+00:33:10,560 --> 00:33:11,800
+me 20 years ago. 
+What the hell? 
+
+631
+00:33:11,840 --> 00:33:15,200
+I Those none of those words and 
+that and that arrangement make 
+
+632
+00:33:15,200 --> 00:33:17,160
+any sense. 
+I'm blown away by the things 
+
+633
+00:33:17,160 --> 00:33:21,000
+we're saying, I. 
+Know it's you know, early days 
+
+634
+00:33:21,000 --> 00:33:26,320
+it's a month down yeah we we we 
+the path of least resistance for
+
+635
+00:33:26,320 --> 00:33:28,600
+for my software factory was was 
+marked down. 
+
+636
+00:33:28,600 --> 00:33:32,160
+But it's it's got to move into 
+something more robust. 
+
+637
+00:33:33,120 --> 00:33:34,760
+Good for you. 
+All I'm just saying is just 
+
+638
+00:33:34,760 --> 00:33:36,600
+weird. 
+I don't imagine 25 years ago. 
+
+639
+00:33:36,600 --> 00:33:38,320
+What's a markdown? 
+Who knows right? 
+
+640
+00:33:38,320 --> 00:33:40,120
+What's a software factory? 
+What does what? 
+
+641
+00:33:40,120 --> 00:33:42,560
+What does all this mean? 
+I know the word in everything 
+
+642
+00:33:42,720 --> 00:33:44,040
+else. 
+Just a statement of like I 
+
+643
+00:33:44,040 --> 00:33:48,120
+defined process in markdown is 
+absolutely terrifying. 
+
+644
+00:33:48,200 --> 00:33:50,040
+Like it's work terrifying like, 
+like. 
+
+645
+00:33:50,040 --> 00:33:52,720
+So you define human language 
+workflow. 
+
+646
+00:33:52,960 --> 00:33:56,720
+OK, Anyway, good for you. 
+Look, I think it'll be We should
+
+647
+00:33:56,720 --> 00:33:58,240
+turn that into a once you've 
+figured. 
+
+648
+00:33:58,240 --> 00:34:00,880
+This is the other thing I think 
+like, like Bruce used to say, 
+
+649
+00:34:02,000 --> 00:34:05,320
+you know, you write it in 
+something like Python, get it 
+
+650
+00:34:05,320 --> 00:34:06,880
+right. 
+And if you really, really need 
+
+651
+00:34:06,880 --> 00:34:10,159
+to like get the performance and 
+you don't mind ossifying a 
+
+652
+00:34:10,159 --> 00:34:12,840
+little bit, turn that little 
+little tiny bit that needs to be
+
+653
+00:34:12,840 --> 00:34:15,600
+performant into performant into 
+C, right? 
+
+654
+00:34:16,199 --> 00:34:18,960
+Because you use you use Python 
+as the flexibility right and 
+
+655
+00:34:18,960 --> 00:34:22,080
+speed of iteration. 
+A lot about this, yeah, because 
+
+656
+00:34:22,199 --> 00:34:27,400
+we say performance and it means 
+a bunch of different things 
+
+657
+00:34:27,400 --> 00:34:31,880
+'cause you can say, well, I need
+an answer really fast. 
+
+658
+00:34:31,960 --> 00:34:35,600
+And that's, I mean, what I mean 
+is I have a problem that I want 
+
+659
+00:34:35,600 --> 00:34:40,040
+to solve really quickly. 
+Not it doesn't matter if the 
+
+660
+00:34:40,040 --> 00:34:45,080
+actual calculation takes long, 
+but the code needs to be quick 
+
+661
+00:34:45,080 --> 00:34:51,600
+to write versus something where 
+you say, oh, the, you know, 
+
+662
+00:34:51,600 --> 00:34:54,400
+we're dealing with massive 
+amounts of data and it has to 
+
+663
+00:34:54,400 --> 00:34:57,000
+fit in side of this amount of 
+memory, etcetera. 
+
+664
+00:34:57,240 --> 00:35:00,520
+You know, it's like there's this
+whole and we just say 
+
+665
+00:35:00,520 --> 00:35:05,200
+performance and it means a bunch
+of different things and it, you 
+
+666
+00:35:05,240 --> 00:35:07,360
+know, it depends on the problem 
+that you're trying to solve, 
+
+667
+00:35:07,360 --> 00:35:12,280
+what performance actually means.
+Yeah, well, I'm it was yours, 
+
+668
+00:35:12,520 --> 00:35:13,360
+you said it. 
+I don't know. 
+
+669
+00:35:13,360 --> 00:35:18,200
+I assumed you meant speed of 
+execution at some point, if that
+
+670
+00:35:18,200 --> 00:35:20,520
+actually was an issue. 
+But start and stay with Python 
+
+671
+00:35:20,520 --> 00:35:22,880
+until that point has ever been 
+reached, and only to the point 
+
+672
+00:35:22,880 --> 00:35:26,000
+that matter. 
+All I'm saying is prioritizing 
+
+673
+00:35:26,000 --> 00:35:27,880
+speed of iteration is is 
+valuable. 
+
+674
+00:35:27,880 --> 00:35:30,000
+So maybe starting in markdown is
+the right thing. 
+
+675
+00:35:30,200 --> 00:35:32,880
+And if you do decide you want to
+turn into something more robust 
+
+676
+00:35:32,880 --> 00:35:35,920
+or something for some definition
+of robust, then you can ossify 
+
+677
+00:35:35,920 --> 00:35:39,160
+it in the same way that Bruce 
+advocated ossifying the code 
+
+678
+00:35:39,160 --> 00:35:41,240
+into to C for just those little 
+bits. 
+
+679
+00:35:41,600 --> 00:35:44,120
+Maybe that's a natural thing. 
+We start with markdown and go to
+
+680
+00:35:44,120 --> 00:35:45,640
+Spring AI agent. 
+I don't know. 
+
+681
+00:35:45,720 --> 00:35:47,560
+I'm not comparing to Spring AI 
+agent to C by the way. 
+
+682
+00:35:47,560 --> 00:35:51,200
+I'm just saying, you know, start
+with something that is more 
+
+683
+00:35:51,200 --> 00:35:55,520
+gooey and plastic malleable. 
+Yeah, yeah. 
+
+684
+00:35:55,520 --> 00:35:58,280
+Because like when I was building
+my software factory, I didn't 
+
+685
+00:35:58,280 --> 00:36:02,200
+know what it should be. 
+I didn't know how it should work
+
+686
+00:36:02,200 --> 00:36:03,440
+and so. 
+You now, so it's just. 
+
+687
+00:36:04,280 --> 00:36:04,800
+Yeah. 
+Oh yeah. 
+
+688
+00:36:04,800 --> 00:36:09,680
+Can you tell me? 
+Yeah, yeah, totally. 
+
+689
+00:36:09,760 --> 00:36:14,360
+So, so after I, after I iterated
+on it, you know, for it, it took
+
+690
+00:36:14,360 --> 00:36:16,920
+a while to, to get the software 
+factory to the place that I 
+
+691
+00:36:16,920 --> 00:36:19,520
+wanted it to, right. 
+But then I asked the AI like, 
+
+692
+00:36:19,960 --> 00:36:22,720
+OK, what in the world have we 
+actually built here? 
+
+693
+00:36:22,960 --> 00:36:28,240
+Like, like reiterate back to me 
+how this for factory works. 
+
+694
+00:36:28,520 --> 00:36:32,240
+And so I actually have like a, a
+document in, in my GitHub for 
+
+695
+00:36:32,240 --> 00:36:34,720
+this. 
+It's James Ward is the org and 
+
+696
+00:36:34,720 --> 00:36:38,840
+then projects is the repo that 
+all this is in and so. 
+
+697
+00:36:38,840 --> 00:36:41,120
+There's a design. 
+Doc Yeah, yeah, yeah. 
+
+698
+00:36:41,280 --> 00:36:44,920
+It's all my, my, my, my. 
+Markdown is, it's public, yeah. 
+
+699
+00:36:46,280 --> 00:36:51,120
+But in there is this, this like 
+like 14 bullets that describe 
+
+700
+00:36:51,120 --> 00:36:54,160
+how my factory works and what 
+its principles are. 
+
+701
+00:36:54,520 --> 00:36:59,520
+And those, those came out of the
+iteration on the markdown and 
+
+702
+00:36:59,520 --> 00:37:02,920
+how the factory should work. 
+And so I'm working, I, I will 
+
+703
+00:37:02,920 --> 00:37:05,160
+build a version 2 of this 
+that's, that's better. 
+
+704
+00:37:05,360 --> 00:37:08,160
+But I'm going to be able to 
+point it to the design that I 
+
+705
+00:37:08,160 --> 00:37:11,840
+got to and then have it come up 
+with from that design, have it 
+
+706
+00:37:11,840 --> 00:37:13,240
+come up with something you know 
+better. 
+
+707
+00:37:13,520 --> 00:37:16,120
+Makes sense. 
+I I and The thing is, software 
+
+708
+00:37:16,120 --> 00:37:19,680
+factories are I think they're, I
+hate to say this because I'm 
+
+709
+00:37:19,680 --> 00:37:22,640
+going to arguing against myself 
+here, but I they're very 
+
+710
+00:37:22,640 --> 00:37:24,960
+personal things right, Like each
+organization has its own. 
+
+711
+00:37:25,640 --> 00:37:30,440
+That's why the software designed
+defined life cycle thing went so
+
+712
+00:37:30,440 --> 00:37:33,640
+far afield and didn't really 
+ever recover is because there is
+
+713
+00:37:33,640 --> 00:37:36,520
+no one SDLC for everybody, you 
+know, and so I'd but there are 
+
+714
+00:37:36,520 --> 00:37:38,440
+Collins. 
+I'd like to have Lego yes, and I
+
+715
+00:37:38,440 --> 00:37:40,320
+would like to have Lego bricks 
+that I can compose. 
+
+716
+00:37:40,320 --> 00:37:44,600
+You know, that's what I want is.
+And, and the reason why 
+
+717
+00:37:44,600 --> 00:37:47,680
+everyone's software factory is 
+going to be different is because
+
+718
+00:37:47,680 --> 00:37:51,320
+everyone's SDLC is different. 
+And really what the software 
+
+719
+00:37:51,320 --> 00:37:56,200
+factory is doing is, is giving 
+agents a way to participate in 
+
+720
+00:37:56,200 --> 00:37:59,680
+the SDLC. 
+And so, so that's but I but 
+
+721
+00:37:59,680 --> 00:38:02,760
+yeah, there are there are common
+primitives across software 
+
+722
+00:38:02,760 --> 00:38:06,720
+factories that can be reused and
+and patterns there. 
+
+723
+00:38:06,720 --> 00:38:09,080
+So I. 
+Couldn't agree more. 
+
+724
+00:38:09,360 --> 00:38:14,040
+Through iteration what I got to 
+and now I can rebuild rebuild 
+
+725
+00:38:14,040 --> 00:38:16,360
+all that into a more robust 
+system. 
+
+726
+00:38:17,120 --> 00:38:24,080
+So do we need a diagrammatic 
+language to design software 
+
+727
+00:38:24,080 --> 00:38:26,600
+factories? 
+I just saw one today. 
+
+728
+00:38:26,600 --> 00:38:27,280
+Oh, you did? 
+Yeah. 
+
+729
+00:38:27,280 --> 00:38:32,000
+OK, So the the O for J people 
+are working on exactly that. 
+
+730
+00:38:32,600 --> 00:38:37,200
+It's it's called the agent 
+interaction protocol or 
+
+731
+00:38:37,200 --> 00:38:40,880
+something like that. 
+And from Neo 4 J so they 
+
+732
+00:38:40,880 --> 00:38:43,440
+understand graphs. 
+So when when they showed this to
+
+733
+00:38:43,440 --> 00:38:48,240
+me today, I was like, I want to 
+use that to define the process 
+
+734
+00:38:48,240 --> 00:38:54,600
+of my software factory. 
+So that may be 1 route that I 
+
+735
+00:38:54,600 --> 00:38:56,360
+explore but but yes. 
+And. 
+
+736
+00:38:56,720 --> 00:39:01,040
+They give you these nice graphs 
+of of there's ADSL and then they
+
+737
+00:39:01,040 --> 00:39:05,440
+can render the DSL into a graph,
+a workflow graph and stuff. 
+
+738
+00:39:05,720 --> 00:39:10,600
+One of the what's the? 
+Is it AG-UI Dash protocol? 
+
+739
+00:39:11,160 --> 00:39:19,640
+No, A The acronym is AIP. 
+I see one from Microsoft. 
+
+740
+00:39:20,840 --> 00:39:24,320
+Oh, agent instruction protocol. 
+Agent instruction protocol. 
+
+741
+00:39:25,760 --> 00:39:29,520
+I don't even I what is all. 
+Like like on I don't know if 
+
+742
+00:39:29,520 --> 00:39:30,840
+they've really even announced 
+this yet. 
+
+743
+00:39:30,840 --> 00:39:33,040
+I don't know. 
+I'll have to make sure that how 
+
+744
+00:39:33,200 --> 00:39:38,640
+well they're talking about it, 
+but BIAIP graph.org is. 
+
+745
+00:39:38,960 --> 00:39:44,440
+OK, AIP graph. 
+So one of the things I just did 
+
+746
+00:39:44,440 --> 00:39:46,960
+with the Spring AI agent because
+it's you're right. 
+
+747
+00:39:46,960 --> 00:39:48,800
+I want to see what the heck I'm 
+doing here. 
+
+748
+00:39:49,240 --> 00:39:54,880
+I sent a an issue with some code
+that my my goal is to have an 
+
+749
+00:39:54,880 --> 00:39:58,880
+actuator endpoint flow that uses
+mermaid to render the graph of 
+
+750
+00:39:58,880 --> 00:40:02,840
+your let's show you a visual 
+graph out of your actual graph, 
+
+751
+00:40:02,840 --> 00:40:04,600
+right? 
+And so as like the first thing I
+
+752
+00:40:04,600 --> 00:40:06,320
+wrote is like, well, I, I know 
+what I need from this. 
+
+753
+00:40:06,320 --> 00:40:09,880
+I my Java coded and my Kotlin 
+code, by the way, the Kotlin DSL
+
+754
+00:40:10,240 --> 00:40:14,680
+so much more yeah, expressive, 
+right, Because you have a 
+
+755
+00:40:14,680 --> 00:40:19,360
+postfix invocation style. 
+So you can say X dot dot dot 
+
+756
+00:40:19,640 --> 00:40:22,440
+sequencing or whatever like you 
+can actually have nice. 
+
+757
+00:40:22,840 --> 00:40:25,080
+Sentences that describe the 
+graph in Java. 
+
+758
+00:40:25,280 --> 00:40:29,400
+It's not hard to grok what's 
+going on, but it's definitely 
+
+759
+00:40:29,400 --> 00:40:33,120
+not English or, you know, human 
+language Kotlin. 
+
+760
+00:40:33,880 --> 00:40:36,200
+Gives you a nice DSL for that. 
+Well, that's cool, because in 
+
+761
+00:40:36,200 --> 00:40:38,400
+Spring out you can use Java or 
+Kotlin, you know. 
+
+762
+00:40:38,920 --> 00:40:41,320
+But we have ADSL for Kotlin. 
+It's, yeah, exactly. 
+
+763
+00:40:41,320 --> 00:40:44,040
+It's like, well, one of the nice
+things about having the 
+
+764
+00:40:44,440 --> 00:40:46,560
+Sebastian and the Coup team 
+working together. 
+
+765
+00:40:47,080 --> 00:40:49,400
+Yeah. 
+Kotlin is not a second classic 
+
+766
+00:40:49,400 --> 00:40:54,640
+band. 
+Yeah, Speaking of Sebastian, I 
+
+767
+00:40:54,640 --> 00:40:57,960
+want to talk about this is going
+to be another little tangent, 
+
+768
+00:40:57,960 --> 00:41:02,800
+but I'm, I'm very excited that 
+that you all are driving the new
+
+769
+00:41:02,800 --> 00:41:06,680
+like reactive protocol stuff 
+that will be used for Mt. 
+
+770
+00:41:07,720 --> 00:41:11,880
+Yeah, I, I this is kind of in 
+the weeds, but, but I think it's
+
+771
+00:41:11,880 --> 00:41:14,200
+really cool that you all tackle 
+this because it's some hard 
+
+772
+00:41:14,200 --> 00:41:15,920
+problems. 
+But but tell us what what the 
+
+773
+00:41:15,920 --> 00:41:17,920
+stream source stuff is all 
+about. 
+
+774
+00:41:18,800 --> 00:41:21,960
+OK, Oh, I'm so glad you asked. 
+This is my this is my Christmas 
+
+775
+00:41:22,880 --> 00:41:27,520
+joy. 
+OK, so there is no, this is not 
+
+776
+00:41:27,600 --> 00:41:29,520
+I mean, this is going to I know 
+what people are going to say. 
+
+777
+00:41:29,520 --> 00:41:32,920
+I'm going to claim. 
+Claim is there's no good way to 
+
+778
+00:41:32,920 --> 00:41:40,200
+model streaming data in the JDK 
+Counterclaim there is Java util 
+
+779
+00:41:40,200 --> 00:41:45,040
+flow dot asterisk and flow wraps
+the reactive types. 
+
+780
+00:41:45,320 --> 00:41:49,400
+And so I now modify my original 
+claim which is there's no non 
+
+781
+00:41:49,400 --> 00:41:54,680
+reactive way to model streaming 
+data like service and events or 
+
+782
+00:41:54,680 --> 00:41:58,320
+tokens coming out of a model or 
+you know, anything that has like
+
+783
+00:41:58,720 --> 00:42:01,480
+a stock ticker feed, anything 
+where it's an ongoing infinite 
+
+784
+00:42:01,480 --> 00:42:04,360
+stream of data. 
+There's no JDK type that models 
+
+785
+00:42:04,360 --> 00:42:07,520
+that elegantly, that doesn't 
+look like reactive programming, 
+
+786
+00:42:07,600 --> 00:42:10,040
+right? 
+And I like reactive programming.
+
+787
+00:42:10,040 --> 00:42:12,840
+I wrote a whole book about it. 
+But you know, if you're not 
+
+788
+00:42:12,840 --> 00:42:15,320
+doing functional style 
+programming, reactive isn't 
+
+789
+00:42:15,320 --> 00:42:18,880
+going to feel. 
+When I say function, I mean, you
+
+790
+00:42:18,880 --> 00:42:22,760
+know, the deferred days 
+evaluated pipelines of data 
+
+791
+00:42:22,760 --> 00:42:25,000
+transformations. 
+And so unless you're doing that,
+
+792
+00:42:25,000 --> 00:42:27,440
+it's not going to feel 
+copacetic, it's not going to 
+
+793
+00:42:27,440 --> 00:42:30,360
+feel nice, so. 
+This is a fun, a fun thing. 
+
+794
+00:42:31,000 --> 00:42:34,560
+You and I. 
+You and I spent years trying to 
+
+795
+00:42:34,560 --> 00:42:36,880
+get people to do reactive 
+programming. 
+
+796
+00:42:37,080 --> 00:42:40,200
+Years like literally like like. 
+Some success. 
+
+797
+00:42:40,680 --> 00:42:45,680
+Some success, but I would say 
+generally not a lot of success. 
+
+798
+00:42:46,080 --> 00:42:48,520
+Not a lot. 
+Of because because it was hard 
+
+799
+00:42:48,640 --> 00:42:50,160
+to do well, but. 
+And. 
+
+800
+00:42:51,200 --> 00:42:53,400
+Yeah. 
+And it was hard to do. 
+
+801
+00:42:54,640 --> 00:42:58,640
+People were like, like why? 
+Why can't my runtime just do 
+
+802
+00:42:58,840 --> 00:43:00,760
+have those efficiencies built 
+into it? 
+
+803
+00:43:01,320 --> 00:43:06,560
+And so Tadaa Loom gave us those 
+efficiencies to be able to to 
+
+804
+00:43:06,640 --> 00:43:09,760
+get all get all the benefits of 
+reactive programming without 
+
+805
+00:43:09,760 --> 00:43:12,640
+having to actually write things 
+in a reactive way. 
+
+806
+00:43:13,120 --> 00:43:15,920
+And so, yeah, so continue from 
+there. 
+
+807
+00:43:16,760 --> 00:43:19,800
+Well, I, so I'm going to say 
+like the people that needed 
+
+808
+00:43:19,800 --> 00:43:24,040
+reactive programming, they 100% 
+of them are happy with what they
+
+809
+00:43:24,040 --> 00:43:27,040
+got that that needed it. 
+The ones that like, Oh, I need 
+
+810
+00:43:27,040 --> 00:43:28,600
+this use case. 
+And we said, Oh, well, here it 
+
+811
+00:43:28,600 --> 00:43:29,720
+is. 
+And they're like, oh, thank you.
+
+812
+00:43:29,960 --> 00:43:35,360
+But that was 2017. 
+Fast forward 2025 or yeah, 
+
+813
+00:43:35,360 --> 00:43:39,080
+20/25/2024 here we are finally, 
+Project Bloom is available on 
+
+814
+00:43:39,080 --> 00:43:41,440
+the JDK. 
+And so there's several use cases
+
+815
+00:43:41,440 --> 00:43:43,720
+for which Reactive was great in 
+2017. 
+
+816
+00:43:43,920 --> 00:43:46,040
+And you know, slowly but 
+steadily, some of those use 
+
+817
+00:43:46,040 --> 00:43:48,760
+cases have been sort of moving 
+from one column to the other. 
+
+818
+00:43:48,760 --> 00:43:51,160
+They're well served, well served
+in either camp. 
+
+819
+00:43:51,560 --> 00:43:54,720
+One of which is, hey, I want to 
+make the best use of the 
+
+820
+00:43:54,800 --> 00:43:57,160
+precious few operating system 
+threads that I've got. 
+
+821
+00:43:57,320 --> 00:43:59,320
+Reactive or virtual threads. 
+Same, same. 
+
+822
+00:43:59,800 --> 00:44:04,360
+I need a way to orchestrate 
+multiple sort of threads in a 
+
+823
+00:44:04,360 --> 00:44:06,480
+nice consistent way. 
+Recently with structured 
+
+824
+00:44:06,480 --> 00:44:08,680
+concurrency. 
+That's, that's almost here. 
+
+825
+00:44:08,760 --> 00:44:11,000
+That's almost the same, same 
+situation. 
+
+826
+00:44:11,280 --> 00:44:14,640
+I need a nice way to propagate 
+data across multiple threads. 
+
+827
+00:44:15,080 --> 00:44:17,920
+I've, I've got, you know, 
+context in reactive, we've got 
+
+828
+00:44:17,920 --> 00:44:19,400
+scope values now, so that's 
+better. 
+
+829
+00:44:19,640 --> 00:44:22,200
+But the one thing we just, 
+there's not a solution and 
+
+830
+00:44:22,200 --> 00:44:25,760
+there's not even a promise of a 
+solution is how do I model a 
+
+831
+00:44:25,760 --> 00:44:29,280
+stream? 
+Like how do I model an ongoing 
+
+832
+00:44:29,400 --> 00:44:32,600
+asynchronous stream of data? 
+There's just no nice way to do 
+
+833
+00:44:32,600 --> 00:44:36,320
+that in the JDK. 
+And, and so we said for lunch 
+
+834
+00:44:36,320 --> 00:44:40,080
+time, if you're using like an 
+AI, if you're using statue BT or
+
+835
+00:44:40,080 --> 00:44:43,680
+whatever bedrock, you type in a 
+prompt and it, it, it streams 
+
+836
+00:44:43,680 --> 00:44:46,800
+one word at a time, 1 token at a
+time, it streams the result. 
+
+837
+00:44:46,920 --> 00:44:49,600
+That's not something they're 
+doing as a special effect for 
+
+838
+00:44:49,600 --> 00:44:51,880
+the, for the client. 
+It's, that's how the models 
+
+839
+00:44:51,880 --> 00:44:53,600
+work. 
+They give you 1 token at a time 
+
+840
+00:44:54,000 --> 00:44:57,720
+in a stream. 
+And so to model that is weird on
+
+841
+00:44:57,720 --> 00:44:59,640
+the GAVM because there's no 
+natural type for that. 
+
+842
+00:44:59,800 --> 00:45:03,040
+So we use reactive types. 
+But then people browsed rightly 
+
+843
+00:45:03,040 --> 00:45:09,280
+so that, that this is a, a, a 
+non natural way to think about 
+
+844
+00:45:09,920 --> 00:45:12,680
+because I'm, I'm in an otherwise
+non reactive application. 
+
+845
+00:45:13,000 --> 00:45:16,160
+And now I'm using this one, 
+though one, this one case of 
+
+846
+00:45:16,160 --> 00:45:19,080
+streaming and values back that 
+has to, I have to dip into this 
+
+847
+00:45:19,080 --> 00:45:21,800
+reactive type. 
+And so how do we get the 
+
+848
+00:45:21,800 --> 00:45:25,360
+ergonomics of virtual threads, 
+the sort of linearity of, hey, 
+
+849
+00:45:25,360 --> 00:45:26,960
+this is step one, Step 2, Step 
+3. 
+
+850
+00:45:27,120 --> 00:45:30,640
+And they happen in a sequence 
+and I can debug it and I can put
+
+851
+00:45:31,000 --> 00:45:33,560
+break points and all that. 
+How do I get that sort of that, 
+
+852
+00:45:33,560 --> 00:45:38,000
+that ergonomics without having 
+to, you know, while using 
+
+853
+00:45:38,000 --> 00:45:40,200
+virtual threads, right? 
+And there's no great answer. 
+
+854
+00:45:40,200 --> 00:45:42,800
+But now we have this new thing 
+called stream source. 
+
+855
+00:45:43,120 --> 00:45:46,720
+And so whereas reactive 
+programming is very much a push 
+
+856
+00:45:46,720 --> 00:45:49,280
+based approach, right? 
+I register a declarative 
+
+857
+00:45:49,280 --> 00:45:53,120
+pipeline of data transformations
+and they get invoked only when 
+
+858
+00:45:53,120 --> 00:45:55,440
+there's something for me to do. 
+And who knows when it's 
+
+859
+00:45:55,440 --> 00:45:57,720
+asynchronous as in the future, 
+it might be at a completely 
+
+860
+00:45:57,720 --> 00:45:59,720
+different thread that's push 
+based. 
+
+861
+00:45:59,920 --> 00:46:02,000
+Instead, I want to work kind of 
+like an iterator. 
+
+862
+00:46:02,360 --> 00:46:04,400
+I want pull based. 
+I want to be able to say I'm 
+
+863
+00:46:04,400 --> 00:46:09,440
+online the stream when it's 
+available, my variable equals 
+
+864
+00:46:09,560 --> 00:46:11,440
+whatever was the next item in 
+the stream. 
+
+865
+00:46:11,640 --> 00:46:14,400
+I go to line 2, my variable 
+equals the second item and so on
+
+866
+00:46:14,400 --> 00:46:16,200
+right through the loop and so 
+on. 
+
+867
+00:46:16,200 --> 00:46:18,640
+Like an iterator and. 
+And have it, you know, have it 
+
+868
+00:46:18,640 --> 00:46:22,040
+work on Loom so that you get all
+the virtual thread benefits 
+
+869
+00:46:22,040 --> 00:46:23,360
+there as well. 
+Well, Loom is. 
+
+870
+00:46:23,360 --> 00:46:24,840
+What makes it possible? 
+Because what you're doing is 
+
+871
+00:46:24,840 --> 00:46:27,760
+you're blocking, but who cares? 
+It's cheap to block now and it's
+
+872
+00:46:27,760 --> 00:46:29,720
+like I just I just get to that 
+line. 
+
+873
+00:46:29,720 --> 00:46:31,000
+I'm. 
+Blocking doesn't mean blocking 
+
+874
+00:46:31,000 --> 00:46:32,480
+the thread. 
+Yeah, and loom, right? 
+
+875
+00:46:32,680 --> 00:46:35,600
+Yeah, I'm just blocking. 
+Yeah, yeah, right. 
+
+876
+00:46:35,840 --> 00:46:40,200
+So we created this, we created 
+this pull based streaming data 
+
+877
+00:46:40,200 --> 00:46:46,080
+structure and Spring AI agent is
+rebased on that already, right. 
+
+878
+00:46:46,360 --> 00:46:50,200
+So you can ask Spring AI Agent 
+for events that are coming out 
+
+879
+00:46:50,200 --> 00:46:53,920
+of the model as it's working 
+like the what the model failed 
+
+880
+00:46:54,480 --> 00:46:57,640
+runs, agent stopped, agent 
+started all these events, you 
+
+881
+00:46:57,640 --> 00:47:00,360
+can stream them through the 
+stream source, right? 
+
+882
+00:47:00,360 --> 00:47:02,800
+You can iterate through it in a 
+separate thread or the same one 
+
+883
+00:47:02,800 --> 00:47:06,440
+or whatever. 
+And and similarly the output of 
+
+884
+00:47:06,440 --> 00:47:10,040
+the models like you, you can 
+imagine the MCPSTK that there's 
+
+885
+00:47:10,040 --> 00:47:13,480
+a situation there where we have 
+to use reactor types and there's
+
+886
+00:47:13,480 --> 00:47:17,280
+been, you know, some. 
+Top of debates around around 
+
+887
+00:47:17,280 --> 00:47:18,920
+right? 
+Why are Why are you taking a 
+
+888
+00:47:18,920 --> 00:47:21,600
+dependency on on a reactor? 
+Reactor. 
+
+889
+00:47:21,600 --> 00:47:23,960
+Right. 
+Yeah, there's, hey, if we had 
+
+890
+00:47:23,960 --> 00:47:27,080
+something we could use that is 
+sort of neutral ground, we 
+
+891
+00:47:27,080 --> 00:47:28,560
+would. 
+There's just nothing in the JDK.
+
+892
+00:47:28,560 --> 00:47:32,000
+So this library, this new stream
+source library is a library from
+
+893
+00:47:32,000 --> 00:47:34,400
+the Spring team, but it does not
+depend on Spring. 
+
+894
+00:47:34,920 --> 00:47:37,360
+It's like Reactor or Micrometer 
+or these other libraries that we
+
+895
+00:47:37,360 --> 00:47:40,320
+have built and open sourced and 
+made for people out in the 
+
+896
+00:47:40,320 --> 00:47:42,040
+world. 
+We expect others to consume it 
+
+897
+00:47:42,040 --> 00:47:43,520
+no problem. 
+It's but it's got a different 
+
+898
+00:47:43,520 --> 00:47:45,360
+namespace. 
+Instead of saying org dot Spring
+
+899
+00:47:45,360 --> 00:47:47,760
+Framework dot block, it says IO 
+dot spring. 
+
+900
+00:47:48,120 --> 00:47:51,760
+And the intent is hopefully for 
+this to land in the JDK at some 
+
+901
+00:47:51,760 --> 00:47:53,400
+point. 
+We don't want this library. 
+
+902
+00:47:53,400 --> 00:47:55,280
+We, we, we, we want it to be 
+there. 
+
+903
+00:47:55,320 --> 00:47:57,520
+We need it. 
+The world needs it, others need 
+
+904
+00:47:57,520 --> 00:48:00,680
+it, but we don't. 
+The goal is that it's not a 
+
+905
+00:48:00,680 --> 00:48:02,840
+thing that we maintain, you 
+know, in 10 years. 
+
+906
+00:48:04,200 --> 00:48:06,680
+And so we built in a way that 
+it's like it's clearly from 
+
+907
+00:48:06,680 --> 00:48:11,000
+Spring, but it's not a Spring 
+project as and you don't need 
+
+908
+00:48:11,000 --> 00:48:14,080
+Spring to use it. 
+It's the only, only dependency 
+
+909
+00:48:14,320 --> 00:48:18,120
+is. 
+I think they specify null 
+
+910
+00:48:18,120 --> 00:48:22,200
+ability stuff, right? 
+Yeah, I'm really. 
+
+911
+00:48:22,200 --> 00:48:29,200
+So so now the new the new Java 
+MCPSDK is is now built on top of
+
+912
+00:48:29,200 --> 00:48:31,560
+that as well. 
+Not, I don't know if it's done 
+
+913
+00:48:31,560 --> 00:48:33,080
+already or if that's the goal. 
+I don't know. 
+
+914
+00:48:33,160 --> 00:48:36,160
+I'm not going to. 
+I, I can't speak to that because
+
+915
+00:48:36,160 --> 00:48:38,800
+I haven't actually looked, but I
+think that would be a natural 
+
+916
+00:48:38,800 --> 00:48:40,880
+sort of use case, wouldn't it? 
+Yeah. 
+
+917
+00:48:41,960 --> 00:48:48,160
+And so we had this weird split 
+between, between the like Spring
+
+918
+00:48:48,160 --> 00:48:50,320
+web world and the Spring Web 
+Flux world. 
+
+919
+00:48:50,320 --> 00:48:52,360
+And it's like, if you want to be
+reactive, then you got to use 
+
+920
+00:48:52,360 --> 00:48:53,960
+web Flux. 
+And it's like a whole different 
+
+921
+00:48:53,960 --> 00:48:56,680
+web, you know, Http://handling 
+stack. 
+
+922
+00:48:57,040 --> 00:49:01,640
+And so this enables the, the 
+opportunity down the road to, to
+
+923
+00:49:01,680 --> 00:49:05,000
+not have that pain anymore. 
+It's like, let's just assume 
+
+924
+00:49:05,000 --> 00:49:08,320
+that people want to do stream 
+handling, they want to do it 
+
+925
+00:49:08,320 --> 00:49:10,960
+efficiently on the JVM. 
+They want to use virtual threads
+
+926
+00:49:10,960 --> 00:49:14,920
+and Loom and they want one API, 
+you know, to be able to do all 
+
+927
+00:49:14,920 --> 00:49:17,680
+that across all the different 
+streaming services. 
+
+928
+00:49:18,040 --> 00:49:23,000
+And so there's this, this 
+potential consolidation around 
+
+929
+00:49:23,000 --> 00:49:25,720
+the the complexities of of all 
+this at some point, right? 
+
+930
+00:49:26,160 --> 00:49:30,680
+We've we've had good support in 
+OK, so we've always said that 
+
+931
+00:49:30,680 --> 00:49:32,760
+the reactive stuff is going to 
+be the minority, but for those 
+
+932
+00:49:32,760 --> 00:49:35,720
+that need it. 
+But there's always all the use 
+
+933
+00:49:35,720 --> 00:49:38,480
+case of, hey, I've got a Spring 
+in out there blocking thread 
+
+934
+00:49:38,480 --> 00:49:41,600
+based, non reactive Spring MVC 
+based application. 
+
+935
+00:49:41,600 --> 00:49:45,440
+It's a web endpoint and on the 
+rarest of occasions I might need
+
+936
+00:49:45,440 --> 00:49:48,600
+to model streaming data like 
+service and events and there's 
+
+937
+00:49:48,600 --> 00:49:49,800
+no built in type. 
+So how do I do that? 
+
+938
+00:49:49,800 --> 00:49:54,040
+Well, we've long since supported
+using a reactive type in that 
+
+939
+00:49:54,040 --> 00:49:57,040
+one controller handler method. 
+I can return a reactive 
+
+940
+00:49:57,400 --> 00:50:00,440
+publisher of a stream. 
+And I I reckon we're going to do
+
+941
+00:50:00,440 --> 00:50:01,640
+the same for the stream source 
+stuff. 
+
+942
+00:50:01,880 --> 00:50:06,760
+The goal is to have official 
+support in Spring Framework to 
+
+943
+00:50:06,840 --> 00:50:10,480
+consume and to surface these 
+stream source types in November 
+
+944
+00:50:10,480 --> 00:50:12,760
+of next year. 
+So a year from now, 911 months 
+
+945
+00:50:13,280 --> 00:50:15,360
+in the GA version, right? 
+And that will start taking out 
+
+946
+00:50:15,360 --> 00:50:18,040
+in in early release versions 
+long before that. 
+
+947
+00:50:19,560 --> 00:50:22,200
+In the meantime, a question 
+people ask is, hey, I want to 
+
+948
+00:50:22,200 --> 00:50:28,200
+consume these streaming values 
+from my blocking IO stack. 
+
+949
+00:50:28,200 --> 00:50:31,880
+I want to use the REST client to
+call this web web endpoint 
+
+950
+00:50:32,000 --> 00:50:33,960
+that's returning a service admin
+stream. 
+
+951
+00:50:34,560 --> 00:50:36,400
+Well, now you can. 
+There's already an integration 
+
+952
+00:50:36,400 --> 00:50:39,400
+on the stream source library 
+that you can use to plug into 
+
+953
+00:50:39,400 --> 00:50:43,440
+the REST client and get a stream
+back that is not reactive, you 
+
+954
+00:50:43,440 --> 00:50:45,960
+know, Yeah, it's it's small 
+things, but I'll take it. 
+
+955
+00:50:45,960 --> 00:50:48,400
+This is how you make the world 
+go round. 
+
+956
+00:50:49,520 --> 00:50:52,640
+You know, a lot of like, like 
+good foundational things that 
+
+957
+00:50:52,640 --> 00:50:58,080
+are that are being, you know, 
+improved and in some ways that 
+
+958
+00:50:58,080 --> 00:51:00,880
+will have a lot of benefits 
+downstream. 
+
+959
+00:51:01,080 --> 00:51:03,760
+So I'll sell. 
+That's good stuff. 
+
+960
+00:51:04,680 --> 00:51:08,160
+Was was our friend Victor Klang 
+involved in the design of that? 
+
+961
+00:51:08,160 --> 00:51:10,960
+Because I think he's probably 
+built, he's maybe the person 
+
+962
+00:51:10,960 --> 00:51:14,720
+that's built the most stream 
+oriented APIs on the planet, you
+
+963
+00:51:14,720 --> 00:51:16,600
+know? 
+Yeah, this isn't. 
+
+964
+00:51:17,080 --> 00:51:19,200
+This isn't. 
+I mean, he already built the 
+
+965
+00:51:19,200 --> 00:51:22,720
+best API for that, right? 
+He helped build directive stream
+
+966
+00:51:22,720 --> 00:51:26,840
+stuff. 
+This is a I'm sure we borrowed 
+
+967
+00:51:26,840 --> 00:51:29,800
+lessons from our experience with
+the Reactive and his experience 
+
+968
+00:51:29,800 --> 00:51:31,240
+there. 
+But yeah, I don't know that he 
+
+969
+00:51:31,240 --> 00:51:33,200
+had anything to do with the 
+stream source. 
+
+970
+00:51:33,520 --> 00:51:35,320
+But you know, he's a Java 
+architect. 
+
+971
+00:51:35,320 --> 00:51:37,200
+He's all about the virtual 
+threads these days, I reckon. 
+
+972
+00:51:37,480 --> 00:51:41,200
+I imagine he's probably got. 
+I imagine he's going to probably
+
+973
+00:51:41,200 --> 00:51:43,600
+appreciate what we've done. 
+If I haven't even asked him, I 
+
+974
+00:51:43,600 --> 00:51:46,600
+shouldn't message him. 
+Yeah, we'll reach out to Victor,
+
+975
+00:51:48,000 --> 00:51:51,800
+of course. 
+What what did we, what did we 
+
+976
+00:51:51,800 --> 00:51:54,120
+miss? 
+What haven't we touched on yet 
+
+977
+00:51:54,120 --> 00:51:58,480
+here? 
+It's I, what are your, you know,
+
+978
+00:51:59,200 --> 00:52:01,000
+New Year's resolutions? 
+I always wonder about this. 
+
+979
+00:52:01,280 --> 00:52:03,200
+I know what mine is. 
+Spring agent. 
+
+980
+00:52:03,200 --> 00:52:04,480
+I'm going to be talking about it
+everywhere. 
+
+981
+00:52:05,360 --> 00:52:08,280
+Nice. 
+Yeah, New Year's. 
+
+982
+00:52:09,120 --> 00:52:13,040
+Haven't thought about it yet. 
+I guess one of them is going to 
+
+983
+00:52:13,040 --> 00:52:16,720
+be to rewrite my software 
+factory and something better so.
+
+984
+00:52:17,600 --> 00:52:19,760
+And we can write that book 
+finally and finish it now that 
+
+985
+00:52:19,760 --> 00:52:22,720
+we have the agent. 
+We also, we should mention we, 
+
+986
+00:52:22,840 --> 00:52:25,640
+Josh and I, that actually I'm, 
+I'm in, that's not even a New 
+
+987
+00:52:25,640 --> 00:52:28,440
+Year's resolution because I 
+intend to get it done by, by the
+
+988
+00:52:28,440 --> 00:52:29,920
+end of this year. 
+I've got. 
+
+989
+00:52:29,920 --> 00:52:31,920
+You know a. 
+Couple a couple slow weeks here 
+
+990
+00:52:31,920 --> 00:52:35,520
+at the end of the year and 
+Spring AI getting our spring AI 
+
+991
+00:52:35,520 --> 00:52:38,000
+book done is that's top of my 
+list. 
+
+992
+00:52:38,000 --> 00:52:38,880
+Huge. 
+I'm with. 
+
+993
+00:52:38,960 --> 00:52:41,240
+You how are you distributing 
+that? 
+
+994
+00:52:42,720 --> 00:52:46,600
+It'll be a lean pub book and 
+then of course, this is plugged 
+
+995
+00:52:46,600 --> 00:52:49,880
+into the tool books for the MCP 
+server. 
+
+996
+00:52:49,880 --> 00:52:53,360
+So we'll be able to people will 
+be able to give the book to 
+
+997
+00:52:53,360 --> 00:52:57,240
+their AI through MCP. 
+And so that'll be all in place 
+
+998
+00:52:57,240 --> 00:52:59,840
+as well because we set all up 
+for the effect oriented 
+
+999
+00:52:59,840 --> 00:53:02,680
+programming book and you're 
+thinking on Python book. 
+
+1000
+00:53:03,320 --> 00:53:06,760
+Those are both on the the tool 
+books currently. 
+
+1001
+00:53:06,760 --> 00:53:09,600
+So we'll get the Spring AI one 
+there and we need to get your 
+
+1002
+00:53:09,600 --> 00:53:11,400
+Spring Security one up there, 
+so. 
+
+1003
+00:53:11,840 --> 00:53:14,200
+Yes, please, if you got some 
+time this week and maybe we can 
+
+1004
+00:53:14,200 --> 00:53:17,680
+hang out for a minute and get 
+that working, that'd be great. 
+
+1005
+00:53:17,680 --> 00:53:19,560
+I'm I'm really excited now that 
+we've got this because the 
+
+1006
+00:53:19,560 --> 00:53:21,480
+spring AI agent stuff. 
+I just wanted to see what that 
+
+1007
+00:53:21,480 --> 00:53:23,360
+looked like. 
+I wanted to be able to touch it 
+
+1008
+00:53:23,360 --> 00:53:26,080
+and write code with it and feel 
+it and oh, it feels so much 
+
+1009
+00:53:26,080 --> 00:53:28,920
+better now. 
+Like I I that doesn't there. 
+
+1010
+00:53:28,960 --> 00:53:32,040
+The the parity gap is gone right
+now. 
+
+1011
+00:53:32,040 --> 00:53:34,640
+It's like Spring AI had the 
+richest foundation, but it 
+
+1012
+00:53:34,640 --> 00:53:37,280
+didn't solve that one. 
+That one check box was missing. 
+
+1013
+00:53:38,920 --> 00:53:41,200
+So happy. 
+So it's so satisfying. 
+
+1014
+00:53:41,400 --> 00:53:43,680
+You know, I, I've started to, 
+I've made a terrible mistake. 
+
+1015
+00:53:43,680 --> 00:53:48,040
+I'm on a diet and I hate 
+everything about diets, 
+
+1016
+00:53:48,240 --> 00:53:53,240
+everything, everything about it 
+because the, the, the, the, the 
+
+1017
+00:53:53,280 --> 00:53:57,160
+net, the pessimists perspective 
+is, Hey, I am not good enough, 
+
+1018
+00:53:57,160 --> 00:53:59,840
+so I need to fix it. 
+The optimists perspective is, 
+
+1019
+00:53:59,840 --> 00:54:03,360
+hey, I'm pretty great, but I can
+be better, you know, and either 
+
+1020
+00:54:03,360 --> 00:54:07,520
+way, I hate having to sit in 
+that self doubting sandwich 
+
+1021
+00:54:07,520 --> 00:54:09,400
+there. 
+So I so I'm going to die. 
+
+1022
+00:54:09,400 --> 00:54:12,440
+It's gone well, but I'm going to
+you know, I'm going to start, 
+
+1023
+00:54:12,440 --> 00:54:16,280
+I'm going to start the new year 
+at in fighting at my fighting 
+
+1024
+00:54:16,280 --> 00:54:18,840
+weight and and I'm going to 
+start the new year with a nice 
+
+1025
+00:54:19,480 --> 00:54:23,080
+modernized stack. 
+You know, I feel like I'm going 
+
+1026
+00:54:23,080 --> 00:54:25,280
+to the new year. 
+It's been a long road to get 
+
+1027
+00:54:25,280 --> 00:54:26,160
+here. 
+So I guess what I'm trying to 
+
+1028
+00:54:26,160 --> 00:54:27,360
+say, but we've earned. 
+It's going to be a great 
+
+1029
+00:54:27,360 --> 00:54:30,960
+January. 
+How have you used AI to help 
+
+1030
+00:54:30,960 --> 00:54:34,600
+with your diet? 
+Yes, because like, OK, do you 
+
+1031
+00:54:34,600 --> 00:54:39,760
+know, I used to do, like I never
+did Weight Watchers, but one of 
+
+1032
+00:54:39,760 --> 00:54:41,840
+the things that they have is 
+those Weight Watchers books, 
+
+1033
+00:54:42,080 --> 00:54:43,680
+right? 
+You can carry them, right? 
+
+1034
+00:54:43,680 --> 00:54:47,000
+And whenever you're at the 
+grocery store, you can like flip
+
+1035
+00:54:47,000 --> 00:54:48,400
+through the pages and say, oh, 
+is this? 
+
+1036
+00:54:48,600 --> 00:54:50,760
+And you're literally you're, 
+you're just checking everything 
+
+1037
+00:54:50,760 --> 00:54:54,200
+you eat. 
+Now I can just reach my, I've 
+
+1038
+00:54:54,200 --> 00:54:55,960
+got like 10 different models in 
+my pocket, right? 
+
+1039
+00:54:55,960 --> 00:54:59,080
+I'm, you know, I'm there's no 
+reason for me to ever doubt 
+
+1040
+00:54:59,080 --> 00:55:01,120
+whether what I'm about to eat is
+going to throw me off my diet or
+
+1041
+00:55:01,120 --> 00:55:03,080
+not. 
+So that's been Part 1. 
+
+1042
+00:55:03,200 --> 00:55:08,280
+And then Part 2 is I enjoy an 
+occasional cocktail. 
+
+1043
+00:55:08,560 --> 00:55:11,680
+OK, it's a, it's one of my few 
+vices. 
+
+1044
+00:55:12,840 --> 00:55:16,480
+I've never done PHP. 
+OK, I I like, but I do love an 
+
+1045
+00:55:16,480 --> 00:55:21,080
+occasional cocktail and that's a
+really hard thing to enjoy on a 
+
+1046
+00:55:21,080 --> 00:55:21,840
+diet. 
+Turns out. 
+
+1047
+00:55:22,400 --> 00:55:27,440
+And I discovered, thanks to the 
+magic of AI, some ways to 
+
+1048
+00:55:27,440 --> 00:55:30,240
+occasion like I get because the 
+problem with alcohol is that 
+
+1049
+00:55:30,240 --> 00:55:34,600
+when you get, when you, when you
+drink alcohol, your body all 
+
+1050
+00:55:34,600 --> 00:55:36,840
+hands on deck. 
+The job number 1 is to get it 
+
+1051
+00:55:36,840 --> 00:55:39,160
+out of your system. 
+So everything else takes a 
+
+1052
+00:55:39,160 --> 00:55:42,760
+backseat, including burning fat.
+The, the function of the kidney,
+
+1053
+00:55:42,920 --> 00:55:44,840
+sorry, the liver to, to burn fat
+and all that. 
+
+1054
+00:55:45,000 --> 00:55:49,120
+That stops if job number one, 
+the process has been nice. 
+
+1055
+00:55:49,600 --> 00:55:51,760
+The job number 1 is to get 
+alcohol out of your body because
+
+1056
+00:55:51,760 --> 00:55:54,640
+there's no business being there.
+And so when you're in a diet, 
+
+1057
+00:55:55,080 --> 00:55:58,720
+drinking alcohol like whiskey, 
+it doesn't give you fat, doesn't
+
+1058
+00:55:58,720 --> 00:56:00,520
+give you sugar. 
+There's no it's it's actually 
+
+1059
+00:56:00,520 --> 00:56:05,600
+fine from the like staying in 
+the diet mode, but it slows, you
+
+1060
+00:56:05,600 --> 00:56:07,280
+know, for a day part is. 
+Is. 
+
+1061
+00:56:07,800 --> 00:56:10,240
+Yeah, it plateaus, right? 
+You don't you're not losing 
+
+1062
+00:56:10,240 --> 00:56:11,720
+weight. 
+So that one day, so it's it sets
+
+1063
+00:56:11,720 --> 00:56:12,880
+you back, but it doesn't set 
+you. 
+
+1064
+00:56:13,160 --> 00:56:14,880
+It doesn't reverse your privacy.
+It just slows it. 
+
+1065
+00:56:15,480 --> 00:56:18,600
+And so obviously I knew that, 
+but that involves like I don't 
+
+1066
+00:56:18,600 --> 00:56:19,920
+drink whiskey like it's 
+straight. 
+
+1067
+00:56:19,920 --> 00:56:22,200
+I would never right. 
+And, and young people, by the 
+
+1068
+00:56:22,200 --> 00:56:25,440
+way, you should never drink. 
+Don't, don't do this at all. 
+
+1069
+00:56:25,440 --> 00:56:28,200
+But what I'm saying is on 
+occasion, I still wanted to have
+
+1070
+00:56:28,200 --> 00:56:31,600
+an just on the rest of occasion,
+I want to add a, a cocktail. 
+
+1071
+00:56:31,760 --> 00:56:36,680
+And so you can actually do I did
+you know, you can muddle stevia 
+
+1072
+00:56:36,680 --> 00:56:41,040
+packets and use that in lieu of 
+like simple syrup or whatever. 
+
+1073
+00:56:41,600 --> 00:56:43,760
+And so for an old fashioned 
+bitters, whiskey and a little 
+
+1074
+00:56:43,760 --> 00:56:47,080
+bit of stevia, just a like a 
+smidgen, just the tiniest. 
+
+1075
+00:56:47,840 --> 00:56:49,920
+First of all, actually, I mean, 
+I'm not even kidding. 
+
+1076
+00:56:49,920 --> 00:56:55,440
+We're talking about like a 12th 
+of your pinky and stevia muddle 
+
+1077
+00:56:55,440 --> 00:56:58,400
+that make it watery and then 
+pour that in the cocktail. 
+
+1078
+00:56:58,680 --> 00:57:00,760
+It tastes sweeter than any old 
+fashioned you've ever had. 
+
+1079
+00:57:01,440 --> 00:57:04,440
+And you know, because I'm on the
+diet, I I, I really don't have 
+
+1080
+00:57:04,440 --> 00:57:06,840
+any tolerance at all. 
+So I can have one and go to bed.
+
+1081
+00:57:06,840 --> 00:57:09,480
+You know, I'm it's been great, 
+though, because it it gives us 
+
+1082
+00:57:09,480 --> 00:57:12,280
+some of the humanity back to my 
+life, you know, like a the. 
+
+1083
+00:57:12,600 --> 00:57:16,080
+AI helped you figure out a way 
+to still get that occasional old
+
+1084
+00:57:16,080 --> 00:57:18,440
+fashioned. 
+Just the occasional indulgence, 
+
+1085
+00:57:18,440 --> 00:57:19,320
+thank. 
+You AI. 
+
+1086
+00:57:19,720 --> 00:57:23,120
+Yeah, and I'm, I'm drinking. 
+This is a Coke 0. 
+
+1087
+00:57:23,880 --> 00:57:26,000
+I don't drink Coke, but I'm not 
+on a diet. 
+
+1088
+00:57:26,000 --> 00:57:28,080
+I never drink Coke. 
+I have no need for Coca-Cola. 
+
+1089
+00:57:28,280 --> 00:57:29,840
+I don't drink carbonate drinks 
+at all really. 
+
+1090
+00:57:30,000 --> 00:57:34,480
+But you know something? 
+I'm a I'm a Coke 0 fan now 
+
+1091
+00:57:34,800 --> 00:57:37,160
+because, you know, I'm just 
+looking for the occasional 
+
+1092
+00:57:37,160 --> 00:57:39,280
+indulgence. 
+And the AI model has expanded my
+
+1093
+00:57:39,280 --> 00:57:42,960
+world from strict meat and 
+vegetables to like, hey, meat 
+
+1094
+00:57:42,960 --> 00:57:46,040
+and vegetables. 
+And you can have some of the 
+
+1095
+00:57:46,440 --> 00:57:50,280
+small trivial indulgences with 
+which you are accustomed before 
+
+1096
+00:57:50,320 --> 00:57:50,560
+you know. 
+Oh. 
+
+1097
+00:57:51,200 --> 00:57:54,680
+Good. 
+Well, 2027 is going to be a 
+
+1098
+00:57:54,840 --> 00:57:57,880
+Goodyear for sure. 
+Hope so for AI. 
+
+1099
+00:57:57,920 --> 00:58:00,120
+Yeah. 
+What? 
+
+1100
+00:58:00,400 --> 00:58:03,920
+About hey, you said Goodyear for
+AI. 
+
+1101
+00:58:03,920 --> 00:58:04,720
+What about us? 
+Are we going? 
+
+1102
+00:58:04,720 --> 00:58:07,080
+To be OK, Goodyear for Yeah, 
+we'll, we'll be fine. 
+
+1103
+00:58:07,240 --> 00:58:09,320
+We'll be fine. 
+Yeah. 
+
+1104
+00:58:09,320 --> 00:58:12,120
+Oh man, Winter tech form, huh? 
+OK, I got to like put in a new 
+
+1105
+00:58:12,120 --> 00:58:14,080
+old To Do List that's not a far 
+flight. 
+
+1106
+00:58:14,440 --> 00:58:16,160
+Do you reckon that we can drag 
+me, Rabel? 
+
+1107
+00:58:16,880 --> 00:58:19,000
+Into oh, we should get Matt 
+Rabel up here that. 
+
+1108
+00:58:19,360 --> 00:58:21,680
+'D be great, yeah. 
+Get the Get the band back 
+
+1109
+00:58:21,680 --> 00:58:23,600
+together. 
+In a while, but yeah, that'd be 
+
+1110
+00:58:23,720 --> 00:58:24,800
+good stuff. 
+Yeah. 
+
+1111
+00:58:26,080 --> 00:58:28,160
+All right, Josh. 
+Well, always good to hang out 
+
+1112
+00:58:28,160 --> 00:58:30,000
+with you. 
+And thanks for teaching us 
+
+1113
+00:58:30,000 --> 00:58:30,480
+about. 
+All the. 
+
+1114
+00:58:31,240 --> 00:58:35,320
+All the cool stuff going on and 
+have a great holiday. 
+
+1115
+00:58:35,320 --> 00:58:38,680
+Enjoy that one cocktail and. 
+I surely shall. 
+
+1116
+00:58:38,680 --> 00:58:41,360
+Thank you. 
+Well, cross paths soon. 
+
+1117
+00:58:41,880 --> 00:58:44,120
+All right, see you. 
+Thanks to you both as well. 
+
+1118
+00:58:44,360 --> 00:58:46,040
+Happy holidays. 
+See you soon.
+
