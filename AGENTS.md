@@ -371,3 +371,21 @@ then `twitter:card` / `:site` / `:creator` (`@happypathprog`) / `:title` /
 - Then serve the parent dir and confirm assets 200 under
   `/happypathprogramming/…` — that path prefix is the one thing the checker
   can't see.
+
+## Agent readiness baseline (isitagentready)
+The checks below fail on every scan and are accepted, so a maintenance run
+reports only a check that is **not** in this list as newly failing (after a
+second scan agrees, per `zen-of-websites`). Recorded 2026-12-21, level 2
+"Bot-Aware". Remove an entry when the site starts passing it; adding one, or
+fixing one that needs hosting, is the owners' decision.
+- Auth (skipped, the site is public): `discovery/oauthDiscovery`,
+  `discovery/oauthProtectedResource`, `discovery/authMd`.
+- No API, search or agent service to describe (a static site):
+  `discovery/apiCatalog`, `discovery/mcpServerCard`, `discovery/a2aAgentCard`,
+  `discovery/ard`, `discovery/personalAgentProtocol`, `discovery/webMcp`,
+  `contentAccessibility/searchForAgents`.
+- Hosting or DNS (S3 behind `jamesward/domains`, not this repo):
+  `discoverability/linkHeaders`, `contentAccessibility/markdownNegotiation`,
+  `discoverability/dnsAid`.
+- `discovery/agentSkills` (a `/.well-known/` Agent Skills index): the site
+  publishes no Skills.
