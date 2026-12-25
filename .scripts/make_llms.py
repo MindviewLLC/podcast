@@ -23,13 +23,11 @@ INDEX, FULL = "llms.txt", "llms-full.txt"
 
 
 def text(fragment: str) -> str:
-    """Inline HTML -> Markdown: links become [text](url), other tags go."""
+    """An episode page's inline HTML -> Markdown: links become [text](url), other tags go."""
     links: list[str] = []
 
     def link(m):
-        href, label = hpp.unesc(m.group(1)), plain(m.group(2))
-        if not href.startswith(("http://", "https://")):
-            href = SITE + "/" + re.sub(r'^(\.\./)+', '', href)
+        href, label = hpp.absolute(hpp.unesc(m.group(1))), plain(m.group(2))
         links.append(f"<{href}>" if label == href else
                      "[" + label.replace("[", r"\[").replace("]", r"\]") + f"]({href})")
         return f"\x00{len(links) - 1}\x00"

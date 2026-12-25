@@ -18,6 +18,7 @@ Covers the "Verify before finishing" list in AGENTS.md:
   - every topic icon (images/topics/<slug>.svg) belongs to a topic page and is
     shown on it and on its tag in the topics index
   - feed.xml parses and has one item per episode page, each linking to it
+  - every link to this site in feed.xml and llms-full.txt is a file on disk
   - no URL uses www.happypathprogramming.com (it only redirects)
   - llms.txt links every episode, guest and topic page, and llms-full.txt has
     a section for every episode, and no llms.txt link text holds HTML
@@ -163,6 +164,17 @@ def check_llms() -> None:
     sections = set(re.findall(r"^- Page: (\S+)$", full, re.M))
     for url in sorted(u for u in want - sections if "/episodes/" in u):
         problems.append(f"llms-full.txt: no section for {url}")
+
+
+def check_absolute_links() -> None:
+    """Every link to this site in feed.xml and llms-full.txt is a file on disk."""
+    for path in ("feed.xml", "llms-full.txt"):
+        if not os.path.exists(path):
+            continue  # check_feed / check_llms report it
+        doc = open(path, encoding="utf-8").read()
+        for url in sorted(set(re.findall(re.escape(SITE) + r"/([^\s\"<>)#?]+)", doc))):
+            if not os.path.exists(url):
+                problems.append(f"{path}: links to a missing file {SITE}/{url}")
 
 
 def check_small_thumbnails() -> None:
@@ -388,6 +400,7 @@ def main() -> None:
     check_guest_order()
     check_feed()
     check_llms()
+    check_absolute_links()
     check_transcripts()
     # www. only redirects to the bare domain (domains.pkl), so no URL may use it
     for path in [*paths, "feed.xml", "sitemap.xml", "robots.txt", "llms.txt", "llms-full.txt"]:

@@ -10,6 +10,7 @@ import html
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import timezone
@@ -181,6 +182,14 @@ def episodes_from_feed(refresh: bool = False) -> dict[int, dict]:
 # ------------------------------------------------------------------ pages
 def unesc(s: str) -> str:
     return html.unescape(s)
+
+
+def absolute(url: str, folder: str = "episodes") -> str:
+    """A link as written on a page in `folder` -> its absolute site URL:
+    `31-….html` on an episode page is `SITE/episodes/31-….html`."""
+    if url.startswith(("http://", "https://", "mailto:", "data:")):
+        return url
+    return urllib.parse.urljoin(f"{SITE}/{folder}/", url)
 
 
 def field(doc: str, pattern: str, default: str = "") -> str:
