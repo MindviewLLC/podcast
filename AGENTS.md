@@ -139,7 +139,7 @@ their 222 tags).
 | `functional-programming` | functional programming, functional, fp, monad, monads, haskell, pure functions, immutability, category theory, clojure, elm, ocaml, f#, nix |
 | `java-and-jvm` | java, jvm, jdk, openjdk, graalvm, spring, quarkus, clojure, groovy, gatherers, virtual threads, loom |
 | `kotlin` | kotlin, kotlinconf, ktor, jetbrains |
-| `language-design` | language design, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native |
+| `language-design` | language design, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native, lifetimes |
 | `process-and-careers` | career, careers, hiring, interview, management, manager, agile, culture, company culture, community, communities, compassionate, mentoring, organization, software factories, product engineer, product engineers, product engineering |
 | `python` | python, pythonic, pypi, django, mojo |
 | `rust` | rust, cargo, borrow checker |
@@ -375,9 +375,9 @@ then `twitter:card` / `:site` / `:creator` (`@happypathprog`) / `:title` /
 ## Agent readiness baseline (isitagentready)
 The checks below fail on every scan and are accepted, so a maintenance run
 reports only a check that is **not** in this list as newly failing (after a
-second scan agrees, per `zen-of-websites`). Recorded 2026-12-21, level 2
-"Bot-Aware". Remove an entry when the site starts passing it; adding one, or
-fixing one that needs hosting, is the owners' decision.
+second scan agrees, per `zen-of-websites`). Recorded 2026-12-21, same
+on 2026-12-25, level 2 "Bot-Aware". Remove an entry when the site starts passing it; fix a new failure
+or add it here with its reason. A fix that needs hosting is the owners' decision.
 - Auth (skipped, the site is public): `discovery/oauthDiscovery`,
   `discovery/oauthProtectedResource`, `discovery/authMd`.
 - No API, search or agent service to describe (a static site):

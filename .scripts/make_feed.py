@@ -39,14 +39,11 @@ def cdata(s: str) -> str:
 
 
 def absolutize(fragment: str) -> str:
-    """Page-relative hrefs/srcs (`../guests/x.html`) -> absolute site URLs."""
+    """An episode page's relative hrefs/srcs (`../guests/x.html`, `31-….html`) -> absolute site URLs."""
     def fix(m):
-        url = m.group(2)
-        if url.startswith(("http://", "https://", "mailto:", "#", "data:")):
+        if m.group(2).startswith("#"):
             return m.group(0)
-        while url.startswith("../"):
-            url = url[3:]
-        return f'{m.group(1)}="{SITE}/{url}"'
+        return f'{m.group(1)}="{hpp.absolute(m.group(2))}"'
     return re.sub(r'(href|src)="([^"]*)"', fix, fragment)
 
 
