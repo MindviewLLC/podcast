@@ -1,7 +1,7 @@
 # Happy Path Programming site
 
-Follow the `zen-of-websites` and `zen-of-projects` Skills (in https://github.com/jamesward/skills); the maintenance
-routine is `.factory/MAINTENANCE.md` and runs weekly. Publishing: every push to `main` is deployed to
+Follow the `zen-of-websites`, `zen-of-maintenance` and `zen-of-projects` Skills, served by the `skills` MCP server
+(`.mcp.json`; `.factory/MAINTENANCE.md` step 1 says how to read them). A scheduled routine runs `.factory/MAINTENANCE.md`. Publishing: every push to `main` is deployed to
 https://happypathprogramming.com (`www.` redirects to it, so every absolute URL the
 tools write uses the bare domain; `SITE` in `.scripts/hpp.py`) by the `staticSite` entry for `MindviewLLC/podcast` in
 `jamesward/domains` (`domains.pkl`), which syncs the repo to S3 except the globs in `.slugignore`. CI (`.github/workflows/ci.yml`) compiles `.scripts/` with Python 3.11, the routine environment's
@@ -62,8 +62,8 @@ secrets in `.scripts/`. `.slugignore` keeps it off the site, but the repo is pub
   use `https://happypathprogramming.com/feed.xml`; the hero, "Listen anywhere" and footer
   RSS links use the relative `feed.xml` / `../feed.xml` (no `target="_blank"`).
 - No `hosts.html` (hosts live on index). Nav = Episodes / Guests / Topics (the logo links home).
-- `.scripts/`, `.claude/`, `.factory/` and `.github/` are tooling and config; `.slugignore` keeps
-  them (and the Markdown docs) off the site. Add any new non-site file to `.slugignore`.
+- `.scripts/`, `.claude/`, `.factory/`, `.github/`, `.kiro/` and `.mcp.json` are tooling and config; `.slugignore` keeps
+  them (and the Markdown docs and `LICENSE`) off the site. Add any new non-site file to `.slugignore`.
 
 ## Data sources
 - **Episodes (canonical):** RSS `https://anchor.fm/s/2ed56aa0/podcast/rss` (read by the
