@@ -210,7 +210,7 @@ def strip_generated(doc: str) -> str:
     doc = RE_SHARE_SECTION.sub("\n", doc)
     doc = RE_SHARE_PANEL.sub("\n", doc)
     doc = RE_SHARE_SCRIPT.sub("", doc)
-    doc = re.sub(r'(<link rel="icon" href="[^"]*">)\n+</head>', r"\1\n</head>", doc)
+    doc = re.sub(r'(<link rel="apple-touch-icon" href="[^"]*">)\n+</head>', r"\1\n</head>", doc)
     return doc
 
 

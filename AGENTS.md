@@ -47,6 +47,11 @@ secrets in `.scripts/`. `.slugignore` keeps it off the site, but the repo is pub
 - `episodes/index.html` + `episodes/<slug>.html` (one per episode, unique URL)
 - `guests/index.html` + `guests/<slug>.html`
 - `topics/index.html` (tag cloud) + `topics/<slug>.html` (episodes per topic)
+- `favicon.ico` (16/32/48 px, the left mascot's face cropped from `images/hpp.jpg`) and
+  `apple-touch-icon.png` (180 px, the whole logo). Every page's head links both, right
+  after the stylesheet: `<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">`
+  and `<link rel="apple-touch-icon" href="apple-touch-icon.png">` (`../` on subpages);
+  `verify.py` fails on a page without them.
 - `images/`, `sitemap.xml` (written by `.scripts/make_sitemap.py`), `robots.txt`, `CNAME`
 - `robots.txt` allows everything and carries the owners' Content Signals choice
   (contentsignals.org): `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.

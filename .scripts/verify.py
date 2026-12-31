@@ -22,6 +22,7 @@ Covers the "Verify before finishing" list in AGENTS.md:
   - no URL uses www.happypathprogramming.com (it only redirects)
   - llms.txt links every episode, guest and topic page, and llms-full.txt has
     a section for every episode, and no llms.txt link text holds HTML
+  - every page links favicon.ico and apple-touch-icon.png in its head
   - every page carries the banner banner.py would write (or none, if it's off)
   - every saved transcript belongs to an episode page that shows it, and
     feed.xml points at it
@@ -316,6 +317,10 @@ def main() -> None:
         checker.close()
         if checker.stack:
             problems.append(f"{path}: unclosed {checker.stack}")
+
+        for rel, f in (("icon", "favicon.ico"), ("apple-touch-icon", "apple-touch-icon.png")):
+            if not re.search(rf'<link rel="{rel}" href="(?:\.\./)*{re.escape(f)}"', doc):
+                problems.append(f"{path}: no <link rel=\"{rel}\"> to {f}")
 
         if banner.current(doc) != want_banner:
             problems.append(f"{path}: banner is out of date (python3 .scripts/banner.py)")
