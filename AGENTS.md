@@ -16,7 +16,10 @@ holds **only static assets** served from `/` — no build system (per SPEC
 
 ## Run the tools — don't redo their work by hand
 `.scripts/` holds the maintenance tooling (see @.scripts/README.md). After you
-have (re)written the pages, run:
+have (re)written **all** the pages (a new episode's cards on the list, guest and topic
+pages too: its write-once share card takes the short title from them, and is drawn with
+"with <guest>" in the title when they're missing; if that happened, delete that one new
+card and re-run), run:
 
 ```sh
 python3 .scripts/update.py --refresh
