@@ -139,7 +139,7 @@ their 222 tags).
 | `functional-programming` | functional programming, functional, fp, monad, monads, haskell, pure functions, immutability, category theory, clojure, elm, ocaml, f#, nix |
 | `java-and-jvm` | java, jvm, jdk, openjdk, graalvm, spring, quarkus, clojure, groovy, gatherers, virtual threads, loom |
 | `kotlin` | kotlin, kotlinconf, ktor, jetbrains |
-| `language-design` | language design, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native, lifetimes |
+| `language-design` | language design, blood, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native, lifetimes |
 | `process-and-careers` | career, careers, hiring, interview, management, manager, agile, culture, company culture, community, communities, compassionate, mentoring, organization, software factories, product engineer, product engineers, product engineering |
 | `python` | python, pythonic, pypi, django, mojo |
 | `rust` | rust, cargo, borrow checker |
