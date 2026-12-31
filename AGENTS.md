@@ -16,7 +16,10 @@ holds **only static assets** served from `/` — no build system (per SPEC
 
 ## Run the tools — don't redo their work by hand
 `.scripts/` holds the maintenance tooling (see @.scripts/README.md). After you
-have (re)written the pages, run:
+have (re)written **all** the pages (a new episode's cards on the list, guest and topic
+pages too: its write-once share card takes the short title from them, and is drawn with
+"with <guest>" in the title when they're missing; if that happened, delete that one new
+card and re-run), run:
 
 ```sh
 python3 .scripts/update.py --refresh
@@ -139,7 +142,7 @@ their 222 tags).
 | `functional-programming` | functional programming, functional, fp, monad, monads, haskell, pure functions, immutability, category theory, clojure, elm, ocaml, f#, nix |
 | `java-and-jvm` | java, jvm, jdk, openjdk, graalvm, spring, quarkus, clojure, groovy, gatherers, virtual threads, loom |
 | `kotlin` | kotlin, kotlinconf, ktor, jetbrains |
-| `language-design` | language design, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native, lifetimes |
+| `language-design` | language design, blood, programming language, new language, compiler, compilers, syntax, significant indentation, ai-native, lifetimes |
 | `process-and-careers` | career, careers, hiring, interview, management, manager, agile, culture, company culture, community, communities, compassionate, mentoring, organization, software factories, product engineer, product engineers, product engineering |
 | `python` | python, pythonic, pypi, django, mojo |
 | `rust` | rust, cargo, borrow checker |
